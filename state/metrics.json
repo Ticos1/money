@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T17:34:04+00:00",
+ "updated_at": "2026-11-28T18:19:20+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -12,6 +12,41 @@
    "hook": null,
    "links": {
     "youtube": "https://youtu.be/e5mzrjq-Kig"
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  "2026-11-28-6-truefalse": {
+   "type": "truefalse",
+   "date": "2026-11-28",
+   "time": "15:00",
+   "title": "Quem disse: “Creiam no SENHOR, seu Deus, e vocês estarão seguros”?",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "links": {
+    "youtube": "https://youtube.com/shorts/ah8qFHt2YiE",
+    "instagram": "https://www.instagram.com/reel/DgS3ktfRURR/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/4652826181619232"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
    },
    "youtube": {
     "views": 0,
@@ -50,23 +85,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 8,
+    "reach": 11,
     "saved": 0,
     "shares": 0,
-    "views": 11,
+    "views": 13,
     "total_interactions": 0,
-    "avg_watch_s": 4.1,
-    "watch_time_s": 32.7
+    "avg_watch_s": 3.5,
+    "watch_time_s": 38.5
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 297,
-    "avg_watch_s": 4.8,
-    "watch_time_s": 1069.3
+    "views": 307,
+    "avg_watch_s": 4.7,
+    "watch_time_s": 1088.3
    },
    "youtube": {
-    "views": 27,
+    "views": 32,
     "likes": 0,
     "comments": 0
    }
@@ -150,13 +185,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 69,
+    "reach": 76,
     "saved": 0,
     "shares": 0,
-    "views": 90,
+    "views": 97,
     "total_interactions": 0,
-    "avg_watch_s": 5.5,
-    "watch_time_s": 374.8
+    "avg_watch_s": 5.4,
+    "watch_time_s": 407.7
    },
    "facebook": {
     "likes": 0,
@@ -7532,7 +7567,7 @@
     "youtube": "https://youtube.com/shorts/F8y8JtT66Qw"
    },
    "youtube": {
-    "views": 30,
+    "views": 28,
     "likes": 1,
     "comments": 0
    }
@@ -8198,7 +8233,7 @@
     "youtube": "https://youtube.com/shorts/LHiIA9KpV4I"
    },
    "youtube": {
-    "views": 46,
+    "views": 43,
     "likes": 2,
     "comments": 0
    }
