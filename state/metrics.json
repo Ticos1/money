@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T15:01:20+00:00",
+ "updated_at": "2026-11-28T15:18:57+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -12,6 +12,41 @@
    "hook": null,
    "links": {
     "youtube": "https://youtu.be/e5mzrjq-Kig"
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  "2026-11-28-4-quiz": {
+   "type": "quiz",
+   "date": "2026-11-28",
+   "time": "12:00",
+   "title": "Quem perguntou: “Pode vir alguma coisa boa de Nazaré?”",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "youtube": "https://youtube.com/shorts/22AlhPuAvJA",
+    "instagram": "https://www.instagram.com/reel/DgSi761u-wv/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/3096506177393316"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
    },
    "youtube": {
     "views": 0,
@@ -54,7 +89,7 @@
     "watch_time_s": 615.5
    },
    "youtube": {
-    "views": 32,
+    "views": 34,
     "likes": 0,
     "comments": 0
    }
@@ -98,13 +133,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 56,
+    "reach": 58,
     "saved": 0,
     "shares": 0,
-    "views": 76,
+    "views": 79,
     "total_interactions": 0,
-    "avg_watch_s": 5.5,
-    "watch_time_s": 305.1
+    "avg_watch_s": 5.6,
+    "watch_time_s": 319.4
    },
    "facebook": {
     "likes": 0,
@@ -137,7 +172,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 37,
+    "views": 38,
     "likes": 0,
     "comments": 0
    }
@@ -176,7 +211,7 @@
     "reach": 38,
     "saved": 0,
     "shares": 0,
-    "views": 51,
+    "views": 52,
     "total_interactions": 0,
     "avg_watch_s": 4.6,
     "watch_time_s": 182.6
@@ -241,7 +276,7 @@
     "watch_time_s": 2.6
    },
    "youtube": {
-    "views": 50,
+    "views": 53,
     "likes": 2,
     "comments": 0
    }
@@ -281,7 +316,7 @@
     "watch_time_s": 1379.0
    },
    "youtube": {
-    "views": 67,
+    "views": 70,
     "likes": 2,
     "comments": 0
    }
@@ -364,7 +399,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 80,
+    "views": 84,
     "likes": 3,
     "comments": 0
    }
@@ -416,7 +451,7 @@
     "watch_time_s": 409.2
    },
    "youtube": {
-    "views": 125,
+    "views": 129,
     "likes": 3,
     "comments": 0
    }
@@ -508,7 +543,7 @@
     "watch_time_s": 960.7
    },
    "youtube": {
-    "views": 48,
+    "views": 49,
     "likes": 3,
     "comments": 0
    }
@@ -1022,7 +1057,7 @@
     "watch_time_s": 17.6
    },
    "youtube": {
-    "views": 77,
+    "views": 80,
     "likes": 2,
     "comments": 0
    }
