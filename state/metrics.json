@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T15:18:57+00:00",
+ "updated_at": "2026-11-28T16:35:33+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -19,6 +19,23 @@
     "comments": 0
    }
   },
+  "2026-11-28-5-quiz": {
+   "type": "quiz",
+   "date": "2026-11-28",
+   "time": "13:30",
+   "title": "Qual palavra descreve o que Deus promete ser em 1 Pedro 1:16?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1606645647814319"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-11-28-4-quiz": {
    "type": "quiz",
    "date": "2026-11-28",
@@ -33,23 +50,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 4,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 0.9,
+    "watch_time_s": 0.9
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 264,
+    "avg_watch_s": 3.8,
+    "watch_time_s": 425.5
    },
    "youtube": {
-    "views": 0,
+    "views": 8,
     "likes": 0,
     "comments": 0
    }
@@ -133,13 +150,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 58,
+    "reach": 65,
     "saved": 0,
     "shares": 0,
-    "views": 79,
+    "views": 85,
     "total_interactions": 0,
     "avg_watch_s": 5.6,
-    "watch_time_s": 319.4
+    "watch_time_s": 358.2
    },
    "facebook": {
     "likes": 0,
@@ -149,7 +166,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 80,
+    "views": 78,
     "likes": 2,
     "comments": 0
    }
@@ -172,7 +189,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 38,
+    "views": 39,
     "likes": 0,
     "comments": 0
    }
@@ -208,13 +225,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 38,
+    "reach": 40,
     "saved": 0,
     "shares": 0,
-    "views": 52,
+    "views": 54,
     "total_interactions": 0,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 182.6
+    "avg_watch_s": 4.4,
+    "watch_time_s": 186.6
    },
    "facebook": {
     "likes": 0,
@@ -311,12 +328,12 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 266,
-    "avg_watch_s": 7.1,
-    "watch_time_s": 1379.0
+    "views": 267,
+    "avg_watch_s": 7.0,
+    "watch_time_s": 1379.7
    },
    "youtube": {
-    "views": 70,
+    "views": 74,
     "likes": 2,
     "comments": 0
    }
