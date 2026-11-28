@@ -255,6 +255,100 @@
    }
   },
   {
+   "id": "2026-11-28-7-quiz",
+   "date": "2026-11-28",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-11-28T17:03",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-11-28T08:23:59+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Números 30:5",
+    "ref_label": "Números 30:5",
+    "question": "Quem deve proibir o voto da filha para que ele seja anulado?",
+    "options": [
+     "pai",
+     "mãe",
+     "irmão",
+     "tio"
+    ],
+    "answer": 0,
+    "evidence": "pai",
+    "passage": "Mas se o seu pai a proibir no dia em que ouvir, nenhum dos seus votos ou das obrigações que ela assumiu será válido. O SENHOR a perdoará, porque o seu pai a proibiu.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nQuem deve proibir o voto da filha para que ele seja anulado?\n\nA) pai\nB) mãe\nC) irmão\nD) tio\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #fe #conhecimentobiblico #palavradedeus #biblia #teste #gospel #desafio #evangelico #jesus",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nQuem deve proibir o voto da filha para que ele seja anulado?\n\nA) pai\nB) mãe\nC) irmão\nD) tio\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #palavradedeus #gospel",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #gospel #perguntasbiblicas",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #perguntasbiblicas #biblia",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nQuem deve proibir o voto da filha para que ele seja anulado?\n\nA) pai\nB) mãe\nC) irmão\nD) tio\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quem deve proibir o voto da filha para que ele seja anulado? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nQuem deve proibir o voto da filha para que ele seja anulado?\n\nA) pai\nB) mãe\nC) irmão\nD) tio\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #perguntasbiblicas",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "números"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-11-28T20:05:56+00:00",
+    "stories": "2026-11-28T20:06:29+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1160724749664272",
+    "stories": "story 18679187638049737"
+   }
+  },
+  {
    "id": "2026-11-28-6-truefalse",
    "date": "2026-11-28",
    "slot": 6,
