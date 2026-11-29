@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T13:10:25+00:00",
+ "updated_at": "2026-11-29T15:06:28+00:00",
  "date": "2026-11-29",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-11-29-4-quiz",
+   "date": "2026-11-29",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-11-29T11:59",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-11-29T15:00:41+00:00",
+    "instagram": "2026-11-29T15:01:14+00:00",
+    "facebook": "2026-11-29T15:01:18+00:00",
+    "stories": "2026-11-29T15:01:52+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/tEL9yF1EDBs",
+    "instagram": "https://www.instagram.com/reel/DgVGkVCBV_A/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1028494100310171",
+    "stories": "story 18107438036339350"
+   },
+   "title": "Segundo Paulo, quem o abandonou por ter amado este mundo presente?"
+  },
   {
    "id": "2026-11-29-3-truefalse",
    "date": "2026-11-29",
