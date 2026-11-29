@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T21:40:55+00:00",
+ "updated_at": "2026-11-29T23:08:31+00:00",
  "date": "2026-11-29",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-11-29-9-quiz",
+   "date": "2026-11-29",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-11-29T20:02",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-11-29T23:05:45+00:00",
+    "instagram": "2026-11-29T23:06:20+00:00",
+    "facebook": "2026-11-29T23:06:24+00:00",
+    "stories": "2026-11-29T23:07:04+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/OWsansIx03M",
+    "instagram": "https://www.instagram.com/reel/DgV-FEhPft8/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1518039910301717",
+    "stories": "story 18156391900552924"
+   },
+   "title": "Em que língua Paulo falou ao povo, em pé nas escadas da fortaleza?"
+  },
   {
    "id": "2026-11-29-8-truefalse",
    "date": "2026-11-29",
