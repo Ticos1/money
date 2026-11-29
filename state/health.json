@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-29T17:48:44+00:00",
+ "updated_at": "2026-11-29T18:01:58+00:00",
  "date": "2026-11-29",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-11-29-6-truefalse",
+   "date": "2026-11-29",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-11-29T14:53",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-11-29T17:55:52+00:00",
+    "instagram": "2026-11-29T17:56:27+00:00",
+    "facebook": "2026-11-29T17:56:31+00:00",
+    "stories": "2026-11-29T17:57:12+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/S3LAkXtRs4Y",
+    "instagram": "https://www.instagram.com/reel/DgVanTgMBqO/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1824620805251138",
+    "stories": "story 18019289930968495"
+   },
+   "title": "Nas copas de quais árvores Davi ouviria o som de marcha para atacar os filisteus?"
+  },
   {
    "id": "2026-11-29-5-quiz",
    "date": "2026-11-29",
