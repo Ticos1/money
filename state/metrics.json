@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-11-29T15:06:25+00:00",
+ "updated_at": "2026-11-29T16:40:43+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-11-29-5-quiz": {
+   "type": "quiz",
+   "date": "2026-11-29",
+   "time": "13:30",
+   "title": "Paulo disse: 'Eu plantei, Apolo regou, mas Deus deu...'",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1829231854983468"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-11-29-4-quiz": {
    "type": "quiz",
    "date": "2026-11-29",
@@ -29,12 +46,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 265,
+    "avg_watch_s": 3.9,
+    "watch_time_s": 845.2
    },
    "youtube": {
-    "views": 0,
+    "views": 8,
     "likes": 0,
     "comments": 0
    }
@@ -51,9 +68,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 253,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 819.1
+    "views": 275,
+    "avg_watch_s": 4.1,
+    "watch_time_s": 905.5
    }
   },
   "2026-11-29-2-quiz": {
@@ -74,8 +91,8 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 0,
-    "likes": 0,
+    "views": 8,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -97,7 +114,7 @@
     "youtube": "https://youtu.be/e5mzrjq-Kig"
    },
    "youtube": {
-    "views": 35,
+    "views": 36,
     "likes": 1,
     "comments": 0
    }
@@ -132,13 +149,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 36,
+    "reach": 37,
     "saved": 0,
     "shares": 0,
-    "views": 42,
+    "views": 44,
     "total_interactions": 1,
     "avg_watch_s": 2.2,
-    "watch_time_s": 79.8
+    "watch_time_s": 80.4
    },
    "facebook": {
     "likes": 0,
@@ -166,7 +183,7 @@
     "watch_time_s": 14.5
    },
    "youtube": {
-    "views": 10,
+    "views": 12,
     "likes": 1,
     "comments": 0
    }
@@ -183,9 +200,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 444,
+    "views": 449,
     "avg_watch_s": 6.4,
-    "watch_time_s": 2016.2
+    "watch_time_s": 2023.8
    }
   },
   "2026-11-28-6-truefalse": {
@@ -202,13 +219,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 25,
+    "reach": 29,
     "saved": 0,
     "shares": 0,
-    "views": 27,
+    "views": 34,
     "total_interactions": 1,
     "avg_watch_s": 3.1,
-    "watch_time_s": 73.6
+    "watch_time_s": 87.3
    },
    "facebook": {
     "likes": 1,
@@ -218,7 +235,7 @@
     "watch_time_s": 1193.9
    },
    "youtube": {
-    "views": 155,
+    "views": 161,
     "likes": 4,
     "comments": 0
    }
@@ -254,23 +271,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 39,
+    "reach": 40,
     "saved": 0,
     "shares": 0,
-    "views": 49,
+    "views": 51,
     "total_interactions": 0,
     "avg_watch_s": 3.9,
-    "watch_time_s": 156.5
+    "watch_time_s": 162.7
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 337,
+    "views": 342,
     "avg_watch_s": 5.0,
     "watch_time_s": 1270.2
    },
    "youtube": {
-    "views": 64,
+    "views": 62,
     "likes": 1,
     "comments": 0
    }
@@ -305,12 +322,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 171,
+    "views": 172,
     "avg_watch_s": 4.6,
     "watch_time_s": 637.7
    },
    "youtube": {
-    "views": 78,
+    "views": 79,
     "likes": 2,
     "comments": 0
    }
@@ -445,7 +462,7 @@
     "watch_time_s": 982.7
    },
    "youtube": {
-    "views": 98,
+    "views": 100,
     "likes": 1,
     "comments": 0
    }
