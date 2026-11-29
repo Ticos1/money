@@ -1,9 +1,44 @@
 {
- "updated_at": "2026-11-29T13:10:23+00:00",
+ "updated_at": "2026-11-29T15:06:25+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-11-29-4-quiz": {
+   "type": "quiz",
+   "date": "2026-11-29",
+   "time": "12:00",
+   "title": "Segundo Paulo, quem o abandonou por ter amado este mundo presente?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "links": {
+    "youtube": "https://youtube.com/shorts/tEL9yF1EDBs",
+    "instagram": "https://www.instagram.com/reel/DgVGkVCBV_A/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1028494100310171"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-11-29-3-truefalse": {
    "type": "truefalse",
    "date": "2026-11-29",
@@ -16,9 +51,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 253,
+    "avg_watch_s": 3.9,
+    "watch_time_s": 819.1
    }
   },
   "2026-11-29-2-quiz": {
@@ -97,13 +132,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 32,
+    "reach": 36,
     "saved": 0,
     "shares": 0,
-    "views": 36,
+    "views": 42,
     "total_interactions": 1,
-    "avg_watch_s": 2.0,
-    "watch_time_s": 64.3
+    "avg_watch_s": 2.2,
+    "watch_time_s": 79.8
    },
    "facebook": {
     "likes": 0,
@@ -131,8 +166,8 @@
     "watch_time_s": 14.5
    },
    "youtube": {
-    "views": 3,
-    "likes": 0,
+    "views": 10,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -148,9 +183,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 438,
+    "views": 444,
     "avg_watch_s": 6.4,
-    "watch_time_s": 1990.2
+    "watch_time_s": 2016.2
    }
   },
   "2026-11-28-6-truefalse": {
@@ -167,13 +202,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 20,
+    "reach": 25,
     "saved": 0,
     "shares": 0,
-    "views": 22,
+    "views": 27,
     "total_interactions": 1,
-    "avg_watch_s": 2.6,
-    "watch_time_s": 52.5
+    "avg_watch_s": 3.1,
+    "watch_time_s": 73.6
    },
    "facebook": {
     "likes": 1,
@@ -183,7 +218,7 @@
     "watch_time_s": 1193.9
    },
    "youtube": {
-    "views": 151,
+    "views": 155,
     "likes": 4,
     "comments": 0
    }
@@ -219,13 +254,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 36,
+    "reach": 39,
     "saved": 0,
     "shares": 0,
-    "views": 44,
+    "views": 49,
     "total_interactions": 0,
-    "avg_watch_s": 3.7,
-    "watch_time_s": 134.5
+    "avg_watch_s": 3.9,
+    "watch_time_s": 156.5
    },
    "facebook": {
     "likes": 0,
@@ -235,7 +270,7 @@
     "watch_time_s": 1270.2
    },
    "youtube": {
-    "views": 63,
+    "views": 64,
     "likes": 1,
     "comments": 0
    }
@@ -270,12 +305,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 170,
+    "views": 171,
     "avg_watch_s": 4.6,
-    "watch_time_s": 630.8
+    "watch_time_s": 637.7
    },
    "youtube": {
-    "views": 73,
+    "views": 78,
     "likes": 2,
     "comments": 0
    }
@@ -410,7 +445,7 @@
     "watch_time_s": 982.7
    },
    "youtube": {
-    "views": 99,
+    "views": 98,
     "likes": 1,
     "comments": 0
    }
@@ -9123,9 +9158,9 @@
    "facebook": {
     "likes": 5,
     "comments": 0,
-    "views": 1008,
+    "views": 1009,
     "avg_watch_s": 5.7,
-    "watch_time_s": 4366.3
+    "watch_time_s": 4366.9
    },
    "youtube": {
     "views": 68,
@@ -10347,7 +10382,7 @@
     "watch_time_s": 14.0
    },
    "youtube": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
    }
