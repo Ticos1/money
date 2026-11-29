@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T07:18:17+00:00",
+ "updated_at": "2026-11-29T09:30:22+00:00",
  "date": "2026-11-29",
  "paused": false,
  "problems": [],
@@ -8,7 +8,7 @@
   "max": 5
  },
  "groq": {
-  "used": 0,
+  "used": 1,
   "max": 20,
   "enabled": true
  },
@@ -16,29 +16,29 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 529,
-   "days_left": 529,
+   "fresh": 528,
+   "days_left": 528,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 435,
+   "fresh": 434,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 790,
-   "days_left": 87,
+   "fresh": 782,
+   "days_left": 86,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 833,
-   "days_left": 92,
+   "fresh": 824,
+   "days_left": 91,
    "warn": false
   },
   {
@@ -49,6 +49,30 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-11-29-1-verse",
+   "date": "2026-11-29",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-11-29T06:21",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-11-29T09:26:17+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 18119106467621238"
+   },
+   "title": "Salmos 96:1"
+  }
+ ],
  "specials": {}
 }
