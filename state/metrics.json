@@ -1,9 +1,32 @@
 {
- "updated_at": "2026-11-29T09:30:19+00:00",
+ "updated_at": "2026-11-29T11:15:50+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-11-29-2-quiz": {
+   "type": "quiz",
+   "date": "2026-11-29",
+   "time": "08:00",
+   "title": "Segundo Paulo, o que entraria no meio dos efésios depois da sua partida?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "youtube": "https://youtube.com/shorts/sycKmPf68gI",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2302183561182666"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-11-29-1-verse": {
    "type": "verse",
    "date": "2026-11-29",
@@ -108,9 +131,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 428,
+    "views": 431,
     "avg_watch_s": 6.4,
-    "watch_time_s": 1947.9
+    "watch_time_s": 1957.5
    }
   },
   "2026-11-28-6-truefalse": {
@@ -143,7 +166,7 @@
     "watch_time_s": 1187.3
    },
    "youtube": {
-    "views": 149,
+    "views": 150,
     "likes": 4,
     "comments": 0
    }
@@ -162,7 +185,7 @@
     "comments": 0,
     "views": 148,
     "avg_watch_s": 4.9,
-    "watch_time_s": 551.3
+    "watch_time_s": 560.9
    }
   },
   "2026-11-28-4-quiz": {
@@ -235,7 +258,7 @@
     "watch_time_s": 618.4
    },
    "youtube": {
-    "views": 72,
+    "views": 70,
     "likes": 2,
     "comments": 0
    }
