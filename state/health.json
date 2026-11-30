@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T16:37:34+00:00",
+ "updated_at": "2026-11-30T18:16:25+00:00",
  "date": "2026-11-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-11-30-6-truefalse",
+   "date": "2026-11-30",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-11-30T15:09",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-11-30T18:10:54+00:00",
+    "instagram": "2026-11-30T18:11:20+00:00",
+    "facebook": "2026-11-30T18:11:26+00:00",
+    "stories": "2026-11-30T18:11:58+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/DDcZ906Gu_E",
+    "instagram": "https://www.instagram.com/reel/DgYBIgnAbUP/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/29591680450450983",
+    "stories": "story 18120566993323232"
+   },
+   "title": "Quantos anos Jesus tinha, aproximadamente, quando começou a ensinar?"
+  },
   {
    "id": "2026-11-30-5-quiz",
    "date": "2026-11-30",
