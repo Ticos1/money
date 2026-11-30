@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-11-30T00:40:56+00:00",
- "date": "2026-11-29",
+ "updated_at": "2026-11-30T08:07:54+00:00",
+ "date": "2026-11-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 1,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 434,
+   "fresh": 435,
    "days_left": null,
    "warn": false
   },
@@ -49,254 +49,6 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-11-29-10-truefalse",
-   "date": "2026-11-29",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-11-29T21:31",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-11-30T00:35:53+00:00",
-    "stories": "2026-11-30T00:36:41+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1700400395138246",
-    "stories": "story 17889192864624688"
-   },
-   "title": "Quem matou um leão no meio de uma cova em um dia de neve?"
-  },
-  {
-   "id": "2026-11-29-9-quiz",
-   "date": "2026-11-29",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-11-29T20:02",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-29T23:05:45+00:00",
-    "instagram": "2026-11-29T23:06:20+00:00",
-    "facebook": "2026-11-29T23:06:24+00:00",
-    "stories": "2026-11-29T23:07:04+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/OWsansIx03M",
-    "instagram": "https://www.instagram.com/reel/DgV-FEhPft8/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1518039910301717",
-    "stories": "story 18156391900552924"
-   },
-   "title": "Em que língua Paulo falou ao povo, em pé nas escadas da fortaleza?"
-  },
-  {
-   "id": "2026-11-29-8-truefalse",
-   "date": "2026-11-29",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-11-29T18:33",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-29T21:35:50+00:00",
-    "instagram": null,
-    "facebook": "2026-11-29T21:35:55+00:00",
-    "stories": "2026-11-29T21:36:42+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/GWfr8Wdaw_E",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1541515314455679",
-    "stories": "story 18170344261487600"
-   },
-   "title": "Quantas portas tem a muralha da Nova Jerusalém?"
-  },
-  {
-   "id": "2026-11-29-7-quiz",
-   "date": "2026-11-29",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-11-29T17:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-11-29T20:05:47+00:00",
-    "stories": "2026-11-29T20:06:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1140575772222494",
-    "stories": "story 18391525585235131"
-   },
-   "title": "Onde Pasur colocou Jeremias depois de espancá-lo?"
-  },
-  {
-   "id": "2026-11-29-6-truefalse",
-   "date": "2026-11-29",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-11-29T14:53",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-29T17:55:52+00:00",
-    "instagram": "2026-11-29T17:56:27+00:00",
-    "facebook": "2026-11-29T17:56:31+00:00",
-    "stories": "2026-11-29T17:57:12+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/S3LAkXtRs4Y",
-    "instagram": "https://www.instagram.com/reel/DgVanTgMBqO/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1824620805251138",
-    "stories": "story 18019289930968495"
-   },
-   "title": "Nas copas de quais árvores Davi ouviria o som de marcha para atacar os filisteus?"
-  },
-  {
-   "id": "2026-11-29-5-quiz",
-   "date": "2026-11-29",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-11-29T13:32",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-11-29T16:35:39+00:00",
-    "stories": "2026-11-29T16:36:03+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1829231854983468",
-    "stories": "story 18131058428312045"
-   },
-   "title": "Paulo disse: 'Eu plantei, Apolo regou, mas Deus deu...'"
-  },
-  {
-   "id": "2026-11-29-4-quiz",
-   "date": "2026-11-29",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-11-29T11:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-29T15:00:41+00:00",
-    "instagram": "2026-11-29T15:01:14+00:00",
-    "facebook": "2026-11-29T15:01:18+00:00",
-    "stories": "2026-11-29T15:01:52+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/tEL9yF1EDBs",
-    "instagram": "https://www.instagram.com/reel/DgVGkVCBV_A/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1028494100310171",
-    "stories": "story 18107438036339350"
-   },
-   "title": "Segundo Paulo, quem o abandonou por ter amado este mundo presente?"
-  },
-  {
-   "id": "2026-11-29-3-truefalse",
-   "date": "2026-11-29",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-11-29T10:05",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-11-29T13:05:41+00:00",
-    "stories": "2026-11-29T13:06:14+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1172015421914447",
-    "stories": "story 18118550741154246"
-   },
-   "title": "Segundo Provérbios, o que é um bom remédio?"
-  },
-  {
-   "id": "2026-11-29-2-quiz",
-   "date": "2026-11-29",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-11-29T08:06",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-29T11:10:50+00:00",
-    "instagram": null,
-    "facebook": "2026-11-29T11:10:54+00:00",
-    "stories": "2026-11-29T11:11:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/sycKmPf68gI",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2302183561182666",
-    "stories": "story 18120505868276835"
-   },
-   "title": "Segundo Paulo, o que entraria no meio dos efésios depois da sua partida?"
-  },
-  {
-   "id": "2026-11-29-1-verse",
-   "date": "2026-11-29",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-11-29T06:21",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-11-29T09:26:17+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18119106467621238"
-   },
-   "title": "Salmos 96:1"
-  }
- ],
+ "today_done": [],
  "specials": {}
 }
