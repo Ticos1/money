@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-11-30T15:07:22+00:00",
+ "updated_at": "2026-11-30T16:37:28+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-11-30-5-quiz": {
+   "type": "quiz",
+   "date": "2026-11-30",
+   "time": "13:30",
+   "title": "Qual versículo menciona a glória que apareceu ao povo?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1927318372035371"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-11-30-4-quiz": {
    "type": "quiz",
    "date": "2026-11-30",
@@ -27,11 +44,11 @@
     "watch_time_s": 0.0
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 107,
+    "avg_watch_s": 3.7,
+    "watch_time_s": 335.3
    },
    "youtube": {
     "views": 0,
@@ -69,12 +86,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 219,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 467.2
+    "views": 293,
+    "avg_watch_s": 5.2,
+    "watch_time_s": 1070.2
    },
    "youtube": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "comments": 0
    }
@@ -134,7 +151,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 53,
+    "views": 54,
     "likes": 1,
     "comments": 0
    }
@@ -256,12 +273,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 360,
+    "views": 361,
     "avg_watch_s": 4.5,
-    "watch_time_s": 1293.0
+    "watch_time_s": 1294.8
    },
    "youtube": {
-    "views": 76,
+    "views": 77,
     "likes": 2,
     "comments": 0
    }
@@ -393,7 +410,7 @@
     "watch_time_s": 14.8
    },
    "youtube": {
-    "views": 47,
+    "views": 48,
     "likes": 2,
     "comments": 0
    }
@@ -4003,7 +4020,7 @@
     "youtube": "https://youtube.com/shorts/aQzutyvfVLk"
    },
    "youtube": {
-    "views": 47,
+    "views": 48,
     "likes": 0,
     "comments": 0
    }
@@ -6273,7 +6290,7 @@
     "comments": 0,
     "views": 239,
     "avg_watch_s": 4.7,
-    "watch_time_s": 1014.7
+    "watch_time_s": 1020.7
    }
   },
   "2026-11-02-4-quiz": {
