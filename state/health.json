@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T12:55:23+00:00",
+ "updated_at": "2026-11-30T15:07:26+00:00",
  "date": "2026-11-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-11-30-4-quiz",
+   "date": "2026-11-30",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-11-30T11:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-11-30T15:00:48+00:00",
+    "instagram": "2026-11-30T15:01:23+00:00",
+    "facebook": "2026-11-30T15:01:27+00:00",
+    "stories": "2026-11-30T15:01:59+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/fhHdS3L4pe4",
+    "instagram": "https://www.instagram.com/reel/DgXrYFMy4L2/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1169122462232381",
+    "stories": "story 18035976878910664"
+   },
+   "title": "Segundo Provérbios, o temor do SENHOR é o princípio de quê?"
+  },
   {
    "id": "2026-11-30-3-truefalse",
    "date": "2026-11-30",
