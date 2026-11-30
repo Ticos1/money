@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-11-30T18:16:19+00:00",
+ "updated_at": "2026-11-30T20:04:55+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-11-30-7-quiz": {
+   "type": "quiz",
+   "date": "2026-11-30",
+   "time": "17:00",
+   "title": "Qual expressão aparece em Isaías 41:10?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1216693704356087"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-11-30-6-truefalse": {
    "type": "truefalse",
    "date": "2026-11-30",
@@ -27,11 +44,11 @@
     "watch_time_s": 0.0
    },
    "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "likes": 3,
+    "comments": 1,
+    "views": 275,
+    "avg_watch_s": 5.0,
+    "watch_time_s": 1039.4
    },
    "youtube": {
     "views": 0,
@@ -51,9 +68,9 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 54,
+    "views": 58,
     "avg_watch_s": 3.3,
-    "watch_time_s": 150.6
+    "watch_time_s": 168.9
    }
   },
   "2026-11-30-4-quiz": {
@@ -70,7 +87,7 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "views": 0,
@@ -81,12 +98,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 107,
+    "views": 108,
     "avg_watch_s": 3.7,
-    "watch_time_s": 335.3
+    "watch_time_s": 336.0
    },
    "youtube": {
-    "views": 15,
+    "views": 9,
     "likes": 1,
     "comments": 0
    }
@@ -121,9 +138,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 307,
+    "views": 311,
     "avg_watch_s": 5.7,
-    "watch_time_s": 1217.8
+    "watch_time_s": 1224.6
    },
    "youtube": {
     "views": 26,
@@ -261,7 +278,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 64,
+    "views": 66,
     "likes": 2,
     "comments": 0
    }
@@ -332,7 +349,7 @@
     "comments": 0,
     "views": 325,
     "avg_watch_s": 4.2,
-    "watch_time_s": 1092.1
+    "watch_time_s": 1093.3
    }
   },
   "2026-11-29-2-quiz": {
@@ -353,7 +370,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 56,
+    "views": 57,
     "likes": 2,
     "comments": 0
    }
@@ -462,9 +479,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 499,
+    "views": 500,
     "avg_watch_s": 6.5,
-    "watch_time_s": 2285.0
+    "watch_time_s": 2285.3
    }
   },
   "2026-11-28-6-truefalse": {
@@ -1974,7 +1991,7 @@
     "youtube": "https://youtu.be/iblyx6NTdU4"
    },
    "youtube": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0
    }
@@ -9872,7 +9889,7 @@
     "watch_time_s": 625.9
    },
    "youtube": {
-    "views": 23,
+    "views": 24,
     "likes": 1,
     "comments": 0
    }
