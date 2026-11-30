@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T20:05:00+00:00",
+ "updated_at": "2026-11-30T21:41:06+00:00",
  "date": "2026-11-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-11-30-8-truefalse",
+   "date": "2026-11-30",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-11-30T18:35",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-11-30T21:35:40+00:00",
+    "instagram": null,
+    "facebook": "2026-11-30T21:35:44+00:00",
+    "stories": "2026-11-30T21:36:16+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/YxTbClwRI6s",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/956231170904090",
+    "stories": "story 18353188147282077"
+   },
+   "title": "Segundo Paulo a Timóteo, o que é raiz de todos os tipos de males?"
+  },
   {
    "id": "2026-11-30-7-quiz",
    "date": "2026-11-30",
