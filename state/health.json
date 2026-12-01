@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T13:06:53+00:00",
+ "updated_at": "2026-12-01T15:19:12+00:00",
  "date": "2026-12-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-01-4-quiz",
+   "date": "2026-12-01",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-01T12:10",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-01T15:10:58+00:00",
+    "instagram": "2026-12-01T15:11:34+00:00",
+    "facebook": "2026-12-01T15:11:39+00:00",
+    "stories": "2026-12-01T15:12:21+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/ry9NK-1z3tw",
+    "instagram": "https://www.instagram.com/reel/DgaRVSvhHBf/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2278379526353957",
+    "stories": "story 18420267898085978"
+   },
+   "title": "Qual cidade o rei da Assíria tomou, levando Israel cativo?"
+  },
   {
    "id": "2026-12-01-3-truefalse",
    "date": "2026-12-01",
