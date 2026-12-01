@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T21:35:56+00:00",
+ "updated_at": "2026-12-01T23:12:39+00:00",
  "date": "2026-12-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-01-9-quiz",
+   "date": "2026-12-01",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-01T20:05",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-01T23:05:42+00:00",
+    "instagram": "2026-12-01T23:06:16+00:00",
+    "facebook": "2026-12-01T23:06:21+00:00",
+    "stories": "2026-12-01T23:06:52+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/pdAjGGwBh7I",
+    "instagram": "https://www.instagram.com/reel/DgbHqOlJ2WC/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1431006628767613",
+    "stories": "story 18157119958537761"
+   },
+   "title": "Qual palavra aparece no versículo 22 indicando quem possuiu a sabedoria?"
+  },
   {
    "id": "2026-12-01-8-truefalse",
    "date": "2026-12-01",
