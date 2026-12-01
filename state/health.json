@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T20:07:00+00:00",
+ "updated_at": "2026-12-01T21:35:56+00:00",
  "date": "2026-12-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-01-8-truefalse",
+   "date": "2026-12-01",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-01T18:27",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-01T21:30:43+00:00",
+    "instagram": null,
+    "facebook": "2026-12-01T21:30:47+00:00",
+    "stories": "2026-12-01T21:32:18+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/8-f1_tLRcFU",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1159124223298163",
+    "stories": "story 18024549155933184"
+   },
+   "title": "Em que os israelitas deviam habitar por sete dias durante a festa do sétimo mês?"
+  },
   {
    "id": "2026-12-01-7-quiz",
    "date": "2026-12-01",
