@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T11:06:11+00:00",
+ "updated_at": "2026-12-01T13:06:53+00:00",
  "date": "2026-12-01",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-01-3-truefalse",
+   "date": "2026-12-01",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-01T10:00",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-01T13:00:50+00:00",
+    "stories": "2026-12-01T13:01:48+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/3066495560350798",
+    "stories": "story 18167989210497430"
+   },
+   "title": "Sobre o que Deus mandou Ezequiel profetizar no vale?"
+  },
   {
    "id": "2026-12-01-2-quiz",
    "date": "2026-12-01",
