@@ -1,3 +1,993 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-01-10-truefalse",
+   "date": "2026-12-01",
+   "slot": 10,
+   "time": "21:30",
+   "publish_at": "2026-12-01T21:28",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-01T08:25:46+00:00",
+   "source": "bank",
+   "bank_id": "q1196",
+   "model": null,
+   "content": {
+    "ref": "Mateus 27:8",
+    "ref_label": "Mateus 27:8",
+    "question": "Como passou a ser chamado o campo comprado com as moedas devolvidas por Judas?",
+    "shown": "Campo da Traição",
+    "is_true": false,
+    "correct": "Campo de Sangue",
+    "evidence": "Campo de Sangue",
+    "passage": "Por isso, aquele campo tem sido chamado “Campo de Sangue” até o dia de hoje.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nComo passou a ser chamado o campo comprado com as moedas devolvidas por Judas?\nResposta: Campo da Traição\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #deus #gospel #conhecimentobiblico #palavradedeus #jesus #fe #perguntasbiblicas #cristao #desafiobiblico #biblia",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nComo passou a ser chamado o campo comprado com as moedas devolvidas por Judas?\nResposta: Campo da Traição\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #fe",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #jesus #fe #palavradedeus",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #jesus #cristao",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nComo passou a ser chamado o campo comprado com as moedas devolvidas por Judas?\nResposta: Campo da Traição\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nComo passou a ser chamado o campo comprado com as moedas devolvidas por Judas?\nResposta: Campo da Traição\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #desafiobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "mateus"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.37,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-10-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-9-quiz",
+   "date": "2026-12-01",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-01T20:05",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-01T08:25:18+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Provérbios 8:22",
+    "ref_label": "Provérbios 8:22",
+    "question": "Qual palavra aparece no versículo 22 indicando quem possuiu a sabedoria?",
+    "options": [
+     "SENHOR",
+     "DEUS",
+     "CRIAÇÃO",
+     "ALMA"
+    ],
+    "answer": 0,
+    "evidence": "SENHOR",
+    "passage": "“O SENHOR me possuiu no princípio da sua obra, antes dos seus feitos mais antigos.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nQual palavra aparece no versículo 22 indicando quem possuiu a sabedoria?\n\nA) SENHOR\nB) DEUS\nC) CRIAÇÃO\nD) ALMA\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #evangelico #desafio #jesus #biblia #perguntasbiblicas #teste #fe #conhecimentobiblico #cristao #gospel",
+    "facebook": "Desafio bíblico do dia 🤔\n\nQual palavra aparece no versículo 22 indicando quem possuiu a sabedoria?\n\nA) SENHOR\nB) DEUS\nC) CRIAÇÃO\nD) ALMA\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #palavradedeus",
+    "tiktok": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #conhecimentobiblico #jesus",
+    "kwai": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #desafio #evangelico #gospel",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nQual palavra aparece no versículo 22 indicando quem possuiu a sabedoria?\n\nA) SENHOR\nB) DEUS\nC) CRIAÇÃO\nD) ALMA\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Pergunta bíblica que quase ninguém acerta 🤔 #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nQual palavra aparece no versículo 22 indicando quem possuiu a sabedoria?\n\nA) SENHOR\nB) DEUS\nC) CRIAÇÃO\nD) ALMA\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #deus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "provérbios"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.83,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-9-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-8-truefalse",
+   "date": "2026-12-01",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-01T18:27",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-01T08:24:49+00:00",
+   "source": "bank",
+   "bank_id": "q1046",
+   "model": null,
+   "content": {
+    "ref": "Levítico 23:42",
+    "ref_label": "Levítico 23:42",
+    "question": "Em que os israelitas deviam habitar por sete dias durante a festa do sétimo mês?",
+    "shown": "Tendas de couro",
+    "is_true": false,
+    "correct": "Abrigos temporários",
+    "evidence": "Vocês habitarão em abrigos temporários",
+    "passage": "Vocês habitarão em abrigos temporários por sete dias. Todos os naturais de Israel habitarão em abrigos temporários,",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nEm que os israelitas deviam habitar por sete dias durante a festa do sétimo mês?\nResposta: Tendas de couro\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #fe #cristao #desafiobiblico #gospel #deus #evangelico #perguntasbiblicas #palavradedeus #jesus",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nEm que os israelitas deviam habitar por sete dias durante a festa do sétimo mês?\nResposta: Tendas de couro\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #cristao",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #fe #deus #palavradedeus",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #gospel #fe #evangelico",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nEm que os israelitas deviam habitar por sete dias durante a festa do sétimo mês?\nResposta: Tendas de couro\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nEm que os israelitas deviam habitar por sete dias durante a festa do sétimo mês?\nResposta: Tendas de couro\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #cristao",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "levítico"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.42,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-7-quiz",
+   "date": "2026-12-01",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-01T17:00",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-01T08:24:21+00:00",
+   "source": "bank",
+   "bank_id": "q165",
+   "model": null,
+   "content": {
+    "ref": "Jonas 1:3",
+    "ref_label": "Jonas 1:3",
+    "question": "Para qual cidade Jonas tentou fugir da presença do Senhor?",
+    "options": [
+     "Nínive",
+     "Társis",
+     "Babilônia",
+     "Damasco"
+    ],
+    "answer": 1,
+    "evidence": "fugir da presença do SENHOR para Társis",
+    "passage": "Mas Jonas se levantou para fugir da presença do SENHOR para Társis. Ele desceu a Jope e encontrou um navio que ia para Társis; então pagou a passagem e desceu para dentro dele, para ir com eles para Társis, para longe da presença do SENHOR.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nPara qual cidade Jonas tentou fugir da presença do Senhor?\n\nA) Nínive\nB) Társis\nC) Babilônia\nD) Damasco\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #biblia #cristao #desafio #perguntasbiblicas #gospel #palavradedeus #deus #fe #evangelico",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nPara qual cidade Jonas tentou fugir da presença do Senhor?\n\nA) Nínive\nB) Társis\nC) Babilônia\nD) Damasco\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #evangelico",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #gospel #deus #cristao",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #conhecimentobiblico #fe",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nPara qual cidade Jonas tentou fugir da presença do Senhor?\n\nA) Nínive\nB) Társis\nC) Babilônia\nD) Damasco\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Para qual cidade Jonas tentou fugir da presença do Senhor? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nPara qual cidade Jonas tentou fugir da presença do Senhor?\n\nA) Nínive\nB) Társis\nC) Babilônia\nD) Damasco\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #teste",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jonas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.51,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-7-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-6-truefalse",
+   "date": "2026-12-01",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-01T15:05",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-01T08:23:53+00:00",
+   "source": "bank",
+   "bank_id": "q518",
+   "model": null,
+   "content": {
+    "ref": "Lucas 11:1",
+    "ref_label": "Lucas 11:1",
+    "question": "O que um dos discípulos pediu a Jesus ao vê-lo terminar de orar?",
+    "shown": "Ensina-nos a orar",
+    "is_true": true,
+    "correct": "Ensina-nos a orar",
+    "evidence": "Senhor, ensina-nos a orar",
+    "passage": "Quando ele terminou de orar em certo lugar, um de seus discípulos lhe disse: “Senhor, ensina-nos a orar, assim como João também ensinou aos seus discípulos.”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nO que um dos discípulos pediu a Jesus ao vê-lo terminar de orar?\nResposta: Ensina-nos a orar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #perguntasbiblicas #biblia #palavradedeus #deus #desafiobiblico #fe #jesus #evangelico #gospel",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nO que um dos discípulos pediu a Jesus ao vê-lo terminar de orar?\nResposta: Ensina-nos a orar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #gospel #fe",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #biblia #gospel",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #evangelico #fe",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nO que um dos discípulos pediu a Jesus ao vê-lo terminar de orar?\nResposta: Ensina-nos a orar\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nO que um dos discípulos pediu a Jesus ao vê-lo terminar de orar?\nResposta: Ensina-nos a orar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #conhecimentobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "lucas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.78,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-5-quiz",
+   "date": "2026-12-01",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-01T13:33",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-01T08:23:27+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "2 Reis 3:4",
+    "ref_label": "2 Reis 3:4",
+    "question": "Qual era o nome do rei de Moabe mencionado no capítulo?",
+    "options": [
+     "Messa",
+     "Edom",
+     "Jericó",
+     "Betel"
+    ],
+    "answer": 0,
+    "evidence": "Messa",
+    "passage": "Ora, Messa, rei de Moabe, era criador de ovelhas; e ele fornecia ao rei de Israel cem mil cordeiros e a lã de cem mil carneiros.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nQual era o nome do rei de Moabe mencionado no capítulo?\n\nA) Messa\nB) Edom\nC) Jericó\nD) Betel\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #conhecimentobiblico #cristao #deus #desafio #biblia #gospel #teste #palavradedeus #jesus",
+    "facebook": "Desafio bíblico do dia 🤔\n\nQual era o nome do rei de Moabe mencionado no capítulo?\n\nA) Messa\nB) Edom\nC) Jericó\nD) Betel\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #perguntasbiblicas",
+    "tiktok": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #desafio #fe #conhecimentobiblico",
+    "kwai": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #palavradedeus #biblia",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nQual era o nome do rei de Moabe mencionado no capítulo?\n\nA) Messa\nB) Edom\nC) Jericó\nD) Betel\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Qual era o nome do rei de Moabe mencionado no capítulo? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nQual era o nome do rei de Moabe mencionado no capítulo?\n\nA) Messa\nB) Edom\nC) Jericó\nD) Betel\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #cristao",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 reis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.01,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-5-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-4-quiz",
+   "date": "2026-12-01",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-01T12:10",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-01T08:23:00+00:00",
+   "source": "bank",
+   "bank_id": "q409",
+   "model": null,
+   "content": {
+    "ref": "2 Reis 17:6",
+    "ref_label": "2 Reis 17:6",
+    "question": "Qual cidade o rei da Assíria tomou, levando Israel cativo?",
+    "options": [
+     "Jericó",
+     "Jerusalém",
+     "Samaria",
+     "Betel"
+    ],
+    "answer": 2,
+    "evidence": "o rei da Assíria tomou Samaria",
+    "passage": "No nono ano de Oseias, o rei da Assíria tomou Samaria e levou Israel cativo para a Assíria, e os colocou em Hala, e junto a Habor, o rio de Gozã, e nas cidades dos medos.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nQual cidade o rei da Assíria tomou, levando Israel cativo?\n\nA) Jericó\nB) Jerusalém\nC) Samaria\nD) Betel\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #cristao #deus #biblia #desafio #palavradedeus #perguntasbiblicas #evangelico #teste #gospel",
+    "facebook": "Desafio bíblico do dia 🤔\n\nQual cidade o rei da Assíria tomou, levando Israel cativo?\n\nA) Jericó\nB) Jerusalém\nC) Samaria\nD) Betel\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #desafio",
+    "tiktok": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #perguntasbiblicas #cristao",
+    "kwai": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #gospel #conhecimentobiblico",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nQual cidade o rei da Assíria tomou, levando Israel cativo?\n\nA) Jericó\nB) Jerusalém\nC) Samaria\nD) Betel\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual cidade o rei da Assíria tomou, levando Israel cativo? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nQual cidade o rei da Assíria tomou, levando Israel cativo?\n\nA) Jericó\nB) Jerusalém\nC) Samaria\nD) Betel\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 reis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.46,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-4-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-3-truefalse",
+   "date": "2026-12-01",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-01T10:00",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-01T08:22:33+00:00",
+   "source": "bank",
+   "bank_id": "q651",
+   "model": null,
+   "content": {
+    "ref": "Ezequiel 37:4",
+    "ref_label": "Ezequiel 37:4",
+    "question": "Sobre o que Deus mandou Ezequiel profetizar no vale?",
+    "shown": "Os ossos secos",
+    "is_true": true,
+    "correct": "Os ossos secos",
+    "evidence": "Ossos secos, ouçam a palavra do SENHOR",
+    "passage": "Novamente ele me disse: “Profetize sobre estes ossos, e diga-lhes: 'Ossos secos, ouçam a palavra do SENHOR.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSobre o que Deus mandou Ezequiel profetizar no vale?\nResposta: Os ossos secos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #deus #fe #cristao #evangelico #perguntasbiblicas #gospel #jesus #palavradedeus #biblia #desafiobiblico",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSobre o que Deus mandou Ezequiel profetizar no vale?\nResposta: Os ossos secos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #cristao #palavradedeus",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #cristao #gospel #fe",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #biblia #cristao",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nSobre o que Deus mandou Ezequiel profetizar no vale?\nResposta: Os ossos secos\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSobre o que Deus mandou Ezequiel profetizar no vale?\nResposta: Os ossos secos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #fe",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "ezequiel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.1,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-2-quiz",
+   "date": "2026-12-01",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-01T07:56",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-01T08:22:09+00:00",
+   "source": "bank",
+   "bank_id": "q1099",
+   "model": null,
+   "content": {
+    "ref": "Ezequiel 3:15",
+    "ref_label": "Ezequiel 3:15",
+    "question": "Como se chamava o lugar dos cativos junto ao rio Quebar aonde Ezequiel chegou?",
+    "options": [
+     "Tafnes",
+     "Ribla",
+     "Tel-Abibe",
+     "Anatote"
+    ],
+    "answer": 2,
+    "evidence": "aos do cativeiro em Tel-Abibe",
+    "passage": "Então cheguei aos do cativeiro em Tel-Abibe, que moravam junto ao rio Quebar, e aonde eles moravam; e sentei-me ali atônito entre eles por sete dias.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nComo se chamava o lugar dos cativos junto ao rio Quebar aonde Ezequiel chegou?\n\nA) Tafnes\nB) Ribla\nC) Tel-Abibe\nD) Anatote\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #fe #deus #desafio #cristao #jesus #teste #gospel #biblia #palavradedeus #conhecimentobiblico",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nComo se chamava o lugar dos cativos junto ao rio Quebar aonde Ezequiel chegou?\n\nA) Tafnes\nB) Ribla\nC) Tel-Abibe\nD) Anatote\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #palavradedeus",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #gospel #desafio #fe",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #desafio #teste",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nComo se chamava o lugar dos cativos junto ao rio Quebar aonde Ezequiel chegou?\n\nA) Tafnes\nB) Ribla\nC) Tel-Abibe\nD) Anatote\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: só 1% acerta essa pergunta 🤔 #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nComo se chamava o lugar dos cativos junto ao rio Quebar aonde Ezequiel chegou?\n\nA) Tafnes\nB) Ribla\nC) Tel-Abibe\nD) Anatote\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #biblia",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "ezequiel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.37,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-2-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-01-1-verse",
+   "date": "2026-12-01",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-01T06:32",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-01T08:21:39+00:00",
+   "source": "bank",
+   "bank_id": "v006",
+   "model": null,
+   "content": {
+    "ref": "Jeremias 29:11",
+    "ref_label": "Jeremias 29:11",
+    "verse_text": "Pois eu sei os pensamentos que tenho a respeito de vocês”, diz o SENHOR, “pensamentos de paz, e não de mal, para dar a vocês esperança e um futuro.",
+    "on_screen": "Os planos de Deus para você são de paz e esperança.",
+    "reflection": "Essa palavra foi dada a um povo no exílio, longe de casa. Mesmo no tempo difícil, Deus estava escrevendo um futuro. Confie: Ele não esqueceu de você.",
+    "theme": "futuro",
+    "mood": "alegria",
+    "tags": [
+     "esperanca",
+     "futuro"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de esperança: Jeremias 29:11\n“Pois eu sei os pensamentos que tenho a respeito de vocês”, diz o SENHOR, “pensamentos de paz, e não de mal, para dar a vocês esperança e um futuro.” (Jeremias 29:11)\n\nMesmo nos momentos de exílio e dificuldade, o Senhor já escreveu um futuro de paz para a sua vida. Ele conhece cada passo e não esquece de você. Confie nos planos que vão além das circunstâncias e permita que a esperança renasça em seu coração. Salve esta mensagem e compartilhe quem precisa lembrar que não está sozinho.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeesperanca #futuro #esperanca #versiculododia #versiculo #reflexao #oracao #biblia #deus #devocional #fe #palavradedeus",
+    "facebook": "Versículo de esperança: Jeremias 29:11\n“Pois eu sei os pensamentos que tenho a respeito de vocês”, diz o SENHOR, “pensamentos de paz, e não de mal, para dar a vocês esperança e um futuro.” (Jeremias 29:11)\n\nMesmo nos momentos de exílio e dificuldade, o Senhor já escreveu um futuro de paz para a sua vida. Ele conhece cada passo e não esquece de você. Confie nos planos que vão além das circunstâncias e permita que a esperança renasça em seu coração. Salve esta mensagem e compartilhe quem precisa lembrar que não está sozinho.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeesperanca #futuro #esperanca #versiculododia",
+    "tiktok": "Versículo de esperança\nDeus planeja seu futuro com paz e esperança. Confie! 🙏\n#versiculodeesperanca #futuro #esperanca #versiculododia #versiculo",
+    "kwai": "Versículo de esperança\nDeus planeja seu futuro com paz e esperança. Confie! 🙏\n#versiculodeesperanca #futuro #esperanca #versiculododia #versiculo",
+    "whatsapp": "“Pois eu sei os pensamentos que tenho a respeito de vocês”, diz o SENHOR, “pensamentos de paz, e não de mal, para dar a vocês esperança e um futuro.” (Jeremias 29:11)\n\nMesmo nos momentos de exílio e dificuldade, o Senhor já escreveu um futuro de paz para a sua vida. Ele conhece cada passo e não esquece de você. Confie nos planos que vão além das circunstâncias e permita que a esperança renasça em seu coração. Salve esta mensagem e compartilhe quem precisa lembrar que não está sozinho.\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de esperança: Jeremias 29:11 🙏 #shorts",
+     "description": "Versículo de esperança: Jeremias 29:11\n“Pois eu sei os pensamentos que tenho a respeito de vocês”, diz o SENHOR, “pensamentos de paz, e não de mal, para dar a vocês esperança e um futuro.” (Jeremias 29:11)\n\nMesmo nos momentos de exílio e dificuldade, o Senhor já escreveu um futuro de paz para a sua vida. Ele conhece cada passo e não esquece de você. Confie nos planos que vão além das circunstâncias e permita que a esperança renasça em seu coração. Salve esta mensagem e compartilhe quem precisa lembrar que não está sozinho.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculodeesperanca #futuro #esperanca",
+     "tags": [
+      "versículo de esperança",
+      "versículos de esperança",
+      "futuro",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "esperanca",
+      "jeremias"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-alegria-2",
+    "title": "Celebrar",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Porque Ele Vive (hino)",
+     "artist": "Harpa Cristã / vários intérpretes"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 22.82,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-01/2026-12-01-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "verse: Groq tentativa 1 descartada: conteúdo repetido",
+    "verse: Groq tentativa 2 descartada: conteúdo repetido"
+   ],
+   "error": null
+  }
+ ]
 }
