@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-12-01T16:02:30+00:00",
+ "updated_at": "2026-12-01T16:40:11+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-01-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-01",
+   "time": "13:30",
+   "title": "Qual era o nome do rei de Moabe mencionado no capítulo?",
+   "hook": "Desafio bíblico do dia",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1467031038972055"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-01-4-quiz": {
    "type": "quiz",
    "date": "2026-12-01",
@@ -27,15 +44,15 @@
     "watch_time_s": 0.0
    },
    "facebook": {
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
-    "views": 87,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 15.3
+    "views": 172,
+    "avg_watch_s": 4.2,
+    "watch_time_s": 541.3
    },
    "youtube": {
     "views": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -51,7 +68,7 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 251,
+    "views": 255,
     "avg_watch_s": 3.4,
     "watch_time_s": 713.5
    }
@@ -69,12 +86,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 254,
+    "views": 255,
     "avg_watch_s": 3.9,
-    "watch_time_s": 829.9
+    "watch_time_s": 835.9
    },
    "youtube": {
-    "views": 16,
+    "views": 20,
     "likes": 1,
     "comments": 0
    }
@@ -204,9 +221,9 @@
    "facebook": {
     "likes": 4,
     "comments": 1,
-    "views": 289,
+    "views": 290,
     "avg_watch_s": 5.1,
-    "watch_time_s": 1119.3
+    "watch_time_s": 1120.3
    },
    "youtube": {
     "views": 94,
@@ -437,7 +454,7 @@
    },
    "youtube": {
     "views": 76,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
    }
   },
@@ -7314,7 +7331,7 @@
     "youtube": "https://youtube.com/shorts/vhMKE2C2yT0"
    },
    "youtube": {
-    "views": 51,
+    "views": 52,
     "likes": 1,
     "comments": 0
    }
