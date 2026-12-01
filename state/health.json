@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-01T16:40:15+00:00",
+ "updated_at": "2026-12-01T18:15:14+00:00",
  "date": "2026-12-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-01-6-truefalse",
+   "date": "2026-12-01",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-01T15:05",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-01T18:05:40+00:00",
+    "instagram": "2026-12-01T18:07:17+00:00",
+    "facebook": "2026-12-01T18:07:24+00:00",
+    "stories": "2026-12-01T18:07:59+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/vJsfsKfPQkE",
+    "instagram": "https://www.instagram.com/reel/DgalcTjshyB/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/29060383536958787",
+    "stories": "story 18100619555133027"
+   },
+   "title": "O que um dos discípulos pediu a Jesus ao vê-lo terminar de orar?"
+  },
   {
    "id": "2026-12-01-5-quiz",
    "date": "2026-12-01",
