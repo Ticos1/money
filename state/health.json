@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-01T00:43:16+00:00",
- "date": "2026-11-30",
+ "updated_at": "2026-12-01T09:04:18+00:00",
+ "date": "2026-12-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 7,
+  "used": 5,
   "max": 20,
   "enabled": true
  },
@@ -16,8 +16,8 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 525,
-   "days_left": 525,
+   "fresh": 524,
+   "days_left": 524,
    "warn": false
   },
   {
@@ -30,14 +30,14 @@
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 776,
-   "days_left": 86,
+   "fresh": 768,
+   "days_left": 85,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 818,
+   "fresh": 810,
    "days_left": 90,
    "warn": false
   },
@@ -49,254 +49,6 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-11-30-10-truefalse",
-   "date": "2026-11-30",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-11-30T21:34",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-01T00:35:44+00:00",
-    "stories": "2026-12-01T00:36:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2349916212518748",
-    "stories": "story 18453140332135514"
-   },
-   "title": "Que oferta pela culpa os filisteus enviaram junto com a arca?"
-  },
-  {
-   "id": "2026-11-30-9-quiz",
-   "date": "2026-11-30",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-11-30T19:53",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-30T22:55:49+00:00",
-    "instagram": "2026-11-30T22:56:25+00:00",
-    "facebook": "2026-11-30T22:56:29+00:00",
-    "stories": "2026-11-30T22:57:01+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/r-_tpzishCY",
-    "instagram": "https://www.instagram.com/reel/DgYhvLUhhxS/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2157463224861954",
-    "stories": "story 18656113393005977"
-   },
-   "title": "Qual é o objeto que o SENHOR ama mais que todas as habitações de Jacó?"
-  },
-  {
-   "id": "2026-11-30-8-truefalse",
-   "date": "2026-11-30",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-11-30T18:35",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-30T21:35:40+00:00",
-    "instagram": null,
-    "facebook": "2026-11-30T21:35:44+00:00",
-    "stories": "2026-11-30T21:36:16+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/YxTbClwRI6s",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/956231170904090",
-    "stories": "story 18353188147282077"
-   },
-   "title": "Segundo Paulo a Timóteo, o que é raiz de todos os tipos de males?"
-  },
-  {
-   "id": "2026-11-30-7-quiz",
-   "date": "2026-11-30",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-11-30T16:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-11-30T20:00:51+00:00",
-    "stories": "2026-11-30T20:01:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1216693704356087",
-    "stories": "story 18116141887887960"
-   },
-   "title": "Qual expressão aparece em Isaías 41:10?"
-  },
-  {
-   "id": "2026-11-30-6-truefalse",
-   "date": "2026-11-30",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-11-30T15:09",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-30T18:10:54+00:00",
-    "instagram": "2026-11-30T18:11:20+00:00",
-    "facebook": "2026-11-30T18:11:26+00:00",
-    "stories": "2026-11-30T18:11:58+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/DDcZ906Gu_E",
-    "instagram": "https://www.instagram.com/reel/DgYBIgnAbUP/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29591680450450983",
-    "stories": "story 18120566993323232"
-   },
-   "title": "Quantos anos Jesus tinha, aproximadamente, quando começou a ensinar?"
-  },
-  {
-   "id": "2026-11-30-5-quiz",
-   "date": "2026-11-30",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-11-30T13:28",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-11-30T16:31:01+00:00",
-    "stories": "2026-11-30T16:32:31+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1927318372035371",
-    "stories": "story 18418444462090569"
-   },
-   "title": "Qual versículo menciona a glória que apareceu ao povo?"
-  },
-  {
-   "id": "2026-11-30-4-quiz",
-   "date": "2026-11-30",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-11-30T11:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-30T15:00:48+00:00",
-    "instagram": "2026-11-30T15:01:23+00:00",
-    "facebook": "2026-11-30T15:01:27+00:00",
-    "stories": "2026-11-30T15:01:59+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/fhHdS3L4pe4",
-    "instagram": "https://www.instagram.com/reel/DgXrYFMy4L2/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1169122462232381",
-    "stories": "story 18035976878910664"
-   },
-   "title": "Segundo Provérbios, o temor do SENHOR é o princípio de quê?"
-  },
-  {
-   "id": "2026-11-30-3-truefalse",
-   "date": "2026-11-30",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-11-30T09:50",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-11-30T12:50:48+00:00",
-    "stories": "2026-11-30T12:51:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/911009948768298",
-    "stories": "story 17959965759271791"
-   },
-   "title": "Quem reinava na Judeia no lugar de Herodes, o que fez José ter medo de ir para lá?"
-  },
-  {
-   "id": "2026-11-30-2-quiz",
-   "date": "2026-11-30",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-11-30T08:09",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-11-30T11:10:55+00:00",
-    "instagram": null,
-    "facebook": "2026-11-30T11:10:59+00:00",
-    "stories": "2026-11-30T11:12:21+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/pTGJ8t3gvgw",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1077434532027795",
-    "stories": "story 18080497799739999"
-   },
-   "title": "Com quantos anos Josué morreu?"
-  },
-  {
-   "id": "2026-11-30-1-verse",
-   "date": "2026-11-30",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-11-30T06:37",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-11-30T09:41:21+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18136860544667042"
-   },
-   "title": "1 João 4:4"
-  }
- ],
+ "today_done": [],
  "specials": {}
 }
