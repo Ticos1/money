@@ -1,9 +1,24 @@
 {
- "updated_at": "2026-12-02T18:02:31+00:00",
+ "updated_at": "2026-12-02T20:16:26+00:00",
  "notes": [
+  "Facebook: visualizações e tempo médio dos vídeos precisam da permissão read_insights no token (erro: Please reduce the amount of data you're asking for, then retry your request)",
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-02-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-02",
+   "time": "17:00",
+   "title": "Qual cidade é citada como cercada pelos montes?",
+   "hook": "Desafio bíblico do dia",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2696062044235394"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-02-6-truefalse": {
    "type": "truefalse",
    "date": "2026-12-02",
@@ -27,11 +42,8 @@
     "watch_time_s": 0.0
    },
    "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "likes": 2,
+    "comments": 0
    },
    "youtube": {
     "views": 0,
@@ -51,9 +63,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 110,
-    "avg_watch_s": 3.6,
-    "watch_time_s": 159.4
+    "views": 147,
+    "avg_watch_s": 4.1,
+    "watch_time_s": 462.3
    }
   },
   "2026-12-02-4-quiz": {
@@ -80,14 +92,11 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 280,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 1077.5
+    "comments": 0
    },
    "youtube": {
-    "views": 12,
-    "likes": 0,
+    "views": 21,
+    "likes": 2,
     "comments": 0
    }
   },
@@ -103,9 +112,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 274,
+    "views": 278,
     "avg_watch_s": 5.5,
-    "watch_time_s": 1099.4
+    "watch_time_s": 1112.9
    }
   },
   "2026-12-02-2-quiz": {
@@ -121,13 +130,13 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 260,
+    "views": 261,
     "avg_watch_s": 4.6,
-    "watch_time_s": 917.7
+    "watch_time_s": 918.5
    },
    "youtube": {
-    "views": 33,
-    "likes": 0,
+    "views": 52,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -186,7 +195,7 @@
     "watch_time_s": 10.3
    },
    "youtube": {
-    "views": 38,
+    "views": 42,
     "likes": 2,
     "comments": 0
    }
@@ -209,7 +218,7 @@
     "watch_time_s": 1.8
    },
    "youtube": {
-    "views": 61,
+    "views": 64,
     "likes": 3,
     "comments": 0
    }
@@ -225,10 +234,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 346,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 1522.1
+    "comments": 1
    }
   },
   "2026-12-01-6-truefalse": {
@@ -255,13 +261,10 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 1,
-    "views": 353,
-    "avg_watch_s": 5.6,
-    "watch_time_s": 1471.1
+    "comments": 1
    },
    "youtube": {
-    "views": 93,
+    "views": 96,
     "likes": 2,
     "comments": 0
    }
@@ -297,7 +300,7 @@
    "instagram": {
     "likes": 2,
     "comments": 0,
-    "reach": 51,
+    "reach": 52,
     "saved": 0,
     "shares": 0,
     "views": 63,
@@ -307,10 +310,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 0,
-    "views": 262,
-    "avg_watch_s": 5.4,
-    "watch_time_s": 1104.0
+    "comments": 0
    },
    "youtube": {
     "views": 44,
@@ -329,10 +329,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 282,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 876.7
+    "comments": 0
    }
   },
   "2026-12-01-2-quiz": {
@@ -353,7 +350,7 @@
     "watch_time_s": 865.5
    },
    "youtube": {
-    "views": 138,
+    "views": 140,
     "likes": 2,
     "comments": 0
    }
@@ -377,10 +374,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 3,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 14.7
+    "comments": 0
    }
   },
   "2026-11-30-9-quiz": {
@@ -407,10 +401,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 4,
-    "avg_watch_s": 1.1,
-    "watch_time_s": 4.5
+    "comments": 0
    },
    "youtube": {
     "views": 53,
@@ -430,13 +421,10 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    },
    "youtube": {
-    "views": 325,
+    "views": 327,
     "likes": 1,
     "comments": 0
    }
@@ -482,10 +470,7 @@
    },
    "facebook": {
     "likes": 4,
-    "comments": 1,
-    "views": 290,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 1120.3
+    "comments": 1
    },
    "youtube": {
     "views": 117,
@@ -504,10 +489,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 67,
-    "avg_watch_s": 3.2,
-    "watch_time_s": 191.2
+    "comments": 0
    }
   },
   "2026-11-30-4-quiz": {
@@ -556,10 +538,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 1.8,
-    "watch_time_s": 1.8
+    "comments": 0
    }
   },
   "2026-11-30-2-quiz": {
@@ -709,10 +688,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    },
    "youtube": {
     "views": 79,
@@ -731,10 +707,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 63,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 244.6
+    "comments": 0
    }
   },
   "2026-11-29-4-quiz": {
@@ -801,10 +774,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    },
    "youtube": {
     "views": 65,
@@ -846,10 +816,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 1.2,
-    "watch_time_s": 1.2
+    "comments": 0
    }
   },
   "2026-11-28-9-quiz": {
@@ -875,10 +842,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 0.6,
-    "watch_time_s": 0.6
+    "comments": 0
    }
   },
   "2026-11-28-8-truefalse": {
@@ -945,10 +909,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 324,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 1209.3
+    "comments": 0
    },
    "youtube": {
     "views": 177,
@@ -997,10 +958,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 345,
-    "avg_watch_s": 5.3,
-    "watch_time_s": 1367.6
+    "comments": 0
    },
    "youtube": {
     "views": 73,
@@ -1037,10 +995,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 179,
-    "avg_watch_s": 4.8,
-    "watch_time_s": 687.3
+    "comments": 0
    },
    "youtube": {
     "views": 86,
@@ -1142,10 +1097,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 99,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 414.8
+    "comments": 0
    }
   },
   "2026-11-27-6-truefalse": {
@@ -1194,10 +1146,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    }
   },
   "2026-11-27-4-quiz": {
@@ -1294,10 +1243,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    }
   },
   "2026-11-26-9-quiz": {
@@ -1324,10 +1270,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 4,
-    "avg_watch_s": 9.7,
-    "watch_time_s": 19.5
+    "comments": 0
    },
    "youtube": {
     "views": 53,
@@ -1347,10 +1290,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    },
    "youtube": {
     "views": 89,
@@ -1399,10 +1339,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 107,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 410.0
+    "comments": 0
    },
    "youtube": {
     "views": 130,
@@ -1451,10 +1388,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    },
    "youtube": {
     "views": 64,
@@ -1596,10 +1530,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 14.8,
-    "watch_time_s": 14.8
+    "comments": 0
    }
   },
   "2026-11-25-6-truefalse": {
@@ -1626,10 +1557,7 @@
    },
    "facebook": {
     "likes": 6,
-    "comments": 0,
-    "views": 737,
-    "avg_watch_s": 7.3,
-    "watch_time_s": 3736.4
+    "comments": 0
    },
    "youtube": {
     "views": 231,
@@ -1648,10 +1576,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 334,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 1286.3
+    "comments": 0
    }
   },
   "2026-11-25-4-quiz": {
@@ -1678,10 +1603,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 263,
-    "avg_watch_s": 3.7,
-    "watch_time_s": 831.1
+    "comments": 0
    },
    "youtube": {
     "views": 112,
@@ -1700,10 +1622,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 335,
-    "avg_watch_s": 4.7,
-    "watch_time_s": 1203.8
+    "comments": 0
    }
   },
   "2026-11-25-2-quiz": {
@@ -1748,10 +1667,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 4,
-    "avg_watch_s": 4.8,
-    "watch_time_s": 14.5
+    "comments": 0
    }
   },
   "2026-11-24-9-quiz": {
@@ -1778,10 +1694,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 11,
-    "avg_watch_s": 11.8,
-    "watch_time_s": 70.6
+    "comments": 0
    },
    "youtube": {
     "views": 124,
@@ -1823,10 +1736,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 298,
-    "avg_watch_s": 4.4,
-    "watch_time_s": 1055.3
+    "comments": 0
    }
   },
   "2026-11-24-6-truefalse": {
@@ -1853,10 +1763,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 340,
-    "avg_watch_s": 4.5,
-    "watch_time_s": 1190.8
+    "comments": 0
    },
    "youtube": {
     "views": 184,
@@ -1905,10 +1812,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 305,
-    "avg_watch_s": 4.8,
-    "watch_time_s": 1152.2
+    "comments": 0
    },
    "youtube": {
     "views": 117,
@@ -1945,10 +1849,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 311,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 1354.6
+    "comments": 0
    },
    "youtube": {
     "views": 116,
@@ -1975,10 +1876,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 9.9
+    "comments": 0
    }
   },
   "2026-11-23-9-quiz": {
@@ -2050,10 +1948,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 0,
-    "views": 311,
-    "avg_watch_s": 4.2,
-    "watch_time_s": 1083.2
+    "comments": 0
    }
   },
   "2026-11-23-6-truefalse": {
@@ -2154,10 +2049,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 303,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 984.2
+    "comments": 0
    }
   },
   "2026-11-23-2-quiz": {
@@ -2255,10 +2147,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 7,
-    "avg_watch_s": 8.4,
-    "watch_time_s": 42.1
+    "comments": 0
    },
    "youtube": {
     "views": 326,
@@ -2307,10 +2196,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 348,
-    "avg_watch_s": 4.5,
-    "watch_time_s": 1202.3
+    "comments": 0
    },
    "youtube": {
     "views": 173,
@@ -2359,10 +2245,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 304,
-    "avg_watch_s": 4.2,
-    "watch_time_s": 1028.0
+    "comments": 0
    },
    "youtube": {
     "views": 79,
@@ -2381,10 +2264,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 306,
-    "avg_watch_s": 3.6,
-    "watch_time_s": 884.0
+    "comments": 0
    }
   },
   "2026-11-22-2-quiz": {
@@ -2513,10 +2393,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 406,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 1619.6
+    "comments": 0
    }
   },
   "2026-11-21-6-truefalse": {
@@ -2617,10 +2494,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 303,
-    "avg_watch_s": 4.1,
-    "watch_time_s": 970.1
+    "comments": 0
    }
   },
   "2026-11-21-2-quiz": {
@@ -2695,10 +2569,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 3,
-    "avg_watch_s": 2.2,
-    "watch_time_s": 6.5
+    "comments": 0
    },
    "youtube": {
     "views": 92,
@@ -2740,10 +2611,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 8.2,
-    "watch_time_s": 8.2
+    "comments": 0
    }
   },
   "2026-11-20-6-truefalse": {
@@ -2822,10 +2690,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 470,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 1465.5
+    "comments": 0
    },
    "youtube": {
     "views": 0,
@@ -2892,10 +2757,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 2.7,
-    "watch_time_s": 5.4
+    "comments": 0
    }
   },
   "2026-11-19-9-quiz": {
@@ -2922,10 +2784,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 7.6,
-    "watch_time_s": 7.6
+    "comments": 0
    },
    "youtube": {
     "views": 132,
@@ -2968,9 +2827,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 287,
+    "views": 288,
     "avg_watch_s": 4.1,
-    "watch_time_s": 944.5
+    "watch_time_s": 945.2
    }
   },
   "2026-11-19-6-truefalse": {
@@ -2997,10 +2856,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 346,
-    "avg_watch_s": 4.5,
-    "watch_time_s": 1188.6
+    "comments": 0
    },
    "youtube": {
     "views": 248,
@@ -3019,10 +2875,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 0,
-    "views": 311,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 1055.8
+    "comments": 0
    }
   },
   "2026-11-19-4-quiz": {
@@ -3224,10 +3077,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 293,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 1121.3
+    "comments": 0
    },
    "youtube": {
     "views": 265,
@@ -3246,10 +3096,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    }
   },
   "2026-11-18-4-quiz": {
@@ -3473,10 +3320,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 293,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 1093.4
+    "comments": 0
    }
   },
   "2026-11-17-4-quiz": {
@@ -3525,10 +3369,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 310,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 1146.6
+    "comments": 0
    }
   },
   "2026-11-17-2-quiz": {
@@ -3670,10 +3511,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 376,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 1279.7
+    "comments": 0
    },
    "youtube": {
     "views": 19,
@@ -3692,10 +3530,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 2.9,
-    "watch_time_s": 5.8
+    "comments": 0
    }
   },
   "2026-11-16-4-quiz": {
@@ -3744,10 +3579,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 275,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 859.5
+    "comments": 0
    }
   },
   "2026-11-16-2-quiz": {
@@ -3792,10 +3624,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    }
   },
   "2026-11-15-9-quiz": {
@@ -3822,10 +3651,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 2.2,
-    "watch_time_s": 2.2
+    "comments": 0
    },
    "youtube": {
     "views": 39,
@@ -3911,10 +3737,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 1,
-    "views": 281,
-    "avg_watch_s": 7.1,
-    "watch_time_s": 1673.0
+    "comments": 1
    }
   },
   "2026-11-15-4-quiz": {
@@ -3941,10 +3764,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 275,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 940.1
+    "comments": 0
    },
    "youtube": {
     "views": 57,
@@ -3981,10 +3801,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 3,
-    "avg_watch_s": 1.0,
-    "watch_time_s": 3.0
+    "comments": 0
    },
    "youtube": {
     "views": 32,
@@ -4055,10 +3872,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 4,
-    "avg_watch_s": 8.1,
-    "watch_time_s": 16.1
+    "comments": 0
    }
   },
   "2026-11-14-8-fill": {
@@ -4117,10 +3931,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 464,
-    "avg_watch_s": 7.7,
-    "watch_time_s": 2439.3
+    "comments": 0
    },
    "youtube": {
     "views": 382,
@@ -4306,10 +4117,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 845,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 3634.1
+    "comments": 0
    }
   },
   "2026-11-13-6-truefalse": {
@@ -4458,10 +4266,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 2.7,
-    "watch_time_s": 5.3
+    "comments": 0
    }
   },
   "2026-11-12-9-quiz": {
@@ -4577,10 +4382,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 250,
-    "avg_watch_s": 4.0,
-    "watch_time_s": 890.5
+    "comments": 0
    }
   },
   "2026-11-12-4-quiz": {
@@ -4677,10 +4479,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 7.6,
-    "watch_time_s": 7.6
+    "comments": 0
    }
   },
   "2026-11-11-9-quiz": {
@@ -4774,10 +4573,7 @@
    },
    "facebook": {
     "likes": 5,
-    "comments": 0,
-    "views": 1376,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 5433.4
+    "comments": 0
    },
    "youtube": {
     "views": 1,
@@ -4896,10 +4692,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 8.6,
-    "watch_time_s": 8.6
+    "comments": 0
    }
   },
   "2026-11-10-9-quiz": {
@@ -4993,10 +4786,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 355,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 1340.4
+    "comments": 0
    },
    "youtube": {
     "views": 7,
@@ -5045,10 +4835,7 @@
    },
    "facebook": {
     "likes": 6,
-    "comments": 1,
-    "views": 1691,
-    "avg_watch_s": 7.5,
-    "watch_time_s": 8974.9
+    "comments": 1
    },
    "youtube": {
     "views": 4,
@@ -5067,10 +4854,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 0,
-    "views": 385,
-    "avg_watch_s": 5.8,
-    "watch_time_s": 1631.5
+    "comments": 0
    }
   },
   "2026-11-10-2-quiz": {
@@ -5234,10 +5018,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 226,
-    "avg_watch_s": 3.1,
-    "watch_time_s": 656.9
+    "comments": 0
    }
   },
   "2026-11-09-4-quiz": {
@@ -5264,10 +5045,7 @@
    },
    "facebook": {
     "likes": 12,
-    "comments": 0,
-    "views": 2163,
-    "avg_watch_s": 5.8,
-    "watch_time_s": 9561.1
+    "comments": 0
    },
    "youtube": {
     "views": 82,
@@ -5286,10 +5064,7 @@
    },
    "facebook": {
     "likes": 5,
-    "comments": 1,
-    "views": 1345,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 4513.1
+    "comments": 1
    }
   },
   "2026-11-09-2-quiz": {
@@ -5334,10 +5109,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 1.3,
-    "watch_time_s": 1.3
+    "comments": 0
    }
   },
   "2026-11-08-9-quiz": {
@@ -5431,10 +5203,7 @@
    },
    "facebook": {
     "likes": 6,
-    "comments": 0,
-    "views": 1270,
-    "avg_watch_s": 5.4,
-    "watch_time_s": 5224.0
+    "comments": 0
    },
    "youtube": {
     "views": 56,
@@ -5483,10 +5252,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 8,
-    "avg_watch_s": 26.6,
-    "watch_time_s": 79.8
+    "comments": 0
    },
    "youtube": {
     "views": 160,
@@ -5523,10 +5289,7 @@
    },
    "facebook": {
     "likes": 12,
-    "comments": 0,
-    "views": 1522,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 5907.9
+    "comments": 0
    },
    "youtube": {
     "views": 46,
@@ -5597,10 +5360,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 3,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 11.6
+    "comments": 0
    }
   },
   "2026-11-07-8-fill": {
@@ -5711,10 +5471,7 @@
    },
    "facebook": {
     "likes": 4,
-    "comments": 1,
-    "views": 1090,
-    "avg_watch_s": 5.8,
-    "watch_time_s": 4526.8
+    "comments": 1
    },
    "youtube": {
     "views": 268,
@@ -5733,10 +5490,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 343,
-    "avg_watch_s": 4.1,
-    "watch_time_s": 1146.1
+    "comments": 0
    }
   },
   "2026-11-07-2-quiz": {
@@ -5878,10 +5632,7 @@
    },
    "facebook": {
     "likes": 9,
-    "comments": 0,
-    "views": 1436,
-    "avg_watch_s": 5.0,
-    "watch_time_s": 5794.3
+    "comments": 0
    },
    "youtube": {
     "views": 172,
@@ -5900,10 +5651,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 231,
-    "avg_watch_s": 3.6,
-    "watch_time_s": 722.9
+    "comments": 0
    }
   },
   "2026-11-06-4-quiz": {
@@ -5930,10 +5678,7 @@
    },
    "facebook": {
     "likes": 6,
-    "comments": 1,
-    "views": 1512,
-    "avg_watch_s": 5.6,
-    "watch_time_s": 6392.2
+    "comments": 1
    },
    "youtube": {
     "views": 137,
@@ -6000,10 +5745,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 4,
-    "avg_watch_s": 13.4,
-    "watch_time_s": 26.8
+    "comments": 0
    }
   },
   "2026-11-05-9-quiz": {
@@ -6067,10 +5809,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 794,
-    "avg_watch_s": 4.7,
-    "watch_time_s": 2878.5
+    "comments": 0
    }
   },
   "2026-11-05-6-truefalse": {
@@ -6171,10 +5910,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 5,
-    "avg_watch_s": 8.2,
-    "watch_time_s": 24.5
+    "comments": 0
    }
   },
   "2026-11-05-2-quiz": {
@@ -6189,10 +5925,7 @@
    },
    "facebook": {
     "likes": 10,
-    "comments": 0,
-    "views": 1568,
-    "avg_watch_s": 6.2,
-    "watch_time_s": 7262.3
+    "comments": 0
    },
    "youtube": {
     "views": 46,
@@ -6219,10 +5952,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 3,
-    "avg_watch_s": 8.4,
-    "watch_time_s": 25.2
+    "comments": 0
    }
   },
   "2026-11-04-9-quiz": {
@@ -6286,10 +6016,7 @@
    },
    "facebook": {
     "likes": 10,
-    "comments": 1,
-    "views": 2013,
-    "avg_watch_s": 6.7,
-    "watch_time_s": 9488.6
+    "comments": 1
    }
   },
   "2026-11-04-6-truefalse": {
@@ -6316,10 +6043,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 325,
-    "avg_watch_s": 4.4,
-    "watch_time_s": 1101.5
+    "comments": 0
    },
    "youtube": {
     "views": 103,
@@ -6338,10 +6062,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 5,
-    "avg_watch_s": 11.3,
-    "watch_time_s": 45.0
+    "comments": 0
    }
   },
   "2026-11-04-4-quiz": {
@@ -6438,10 +6159,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 6.9,
-    "watch_time_s": 6.9
+    "comments": 0
    }
   },
   "2026-11-03-9-quiz": {
@@ -6468,10 +6186,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 8,
-    "avg_watch_s": 9.9,
-    "watch_time_s": 49.6
+    "comments": 0
    },
    "youtube": {
     "views": 114,
@@ -6505,10 +6220,7 @@
    },
    "facebook": {
     "likes": 15,
-    "comments": 1,
-    "views": 2105,
-    "avg_watch_s": 6.3,
-    "watch_time_s": 10015.4
+    "comments": 1
    }
   },
   "2026-11-03-6-truefalse": {
@@ -6557,10 +6269,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 222,
-    "avg_watch_s": 5.8,
-    "watch_time_s": 1097.1
+    "comments": 0
    }
   },
   "2026-11-03-4-quiz": {
@@ -6627,10 +6336,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 265,
-    "avg_watch_s": 3.5,
-    "watch_time_s": 785.7
+    "comments": 0
    },
    "youtube": {
     "views": 95,
@@ -6806,10 +6512,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 452,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 1595.5
+    "comments": 0
    },
    "youtube": {
     "views": 129,
@@ -6846,10 +6549,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 10,
-    "avg_watch_s": 77.0,
-    "watch_time_s": 308.1
+    "comments": 0
    },
    "youtube": {
     "views": 162,
@@ -7025,10 +6725,7 @@
    },
    "facebook": {
     "likes": 5,
-    "comments": 1,
-    "views": 1335,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 5439.9
+    "comments": 1
    },
    "youtube": {
     "views": 211,
@@ -7047,10 +6744,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 10,
-    "avg_watch_s": 42.1,
-    "watch_time_s": 168.6
+    "comments": 0
    }
   },
   "2026-11-01-2-quiz": {
@@ -7065,10 +6759,7 @@
    },
    "facebook": {
     "likes": 12,
-    "comments": 0,
-    "views": 1980,
-    "avg_watch_s": 6.0,
-    "watch_time_s": 8989.8
+    "comments": 0
    },
    "youtube": {
     "views": 120,
@@ -7171,10 +6862,7 @@
    },
    "facebook": {
     "likes": 8,
-    "comments": 0,
-    "views": 1520,
-    "avg_watch_s": 6.1,
-    "watch_time_s": 6941.7
+    "comments": 0
    }
   },
   "2026-10-31-6-truefalse": {
@@ -7253,10 +6941,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 1,
-    "views": 266,
-    "avg_watch_s": 5.0,
-    "watch_time_s": 1047.4
+    "comments": 1
    },
    "youtube": {
     "views": 63,
@@ -7323,10 +7008,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 10,
-    "avg_watch_s": 8.7,
-    "watch_time_s": 52.5
+    "comments": 0
    }
   },
   "2026-10-30-9-quiz": {
@@ -7639,10 +7321,7 @@
    },
    "facebook": {
     "likes": 4,
-    "comments": 0,
-    "views": 1449,
-    "avg_watch_s": 5.9,
-    "watch_time_s": 6105.0
+    "comments": 0
    },
    "youtube": {
     "views": 192,
@@ -7713,10 +7392,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 280,
-    "avg_watch_s": 5.5,
-    "watch_time_s": 1131.8
+    "comments": 0
    }
   },
   "2026-10-29-2-quiz": {
@@ -7731,10 +7407,7 @@
    },
    "facebook": {
     "likes": 4,
-    "comments": 0,
-    "views": 543,
-    "avg_watch_s": 5.0,
-    "watch_time_s": 2193.2
+    "comments": 0
    },
    "youtube": {
     "views": 39,
@@ -7828,10 +7501,7 @@
    },
    "facebook": {
     "likes": 9,
-    "comments": 1,
-    "views": 1418,
-    "avg_watch_s": 6.2,
-    "watch_time_s": 6250.7
+    "comments": 1
    }
   },
   "2026-10-28-6-truefalse": {
@@ -7910,10 +7580,7 @@
    },
    "facebook": {
     "likes": 13,
-    "comments": 1,
-    "views": 1763,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 7689.0
+    "comments": 1
    },
    "youtube": {
     "views": 6,
@@ -7950,10 +7617,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 250,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 913.0
+    "comments": 0
    },
    "youtube": {
     "views": 74,
@@ -8047,10 +7711,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 502,
-    "avg_watch_s": 5.4,
-    "watch_time_s": 2141.7
+    "comments": 0
    }
   },
   "2026-10-27-6-truefalse": {
@@ -8077,10 +7738,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 1,
-    "views": 728,
-    "avg_watch_s": 6.2,
-    "watch_time_s": 3330.0
+    "comments": 1
    },
    "youtube": {
     "views": 371,
@@ -8266,10 +7924,7 @@
    },
    "facebook": {
     "likes": 8,
-    "comments": 1,
-    "views": 1375,
-    "avg_watch_s": 5.8,
-    "watch_time_s": 5928.4
+    "comments": 1
    }
   },
   "2026-10-26-6-truefalse": {
@@ -8296,10 +7951,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 321,
-    "avg_watch_s": 3.8,
-    "watch_time_s": 993.4
+    "comments": 0
    },
    "youtube": {
     "views": 24,
@@ -8348,10 +8000,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 263,
-    "avg_watch_s": 4.2,
-    "watch_time_s": 898.4
+    "comments": 0
    },
    "youtube": {
     "views": 19,
@@ -8388,10 +8037,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 548,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 1993.8
+    "comments": 0
    },
    "youtube": {
     "views": 33,
@@ -8485,10 +8131,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 4,
-    "avg_watch_s": 3.8,
-    "watch_time_s": 15.2
+    "comments": 0
    }
   },
   "2026-10-25-6-truefalse": {
@@ -8681,10 +8324,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 11.2,
-    "watch_time_s": 11.2
+    "comments": 0
    }
   },
   "2026-10-24-8-fill": {
@@ -8713,10 +8353,7 @@
    },
    "facebook": {
     "likes": 9,
-    "comments": 0,
-    "views": 1722,
-    "avg_watch_s": 6.0,
-    "watch_time_s": 7683.8
+    "comments": 0
    }
   },
   "2026-10-24-6-truefalse": {
@@ -8795,10 +8432,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 7.4,
-    "watch_time_s": 7.4
+    "comments": 0
    },
    "youtube": {
     "views": 56,
@@ -8932,10 +8566,7 @@
    },
    "facebook": {
     "likes": 8,
-    "comments": 0,
-    "views": 1910,
-    "avg_watch_s": 5.9,
-    "watch_time_s": 8287.5
+    "comments": 0
    }
   },
   "2026-10-23-6-truefalse": {
@@ -9014,10 +8645,7 @@
    },
    "facebook": {
     "likes": 9,
-    "comments": 0,
-    "views": 1459,
-    "avg_watch_s": 5.5,
-    "watch_time_s": 5924.5
+    "comments": 0
    },
    "youtube": {
     "views": 42,
@@ -9054,10 +8682,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 506,
-    "avg_watch_s": 7.0,
-    "watch_time_s": 2494.9
+    "comments": 0
    },
    "youtube": {
     "views": 80,
@@ -9084,10 +8709,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 3,
-    "avg_watch_s": 6.0,
-    "watch_time_s": 11.9
+    "comments": 0
    }
   },
   "2026-10-22-9-quiz": {
@@ -9114,10 +8736,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 11,
-    "avg_watch_s": 10.9,
-    "watch_time_s": 65.6
+    "comments": 0
    },
    "youtube": {
     "views": 52,
@@ -9181,10 +8800,7 @@
    },
    "facebook": {
     "likes": 6,
-    "comments": 0,
-    "views": 1442,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 6241.5
+    "comments": 0
    },
    "youtube": {
     "views": 137,
@@ -9203,10 +8819,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 1,
-    "views": 240,
-    "avg_watch_s": 2.8,
-    "watch_time_s": 624.8
+    "comments": 1
    }
   },
   "2026-10-22-4-quiz": {
@@ -9255,10 +8868,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 270,
-    "avg_watch_s": 5.8,
-    "watch_time_s": 1126.7
+    "comments": 0
    }
   },
   "2026-10-22-2-quiz": {
@@ -9273,10 +8883,7 @@
    },
    "facebook": {
     "likes": 4,
-    "comments": 0,
-    "views": 389,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 1435.5
+    "comments": 0
    },
    "youtube": {
     "views": 32,
@@ -9303,10 +8910,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    }
   },
   "2026-10-21-9-quiz": {
@@ -9333,10 +8937,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    },
    "youtube": {
     "views": 61,
@@ -9370,10 +8971,7 @@
    },
    "facebook": {
     "likes": 5,
-    "comments": 0,
-    "views": 992,
-    "avg_watch_s": 5.8,
-    "watch_time_s": 4335.1
+    "comments": 0
    }
   },
   "2026-10-21-6-truefalse": {
@@ -9552,10 +9150,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 5,
-    "avg_watch_s": 8.1,
-    "watch_time_s": 24.4
+    "comments": 0
    },
    "youtube": {
     "views": 103,
@@ -9641,10 +9236,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 267,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 1209.1
+    "comments": 0
    }
   },
   "2026-10-20-4-quiz": {
@@ -9693,10 +9285,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 1,
-    "views": 8,
-    "avg_watch_s": 8.3,
-    "watch_time_s": 41.4
+    "comments": 1
    }
   },
   "2026-10-20-2-quiz": {
@@ -9860,10 +9449,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 230,
-    "avg_watch_s": 3.0,
-    "watch_time_s": 624.0
+    "comments": 0
    }
   },
   "2026-10-19-4-quiz": {
@@ -9930,10 +9516,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 0,
-    "views": 350,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 1285.4
+    "comments": 0
    },
    "youtube": {
     "views": 64,
@@ -9960,10 +9543,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 1.5,
-    "watch_time_s": 1.5
+    "comments": 0
    }
   },
   "2026-10-18-9-quiz": {
@@ -9990,10 +9570,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 9.9
+    "comments": 0
    },
    "youtube": {
     "views": 54,
@@ -10079,10 +9656,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 260,
-    "avg_watch_s": 2.8,
-    "watch_time_s": 699.8
+    "comments": 0
    }
   },
   "2026-10-18-4-quiz": {
@@ -10131,10 +9705,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 1,
-    "views": 486,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 2050.8
+    "comments": 1
    }
   },
   "2026-10-18-2-quiz": {
@@ -10149,10 +9720,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 449,
-    "avg_watch_s": 4.5,
-    "watch_time_s": 1591.6
+    "comments": 0
    },
    "youtube": {
     "views": 48,
@@ -10223,10 +9791,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 307,
-    "avg_watch_s": 2.6,
-    "watch_time_s": 744.9
+    "comments": 0
    }
   },
   "2026-10-17-7-fill": {
@@ -10342,10 +9907,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 250,
-    "avg_watch_s": 2.6,
-    "watch_time_s": 622.8
+    "comments": 0
    }
   },
   "2026-10-17-2-quiz-v2": {
@@ -10402,10 +9964,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 1.1,
-    "watch_time_s": 1.1
+    "comments": 0
    }
   },
   "2026-10-16-9-quiz": {
@@ -10432,10 +9991,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 1,
-    "avg_watch_s": 0.1,
-    "watch_time_s": 0.1
+    "comments": 0
    },
    "youtube": {
     "views": 18,
@@ -10502,10 +10058,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 233,
-    "avg_watch_s": 2.7,
-    "watch_time_s": 595.1
+    "comments": 0
    },
    "youtube": {
     "views": 33,
@@ -10565,10 +10118,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 223,
-    "avg_watch_s": 4.5,
-    "watch_time_s": 845.0
+    "comments": 0
    }
   },
   "2026-10-16-4-quiz": {
@@ -10857,10 +10407,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 445,
-    "avg_watch_s": 3.3,
-    "watch_time_s": 1350.2
+    "comments": 0
    }
   },
   "2026-10-15-5-curiosity": {
@@ -10951,10 +10498,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 3,
-    "avg_watch_s": 1.8,
-    "watch_time_s": 3.5
+    "comments": 0
    },
    "youtube": {
     "views": 23,
@@ -10986,10 +10530,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 465,
-    "avg_watch_s": 2.1,
-    "watch_time_s": 923.6
+    "comments": 0
    },
    "youtube": {
     "views": 9,
@@ -11178,10 +10719,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 368,
-    "avg_watch_s": 3.5,
-    "watch_time_s": 1165.4
+    "comments": 0
    }
   },
   "2026-10-14-5-curiosity": {
@@ -11207,10 +10745,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 113,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 496.9
+    "comments": 0
    }
   },
   "2026-10-14-4-quiz": {
@@ -11237,10 +10772,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 227,
-    "avg_watch_s": 2.7,
-    "watch_time_s": 566.0
+    "comments": 0
    },
    "youtube": {
     "views": 3,
@@ -11395,10 +10927,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "comments": 0
    },
    "youtube": {
     "views": 41,
@@ -11430,10 +10959,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "avg_watch_s": 3.5,
-    "watch_time_s": 7.0
+    "comments": 0
    },
    "youtube": {
     "views": 83,
@@ -11465,10 +10991,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 811,
-    "avg_watch_s": 2.6,
-    "watch_time_s": 1936.7
+    "comments": 0
    },
    "youtube": {
     "views": 7,
@@ -11528,10 +11051,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 230,
-    "avg_watch_s": 2.6,
-    "watch_time_s": 552.5
+    "comments": 0
    }
   },
   "2026-10-13-4-quiz": {
@@ -11593,10 +11113,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 211,
-    "avg_watch_s": 2.5,
-    "watch_time_s": 492.0
+    "comments": 0
    },
    "youtube": {
     "views": 16,
@@ -11628,10 +11145,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 1,
-    "views": 258,
-    "avg_watch_s": 2.9,
-    "watch_time_s": 698.2
+    "comments": 1
    },
    "youtube": {
     "views": 7,
@@ -11829,10 +11343,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 585,
-    "avg_watch_s": 2.5,
-    "watch_time_s": 1349.9
+    "comments": 0
    },
    "youtube": {
     "views": 9,
@@ -11971,10 +11482,7 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 217,
-    "avg_watch_s": 2.2,
-    "watch_time_s": 441.8
+    "comments": 0
    },
    "youtube": {
     "views": 5,
@@ -12201,10 +11709,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 1,
-    "views": 783,
-    "avg_watch_s": 2.8,
-    "watch_time_s": 1959.2
+    "comments": 1
    },
    "youtube": {
     "views": 12,
@@ -12236,10 +11741,7 @@
    },
    "facebook": {
     "likes": 4,
-    "comments": 0,
-    "views": 915,
-    "avg_watch_s": 3.2,
-    "watch_time_s": 2641.8
+    "comments": 0
    },
    "youtube": {
     "views": 10,
@@ -12378,10 +11880,7 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0,
-    "views": 11,
-    "avg_watch_s": 5.0,
-    "watch_time_s": 49.9
+    "comments": 0
    },
    "youtube": {
     "views": 19,
@@ -12566,10 +12065,7 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 1,
-    "views": 362,
-    "avg_watch_s": 2.5,
-    "watch_time_s": 838.8
+    "comments": 1
    },
    "youtube": {
     "views": 43,
@@ -12636,10 +12132,7 @@
    },
    "facebook": {
     "likes": 3,
-    "comments": 1,
-    "views": 595,
-    "avg_watch_s": 2.3,
-    "watch_time_s": 1288.1
+    "comments": 1
    },
    "youtube": {
     "views": 80,
