@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-02T00:36:38+00:00",
- "date": "2026-12-01",
+ "updated_at": "2026-12-02T09:04:41+00:00",
+ "date": "2026-12-02",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 5,
+  "used": 3,
   "max": 20,
   "enabled": true
  },
@@ -16,8 +16,8 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 524,
-   "days_left": 524,
+   "fresh": 523,
+   "days_left": 523,
    "warn": false
   },
   {
@@ -30,15 +30,15 @@
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 768,
-   "days_left": 85,
+   "fresh": 761,
+   "days_left": 84,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 810,
-   "days_left": 90,
+   "fresh": 803,
+   "days_left": 89,
    "warn": false
   },
   {
@@ -49,254 +49,6 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-01-10-truefalse",
-   "date": "2026-12-01",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-01T21:28",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-02T00:30:46+00:00",
-    "stories": "2026-12-02T00:31:19+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1472523210872786",
-    "stories": "story 18127381418474355"
-   },
-   "title": "Como passou a ser chamado o campo comprado com as moedas devolvidas por Judas?"
-  },
-  {
-   "id": "2026-12-01-9-quiz",
-   "date": "2026-12-01",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-01T20:05",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-01T23:05:42+00:00",
-    "instagram": "2026-12-01T23:06:16+00:00",
-    "facebook": "2026-12-01T23:06:21+00:00",
-    "stories": "2026-12-01T23:06:52+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/pdAjGGwBh7I",
-    "instagram": "https://www.instagram.com/reel/DgbHqOlJ2WC/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1431006628767613",
-    "stories": "story 18157119958537761"
-   },
-   "title": "Qual palavra aparece no versículo 22 indicando quem possuiu a sabedoria?"
-  },
-  {
-   "id": "2026-12-01-8-truefalse",
-   "date": "2026-12-01",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-01T18:27",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-01T21:30:43+00:00",
-    "instagram": null,
-    "facebook": "2026-12-01T21:30:47+00:00",
-    "stories": "2026-12-01T21:32:18+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/8-f1_tLRcFU",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1159124223298163",
-    "stories": "story 18024549155933184"
-   },
-   "title": "Em que os israelitas deviam habitar por sete dias durante a festa do sétimo mês?"
-  },
-  {
-   "id": "2026-12-01-7-quiz",
-   "date": "2026-12-01",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-01T17:00",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-01T20:00:56+00:00",
-    "stories": "2026-12-01T20:01:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2155291898423091",
-    "stories": "story 18102986669438383"
-   },
-   "title": "Para qual cidade Jonas tentou fugir da presença do Senhor?"
-  },
-  {
-   "id": "2026-12-01-6-truefalse",
-   "date": "2026-12-01",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-01T15:05",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-01T18:05:40+00:00",
-    "instagram": "2026-12-01T18:07:17+00:00",
-    "facebook": "2026-12-01T18:07:24+00:00",
-    "stories": "2026-12-01T18:07:59+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/vJsfsKfPQkE",
-    "instagram": "https://www.instagram.com/reel/DgalcTjshyB/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29060383536958787",
-    "stories": "story 18100619555133027"
-   },
-   "title": "O que um dos discípulos pediu a Jesus ao vê-lo terminar de orar?"
-  },
-  {
-   "id": "2026-12-01-5-quiz",
-   "date": "2026-12-01",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-01T13:33",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-01T16:35:43+00:00",
-    "stories": "2026-12-01T16:36:15+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1467031038972055",
-    "stories": "story 18114934439226524"
-   },
-   "title": "Qual era o nome do rei de Moabe mencionado no capítulo?"
-  },
-  {
-   "id": "2026-12-01-4-quiz",
-   "date": "2026-12-01",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-01T12:10",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-01T15:10:58+00:00",
-    "instagram": "2026-12-01T15:11:34+00:00",
-    "facebook": "2026-12-01T15:11:39+00:00",
-    "stories": "2026-12-01T15:12:21+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/ry9NK-1z3tw",
-    "instagram": "https://www.instagram.com/reel/DgaRVSvhHBf/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2278379526353957",
-    "stories": "story 18420267898085978"
-   },
-   "title": "Qual cidade o rei da Assíria tomou, levando Israel cativo?"
-  },
-  {
-   "id": "2026-12-01-3-truefalse",
-   "date": "2026-12-01",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-01T10:00",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-01T13:00:50+00:00",
-    "stories": "2026-12-01T13:01:48+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/3066495560350798",
-    "stories": "story 18167989210497430"
-   },
-   "title": "Sobre o que Deus mandou Ezequiel profetizar no vale?"
-  },
-  {
-   "id": "2026-12-01-2-quiz",
-   "date": "2026-12-01",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-01T07:56",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-01T11:00:43+00:00",
-    "instagram": null,
-    "facebook": "2026-12-01T11:00:47+00:00",
-    "stories": "2026-12-01T11:01:38+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/YqehHKshChs",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1464809815768774",
-    "stories": "story 18136940420507590"
-   },
-   "title": "Como se chamava o lugar dos cativos junto ao rio Quebar aonde Ezequiel chegou?"
-  },
-  {
-   "id": "2026-12-01-1-verse",
-   "date": "2026-12-01",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-01T06:32",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-01T09:36:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18377714572214309"
-   },
-   "title": "Jeremias 29:11"
-  }
- ],
+ "today_done": [],
  "specials": {}
 }
