@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-02T13:01:39+00:00",
+ "updated_at": "2026-12-02T15:02:23+00:00",
  "date": "2026-12-02",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-02-4-quiz",
+   "date": "2026-12-02",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-02T11:52",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-02T14:55:41+00:00",
+    "instagram": "2026-12-02T14:56:17+00:00",
+    "facebook": "2026-12-02T14:56:20+00:00",
+    "stories": "2026-12-02T14:57:33+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/6y4xdm7Ver0",
+    "instagram": "https://www.instagram.com/reel/Dgc0YNvhsAh/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1872804863848758",
+    "stories": "story 17909297484354935"
+   },
+   "title": "Qual palavra descreve o que humilhará o homem no versículo 23?"
+  },
   {
    "id": "2026-12-02-3-truefalse",
    "date": "2026-12-02",
