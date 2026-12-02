@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T15:02:18+00:00",
+ "updated_at": "2026-12-02T15:12:02+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -51,9 +51,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 123,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 330.9
+    "views": 139,
+    "avg_watch_s": 5.3,
+    "watch_time_s": 368.1
    }
   },
   "2026-12-02-2-quiz": {
@@ -69,12 +69,12 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 259,
+    "views": 260,
     "avg_watch_s": 4.7,
     "watch_time_s": 915.8
    },
    "youtube": {
-    "views": 0,
+    "views": 23,
     "likes": 0,
     "comments": 0
    }
@@ -209,7 +209,7 @@
     "watch_time_s": 1471.1
    },
    "youtube": {
-    "views": 80,
+    "views": 85,
     "likes": 2,
     "comments": 0
    }
