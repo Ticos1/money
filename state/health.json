@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-02T09:23:36+00:00",
+ "updated_at": "2026-12-02T11:07:13+00:00",
  "date": "2026-12-02",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-02-2-quiz",
+   "date": "2026-12-02",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-02T07:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-02T11:00:47+00:00",
+    "instagram": null,
+    "facebook": "2026-12-02T11:00:51+00:00",
+    "stories": "2026-12-02T11:01:24+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/t3BN3Q0QRuM",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1424933496076209",
+    "stories": "story 18104623139420215"
+   },
+   "title": "Onde Moisés escondeu o egípcio que havia matado?"
+  },
   {
    "id": "2026-12-02-1-verse",
    "date": "2026-12-02",
