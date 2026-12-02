@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-02T16:48:33+00:00",
+ "updated_at": "2026-12-02T18:02:35+00:00",
  "date": "2026-12-02",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-02-6-truefalse",
+   "date": "2026-12-02",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-02T14:51",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-02T17:55:42+00:00",
+    "instagram": "2026-12-02T17:56:18+00:00",
+    "facebook": "2026-12-02T17:56:24+00:00",
+    "stories": "2026-12-02T17:56:59+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/XcF0Auh7DaQ",
+    "instagram": "https://www.instagram.com/reel/DgdI-xvglAg/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2318590858722939",
+    "stories": "story 18655416691059558"
+   },
+   "title": "Quantas filhas tinha o sacerdote de Midiã?"
+  },
   {
    "id": "2026-12-02-5-quiz",
    "date": "2026-12-02",
