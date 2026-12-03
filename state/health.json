@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-03T13:12:01+00:00",
+ "updated_at": "2026-12-03T15:18:12+00:00",
  "date": "2026-12-03",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-03-4-quiz",
+   "date": "2026-12-03",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-03T12:10",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-03T15:10:45+00:00",
+    "instagram": "2026-12-03T15:11:18+00:00",
+    "facebook": "2026-12-03T15:11:22+00:00",
+    "stories": "2026-12-03T15:11:55+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/q-6biDflpuY",
+    "instagram": "https://www.instagram.com/reel/Dgfa5gnsUFw/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1466846708995174",
+    "stories": "story 17882857581651439"
+   },
+   "title": "Até qual festa Paulo pretendia ficar em Éfeso, segundo 1 Coríntios?"
+  },
   {
    "id": "2026-12-03-3-truefalse",
    "date": "2026-12-03",
