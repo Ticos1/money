@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-12-03T18:01:21+00:00",
+ "updated_at": "2026-12-03T20:04:16+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-03-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "title": "Quantas palmeiras havia em Elim, onde Israel acampou?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/29187609864194865"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-03-6-truefalse": {
    "type": "truefalse",
    "date": "2026-12-03",
@@ -27,14 +44,14 @@
     "watch_time_s": 0.0
    },
    "facebook": {
-    "likes": 0,
+    "likes": 3,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 278,
+    "avg_watch_s": 5.0,
+    "watch_time_s": 750.6
    },
    "youtube": {
-    "views": 0,
+    "views": 22,
     "likes": 0,
     "comments": 0
    }
@@ -70,23 +87,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 8,
+    "reach": 11,
     "saved": 0,
     "shares": 0,
-    "views": 16,
+    "views": 17,
     "total_interactions": 0,
-    "avg_watch_s": 3.5,
-    "watch_time_s": 31.6
+    "avg_watch_s": 3.6,
+    "watch_time_s": 43.0
    },
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 306,
+    "views": 355,
     "avg_watch_s": 5.4,
-    "watch_time_s": 1232.0
+    "watch_time_s": 1458.2
    },
    "youtube": {
-    "views": 4,
+    "views": 35,
     "likes": 0,
     "comments": 0
    }
@@ -103,9 +120,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 282,
-    "avg_watch_s": 6.1,
-    "watch_time_s": 1266.9
+    "views": 323,
+    "avg_watch_s": 6.3,
+    "watch_time_s": 1501.4
    }
   },
   "2026-12-03-2-quiz": {
@@ -121,9 +138,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 262,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 845.2
+    "views": 266,
+    "avg_watch_s": 4.0,
+    "watch_time_s": 862.8
    },
    "youtube": {
     "views": 29,
@@ -226,9 +243,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 245,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 882.3
+    "views": 246,
+    "avg_watch_s": 4.7,
+    "watch_time_s": 890.1
    }
   },
   "2026-12-02-6-truefalse": {
@@ -256,12 +273,12 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 253,
+    "views": 255,
     "avg_watch_s": 3.6,
-    "watch_time_s": 760.5
+    "watch_time_s": 768.5
    },
    "youtube": {
-    "views": 35,
+    "views": 43,
     "likes": 2,
     "comments": 0
    }
@@ -308,12 +325,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 310,
+    "views": 311,
     "avg_watch_s": 5.3,
-    "watch_time_s": 1226.8
+    "watch_time_s": 1228.6
    },
    "youtube": {
-    "views": 54,
+    "views": 53,
     "likes": 3,
     "comments": 0
    }
@@ -353,7 +370,7 @@
     "watch_time_s": 923.8
    },
    "youtube": {
-    "views": 105,
+    "views": 106,
     "likes": 3,
     "comments": 0
    }
@@ -1911,7 +1928,7 @@
     "watch_time_s": 831.1
    },
    "youtube": {
-    "views": 112,
+    "views": 113,
     "likes": 4,
     "comments": 0
    }
@@ -8863,7 +8880,7 @@
     "youtube": "https://youtu.be/bnFOqRYpZxg"
    },
    "youtube": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0
    }
@@ -9461,7 +9478,7 @@
    "facebook": {
     "likes": 11,
     "comments": 3,
-    "views": 1175,
+    "views": 1176,
     "avg_watch_s": 5.6,
     "watch_time_s": 4766.5
    },
