@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T11:05:33+00:00",
+ "updated_at": "2026-12-03T13:12:01+00:00",
  "date": "2026-12-03",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-03-3-truefalse",
+   "date": "2026-12-03",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-03T10:04",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-03T13:06:01+00:00",
+    "stories": "2026-12-03T13:06:58+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1100488343049777",
+    "stories": "story 17943176796401295"
+   },
+   "title": "Qual discípulo, filho de uma judia crente e de pai grego, Paulo encontrou em Listra?"
+  },
   {
    "id": "2026-12-03-2-quiz",
    "date": "2026-12-03",
