@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T16:32:46+00:00",
+ "updated_at": "2026-12-03T17:22:54+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -35,23 +35,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 13,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 1.7,
+    "watch_time_s": 5.2
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 216,
-    "avg_watch_s": 4.0,
-    "watch_time_s": 435.2
+    "views": 285,
+    "avg_watch_s": 4.4,
+    "watch_time_s": 936.5
    },
    "youtube": {
-    "views": 4,
+    "views": 0,
     "likes": 0,
     "comments": 0
    }
@@ -66,11 +66,11 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1100488343049777"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 240,
-    "avg_watch_s": 5.4,
-    "watch_time_s": 911.3
+    "views": 271,
+    "avg_watch_s": 5.9,
+    "watch_time_s": 1156.9
    }
   },
   "2026-12-03-2-quiz": {
@@ -88,10 +88,10 @@
     "comments": 0,
     "views": 262,
     "avg_watch_s": 3.9,
-    "watch_time_s": 844.2
+    "watch_time_s": 845.2
    },
    "youtube": {
-    "views": 29,
+    "views": 31,
     "likes": 1,
     "comments": 0
    }
@@ -135,13 +135,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 13,
+    "reach": 14,
     "saved": 0,
     "shares": 0,
     "views": 16,
     "total_interactions": 0,
     "avg_watch_s": 3.4,
-    "watch_time_s": 44.5
+    "watch_time_s": 48.1
    },
    "facebook": {
     "likes": 0,
@@ -151,7 +151,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 16,
+    "views": 18,
     "likes": 1,
     "comments": 0
    }
@@ -174,7 +174,7 @@
     "watch_time_s": 0.2
    },
    "youtube": {
-    "views": 19,
+    "views": 20,
     "likes": 1,
     "comments": 0
    }
@@ -273,7 +273,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 309,
+    "views": 310,
     "avg_watch_s": 5.3,
     "watch_time_s": 1222.2
    },
@@ -8828,7 +8828,7 @@
     "youtube": "https://youtu.be/bnFOqRYpZxg"
    },
    "youtube": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0
    }
