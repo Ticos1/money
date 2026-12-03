@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-03T00:27:17+00:00",
- "date": "2026-12-02",
+ "updated_at": "2026-12-03T09:03:17+00:00",
+ "date": "2026-12-03",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 3,
+  "used": 2,
   "max": 20,
   "enabled": true
  },
@@ -16,29 +16,29 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 523,
-   "days_left": 523,
+   "fresh": 521,
+   "days_left": 521,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 432,
+   "fresh": 431,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 761,
-   "days_left": 84,
+   "fresh": 754,
+   "days_left": 83,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 803,
-   "days_left": 89,
+   "fresh": 795,
+   "days_left": 88,
    "warn": false
   },
   {
@@ -49,254 +49,6 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-02-10-truefalse",
-   "date": "2026-12-02",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-02T21:20",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-03T00:20:45+00:00",
-    "stories": "2026-12-03T00:21:17+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2312271799694076",
-    "stories": "story 18082265864475394"
-   },
-   "title": "No Salmo 22, sobre o que lançam sortes?"
-  },
-  {
-   "id": "2026-12-02-9-quiz",
-   "date": "2026-12-02",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-02T19:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-02T23:00:50+00:00",
-    "instagram": "2026-12-02T23:01:24+00:00",
-    "facebook": "2026-12-02T23:01:29+00:00",
-    "stories": "2026-12-02T23:02:08+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/8NtuA7i8Uxs",
-    "instagram": "https://www.instagram.com/reel/Dgdr5guu5Ye/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1304263188559516",
-    "stories": "story 18158339872535819"
-   },
-   "title": "Quem subiu primeiro contra os jebuseus e foi feito chefe?"
-  },
-  {
-   "id": "2026-12-02-8-truefalse",
-   "date": "2026-12-02",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-02T18:32",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-02T21:35:37+00:00",
-    "instagram": null,
-    "facebook": "2026-12-02T21:35:41+00:00",
-    "stories": "2026-12-02T21:37:11+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/2u37JYLHHd4",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2505453579979382",
-    "stories": "story 18224052325355285"
-   },
-   "title": "Qual rei da Pérsia fez a proclamação para reconstruir a casa do Senhor?"
-  },
-  {
-   "id": "2026-12-02-7-quiz",
-   "date": "2026-12-02",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-02T17:08",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-02T20:10:48+00:00",
-    "stories": "2026-12-02T20:11:22+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2696062044235394",
-    "stories": "story 18157394032530396"
-   },
-   "title": "Qual cidade é citada como cercada pelos montes?"
-  },
-  {
-   "id": "2026-12-02-6-truefalse",
-   "date": "2026-12-02",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-02T14:51",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-02T17:55:42+00:00",
-    "instagram": "2026-12-02T17:56:18+00:00",
-    "facebook": "2026-12-02T17:56:24+00:00",
-    "stories": "2026-12-02T17:56:59+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/XcF0Auh7DaQ",
-    "instagram": "https://www.instagram.com/reel/DgdI-xvglAg/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2318590858722939",
-    "stories": "story 18655416691059558"
-   },
-   "title": "Quantas filhas tinha o sacerdote de Midiã?"
-  },
-  {
-   "id": "2026-12-02-5-quiz",
-   "date": "2026-12-02",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-02T13:40",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-02T16:40:49+00:00",
-    "stories": "2026-12-02T16:41:34+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1166542049158152",
-    "stories": "story 17905683447608971"
-   },
-   "title": "Segundo Amós, de que seria a fome que Deus enviaria sobre a terra?"
-  },
-  {
-   "id": "2026-12-02-4-quiz",
-   "date": "2026-12-02",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-02T11:52",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-02T14:55:41+00:00",
-    "instagram": "2026-12-02T14:56:17+00:00",
-    "facebook": "2026-12-02T14:56:20+00:00",
-    "stories": "2026-12-02T14:57:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/6y4xdm7Ver0",
-    "instagram": "https://www.instagram.com/reel/Dgc0YNvhsAh/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1872804863848758",
-    "stories": "story 17909297484354935"
-   },
-   "title": "Qual palavra descreve o que humilhará o homem no versículo 23?"
-  },
-  {
-   "id": "2026-12-02-3-truefalse",
-   "date": "2026-12-02",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-02T09:54",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-02T12:55:58+00:00",
-    "stories": "2026-12-02T12:56:32+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1550108493847542",
-    "stories": "story 18117658001233822"
-   },
-   "title": "Em qual cidade estava o homem coxo de nascença curado por Paulo?"
-  },
-  {
-   "id": "2026-12-02-2-quiz",
-   "date": "2026-12-02",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-02T07:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-02T11:00:47+00:00",
-    "instagram": null,
-    "facebook": "2026-12-02T11:00:51+00:00",
-    "stories": "2026-12-02T11:01:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/t3BN3Q0QRuM",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1424933496076209",
-    "stories": "story 18104623139420215"
-   },
-   "title": "Onde Moisés escondeu o egípcio que havia matado?"
-  },
-  {
-   "id": "2026-12-02-1-verse",
-   "date": "2026-12-02",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-02T06:20",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-02T09:21:31+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18142610701626485"
-   },
-   "title": "2 Coríntios 9:8"
-  }
- ],
+ "today_done": [],
  "specials": {}
 }
