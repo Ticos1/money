@@ -1,6 +1,102 @@
 {
  "posts": [
   {
+   "id": "2026-12-03-9-quiz",
+   "date": "2026-12-03",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-03T19:51",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-03T08:25:12+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Êxodo 37:6",
+    "ref_label": "Êxodo 37:6",
+    "question": "Qual objeto foi feito de ouro puro com 2 côvados e meio de comprimento?",
+    "options": [
+     "propiciatório",
+     "cálice",
+     "sacerdote",
+     "tabernáculo"
+    ],
+    "answer": 0,
+    "evidence": "propiciatório",
+    "passage": "Fez um propiciatório de ouro puro. Seu comprimento era de dois côvados e meio, e sua largura de um côvado e meio.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual objeto foi feito de ouro puro com 2 côvados e meio de comprimento?\n\nA) propiciatório\nB) cálice\nC) sacerdote\nD) tabernáculo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #teste #biblia #deus #jesus #conhecimentobiblico #fe #evangelico #palavradedeus #perguntasbiblicas",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual objeto foi feito de ouro puro com 2 côvados e meio de comprimento?\n\nA) propiciatório\nB) cálice\nC) sacerdote\nD) tabernáculo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #desafio",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #desafio #teste",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #deus #fe",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual objeto foi feito de ouro puro com 2 côvados e meio de comprimento?\n\nA) propiciatório\nB) cálice\nC) sacerdote\nD) tabernáculo\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Pergunta bíblica que quase ninguém acerta 🤔 #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual objeto foi feito de ouro puro com 2 côvados e meio de comprimento?\n\nA) propiciatório\nB) cálice\nC) sacerdote\nD) tabernáculo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #cristao",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "êxodo"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    }
+   ],
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-03T22:55:51+00:00",
+    "instagram": "2026-12-03T22:56:27+00:00",
+    "facebook": "2026-12-03T22:56:31+00:00",
+    "stories": "2026-12-03T22:57:13+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/LyOCFW_WR4E",
+    "instagram": "https://www.instagram.com/reel/DggQIDQS9t6/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1187191923765551",
+    "stories": "story 18365814388221301"
+   }
+  },
+  {
    "id": "2026-12-03-8-truefalse",
    "date": "2026-12-03",
    "slot": 8,
