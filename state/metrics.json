@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-12-03T15:18:08+00:00",
+ "updated_at": "2026-12-03T16:32:46+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-03-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-03",
+   "time": "13:30",
+   "title": "O que José disse aos irmãos ao se revelar a eles?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1156541276774332"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-03-4-quiz": {
    "type": "quiz",
    "date": "2026-12-03",
@@ -29,12 +46,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 216,
+    "avg_watch_s": 4.0,
+    "watch_time_s": 435.2
    },
    "youtube": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0
    }
@@ -51,9 +68,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 154,
-    "avg_watch_s": 4.2,
-    "watch_time_s": 282.4
+    "views": 240,
+    "avg_watch_s": 5.4,
+    "watch_time_s": 911.3
    }
   },
   "2026-12-03-2-quiz": {
@@ -69,13 +86,13 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 261,
+    "views": 262,
     "avg_watch_s": 3.9,
     "watch_time_s": 844.2
    },
    "youtube": {
-    "views": 0,
-    "likes": 0,
+    "views": 29,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -121,7 +138,7 @@
     "reach": 13,
     "saved": 0,
     "shares": 0,
-    "views": 15,
+    "views": 16,
     "total_interactions": 0,
     "avg_watch_s": 3.4,
     "watch_time_s": 44.5
@@ -134,7 +151,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 12,
+    "views": 16,
     "likes": 1,
     "comments": 0
    }
@@ -157,8 +174,8 @@
     "watch_time_s": 0.2
    },
    "youtube": {
-    "views": 17,
-    "likes": 0,
+    "views": 19,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -245,13 +262,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 17,
+    "reach": 20,
     "saved": 0,
     "shares": 0,
     "views": 29,
     "total_interactions": 1,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 78.0
+    "avg_watch_s": 4.6,
+    "watch_time_s": 96.2
    },
    "facebook": {
     "likes": 1,
