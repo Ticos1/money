@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-04T21:36:00+00:00",
+ "updated_at": "2026-12-04T23:10:31+00:00",
  "date": "2026-12-04",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-04-9-quiz",
+   "date": "2026-12-04",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-04T20:05",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-04T23:05:39+00:00",
+    "instagram": "2026-12-04T23:06:14+00:00",
+    "facebook": "2026-12-04T23:06:19+00:00",
+    "stories": "2026-12-04T23:06:58+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/xmRNYyP40C0",
+    "instagram": "https://www.instagram.com/reel/Dgi2C1ZM62Y/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1141811155423972",
+    "stories": "story 18085248086434043"
+   },
+   "title": "Qual o nome do lugar onde o Senhor confundiu a língua de toda a terra?"
+  },
   {
    "id": "2026-12-04-8-truefalse",
    "date": "2026-12-04",
