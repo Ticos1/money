@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-04T00:35:08+00:00",
- "date": "2026-12-03",
+ "updated_at": "2026-12-04T09:04:33+00:00",
+ "date": "2026-12-04",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
@@ -16,287 +16,39 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 521,
-   "days_left": 521,
+   "fresh": 520,
+   "days_left": 520,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 431,
+   "fresh": 434,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 754,
-   "days_left": 83,
+   "fresh": 746,
+   "days_left": 82,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 795,
-   "days_left": 88,
+   "fresh": 787,
+   "days_left": 87,
    "warn": false
   },
   {
    "kind": "curiosity",
    "per_day": 0,
-   "fresh": 214,
+   "fresh": 213,
    "days_left": null,
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-03-10-truefalse",
-   "date": "2026-12-03",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-03T21:27",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-04T00:30:56+00:00",
-    "stories": "2026-12-04T00:31:29+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1157659457004805",
-    "stories": "story 18112038500298403"
-   },
-   "title": "Segundo o Salmo 133, o que é bom e agradável?"
-  },
-  {
-   "id": "2026-12-03-9-quiz",
-   "date": "2026-12-03",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-03T19:51",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-03T22:55:51+00:00",
-    "instagram": "2026-12-03T22:56:27+00:00",
-    "facebook": "2026-12-03T22:56:31+00:00",
-    "stories": "2026-12-03T22:57:13+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/LyOCFW_WR4E",
-    "instagram": "https://www.instagram.com/reel/DggQIDQS9t6/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1187191923765551",
-    "stories": "story 18365814388221301"
-   },
-   "title": "Qual objeto foi feito de ouro puro com 2 côvados e meio de comprimento?"
-  },
-  {
-   "id": "2026-12-03-8-truefalse",
-   "date": "2026-12-03",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-03T18:37",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-03T21:40:50+00:00",
-    "instagram": null,
-    "facebook": "2026-12-03T21:40:55+00:00",
-    "stories": "2026-12-03T21:41:27+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/fg4XhFCG5DQ",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1168826125858626",
-    "stories": "story 18087078473720631"
-   },
-   "title": "Quem escreveu no rolo as palavras ditadas por Jeremias?"
-  },
-  {
-   "id": "2026-12-03-7-quiz",
-   "date": "2026-12-03",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-03T16:51",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-03T19:55:42+00:00",
-    "stories": "2026-12-03T19:56:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29187609864194865",
-    "stories": "story 18102926624394507"
-   },
-   "title": "Quantas palmeiras havia em Elim, onde Israel acampou?"
-  },
-  {
-   "id": "2026-12-03-6-truefalse",
-   "date": "2026-12-03",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-03T14:52",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-03T17:55:45+00:00",
-    "instagram": "2026-12-03T17:56:17+00:00",
-    "facebook": "2026-12-03T17:56:22+00:00",
-    "stories": "2026-12-03T17:56:53+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/S35DOBtDnkE",
-    "instagram": "https://www.instagram.com/reel/Dgftx-Qs3Ll/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1155651000392945",
-    "stories": "story 18118881596019749"
-   },
-   "title": "O que Deus preparou para roer a trepadeira que dava sombra a Jonas?"
-  },
-  {
-   "id": "2026-12-03-5-quiz",
-   "date": "2026-12-03",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-03T13:22",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-03T16:25:44+00:00",
-    "stories": "2026-12-03T16:26:18+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1156541276774332",
-    "stories": "story 18027633557937921"
-   },
-   "title": "O que José disse aos irmãos ao se revelar a eles?"
-  },
-  {
-   "id": "2026-12-03-4-quiz",
-   "date": "2026-12-03",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-03T12:10",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-03T15:10:45+00:00",
-    "instagram": "2026-12-03T15:11:18+00:00",
-    "facebook": "2026-12-03T15:11:22+00:00",
-    "stories": "2026-12-03T15:11:55+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/q-6biDflpuY",
-    "instagram": "https://www.instagram.com/reel/Dgfa5gnsUFw/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1466846708995174",
-    "stories": "story 17882857581651439"
-   },
-   "title": "Até qual festa Paulo pretendia ficar em Éfeso, segundo 1 Coríntios?"
-  },
-  {
-   "id": "2026-12-03-3-truefalse",
-   "date": "2026-12-03",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-03T10:04",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-03T13:06:01+00:00",
-    "stories": "2026-12-03T13:06:58+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1100488343049777",
-    "stories": "story 17943176796401295"
-   },
-   "title": "Qual discípulo, filho de uma judia crente e de pai grego, Paulo encontrou em Listra?"
-  },
-  {
-   "id": "2026-12-03-2-quiz",
-   "date": "2026-12-03",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-03T07:52",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-03T10:55:48+00:00",
-    "instagram": null,
-    "facebook": "2026-12-03T10:55:54+00:00",
-    "stories": "2026-12-03T10:56:36+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/lR737SonSDo",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/3477001715837047",
-    "stories": "story 17966198223257965"
-   },
-   "title": "Segundo Amós, o que deve correr como os rios?"
-  },
-  {
-   "id": "2026-12-03-1-verse",
-   "date": "2026-12-03",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-03T06:21",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-03T09:26:15+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18353695345248662"
-   },
-   "title": "Mateus 9:22"
-  }
- ],
+ "today_done": [],
  "specials": {}
 }
