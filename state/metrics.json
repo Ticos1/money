@@ -1,9 +1,32 @@
 {
- "updated_at": "2026-12-04T09:41:58+00:00",
+ "updated_at": "2026-12-04T11:12:41+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-04-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-04",
+   "time": "08:00",
+   "title": "Em que rio Jesus foi batizado por João?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "links": {
+    "youtube": "https://youtube.com/shorts/aI_wVNaGEdA",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1846059939762083"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-04-1-verse": {
    "type": "verse",
    "date": "2026-12-04",
@@ -43,13 +66,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 54,
+    "reach": 59,
     "saved": 1,
     "shares": 0,
-    "views": 74,
+    "views": 79,
     "total_interactions": 2,
     "avg_watch_s": 9.0,
-    "watch_time_s": 495.3
+    "watch_time_s": 540.0
    },
    "facebook": {
     "likes": 0,
@@ -59,8 +82,8 @@
     "watch_time_s": 35.9
    },
    "youtube": {
-    "views": 100,
-    "likes": 2,
+    "views": 103,
+    "likes": 3,
     "comments": 0
    }
   },
@@ -99,9 +122,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 279,
+    "views": 281,
     "avg_watch_s": 5.5,
-    "watch_time_s": 1215.2
+    "watch_time_s": 1215.8
    }
   },
   "2026-12-03-6-truefalse": {
@@ -118,13 +141,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 7,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
     "views": 12,
     "total_interactions": 0,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 36.4
+    "avg_watch_s": 4.9,
+    "watch_time_s": 39.0
    },
    "facebook": {
     "likes": 3,
@@ -134,8 +157,8 @@
     "watch_time_s": 1071.5
    },
    "youtube": {
-    "views": 103,
-    "likes": 2,
+    "views": 105,
+    "likes": 3,
     "comments": 0
    }
   },
@@ -186,7 +209,7 @@
     "watch_time_s": 1999.0
    },
    "youtube": {
-    "views": 55,
+    "views": 58,
     "likes": 2,
     "comments": 0
    }
