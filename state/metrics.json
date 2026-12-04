@@ -1,10 +1,18 @@
 {
- "updated_at": "2026-12-04T09:04:28+00:00",
+ "updated_at": "2026-12-04T09:29:04+00:00",
  "notes": [
   "Facebook: visualizações e tempo médio dos vídeos precisam da permissão read_insights no token (erro: An unexpected error has occurred. Please retry your request later.)",
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-04-1-verse": {
+   "type": "verse",
+   "date": "2026-12-04",
+   "time": "06:30",
+   "title": "Salmos 28:7",
+   "hook": "Legenda da IA",
+   "links": {}
+  },
   "2026-12-03-10-truefalse": {
    "type": "truefalse",
    "date": "2026-12-03",
@@ -171,12 +179,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 447,
+    "views": 448,
     "avg_watch_s": 5.8,
     "watch_time_s": 1998.0
    },
    "youtube": {
-    "views": 56,
+    "views": 55,
     "likes": 2,
     "comments": 0
    }
@@ -213,7 +221,7 @@
     "comments": 0
    },
    "youtube": {
-    "views": 47,
+    "views": 45,
     "likes": 1,
     "comments": 0
    }
@@ -10292,7 +10300,10 @@
    },
    "facebook": {
     "likes": 0,
-    "comments": 0
+    "comments": 0,
+    "views": 6,
+    "avg_watch_s": 1.0,
+    "watch_time_s": 4.8
    },
    "youtube": {
     "views": 25,
