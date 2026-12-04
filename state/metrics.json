@@ -1,9 +1,44 @@
 {
- "updated_at": "2026-12-04T13:17:54+00:00",
+ "updated_at": "2026-12-04T15:09:00+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-04-4-quiz": {
+   "type": "quiz",
+   "date": "2026-12-04",
+   "time": "12:00",
+   "title": "Quantos pães de cevada o homem de Baal-Salisa trouxe a Eliseu?",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "links": {
+    "youtube": "https://youtube.com/shorts/X1mpAAGEIrk",
+    "instagram": "https://www.instagram.com/reel/Dgh-j1QtcT6/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1636223364968473"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-04-3-truefalse": {
    "type": "truefalse",
    "date": "2026-12-04",
@@ -14,11 +49,11 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1159117453271553"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 160,
+    "avg_watch_s": 5.4,
+    "watch_time_s": 596.4
    }
   },
   "2026-12-04-2-quiz": {
@@ -83,13 +118,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 62,
+    "reach": 63,
     "saved": 1,
     "shares": 0,
     "views": 83,
     "total_interactions": 2,
-    "avg_watch_s": 8.7,
-    "watch_time_s": 546.6
+    "avg_watch_s": 8.6,
+    "watch_time_s": 549.0
    },
    "facebook": {
     "likes": 0,
@@ -122,8 +157,8 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 37,
-    "likes": 3,
+    "views": 39,
+    "likes": 4,
     "comments": 0
    }
   },
@@ -158,13 +193,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 8,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
-    "views": 12,
+    "views": 13,
     "total_interactions": 0,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 39.0
+    "avg_watch_s": 4.5,
+    "watch_time_s": 40.7
    },
    "facebook": {
     "likes": 3,
@@ -226,8 +261,8 @@
     "watch_time_s": 1999.6
    },
    "youtube": {
-    "views": 58,
-    "likes": 3,
+    "views": 59,
+    "likes": 4,
     "comments": 0
    }
   },
@@ -243,7 +278,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 372,
+    "views": 379,
     "avg_watch_s": 6.7,
     "watch_time_s": 1811.5
    }
@@ -401,7 +436,7 @@
     "watch_time_s": 768.5
    },
    "youtube": {
-    "views": 60,
+    "views": 62,
     "likes": 2,
     "comments": 0
    }
