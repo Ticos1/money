@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-04T16:31:46+00:00",
+ "updated_at": "2026-12-04T18:17:08+00:00",
  "date": "2026-12-04",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-04-6-truefalse",
+   "date": "2026-12-04",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-04T15:08",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-04T18:10:40+00:00",
+    "instagram": "2026-12-04T18:11:14+00:00",
+    "facebook": "2026-12-04T18:11:18+00:00",
+    "stories": "2026-12-04T18:11:51+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/qPtsjlq1ryE",
+    "instagram": "https://www.instagram.com/reel/DgiUSFsMpBU/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/901480696360647",
+    "stories": "story 18028574003937176"
+   },
+   "title": "Qual apóstolo, irmão de João, foi morto à espada por Herodes?"
+  },
   {
    "id": "2026-12-04-5-quiz",
    "date": "2026-12-04",
