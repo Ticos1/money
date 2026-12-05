@@ -260,6 +260,102 @@
    }
   },
   {
+   "id": "2026-12-05-9-quiz",
+   "date": "2026-12-05",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-05T19:57",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-05T08:24:29+00:00",
+   "source": "bank",
+   "bank_id": "q029",
+   "model": null,
+   "content": {
+    "ref": "Rute 1:22",
+    "ref_label": "Rute 1:22",
+    "question": "Qual era o nome da sogra de Rute?",
+    "options": [
+     "Noemi",
+     "Orfa",
+     "Ana",
+     "Débora"
+    ],
+    "answer": 0,
+    "evidence": "Noemi voltou, e com ela Rute",
+    "passage": "Assim Noemi voltou, e com ela Rute, a moabita, a sua nora, que voltou das terras de Moabe. Elas chegaram a Belém no início da colheita da cevada.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual era o nome da sogra de Rute?\n\nA) Noemi\nB) Orfa\nC) Ana\nD) Débora\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #deus #fe #cristao #conhecimentobiblico #teste #evangelico #desafio #perguntasbiblicas #gospel",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual era o nome da sogra de Rute?\n\nA) Noemi\nB) Orfa\nC) Ana\nD) Débora\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #deus",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #fe #deus #biblia",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #cristao #perguntasbiblicas #teste",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual era o nome da sogra de Rute?\n\nA) Noemi\nB) Orfa\nC) Ana\nD) Débora\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Qual era o nome da sogra de Rute? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual era o nome da sogra de Rute?\n\nA) Noemi\nB) Orfa\nC) Ana\nD) Débora\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #fe",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "rute"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": "2026-12-05T23:01:22+00:00",
+    "facebook": "2026-12-05T23:01:26+00:00",
+    "stories": "2026-12-05T23:01:59+00:00",
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null,
+   "publish_errors": {},
+   "publish_skipped": {
+    "youtube": "pulado: limite de 5 vídeos por dia no YouTube (cota da API)"
+   },
+   "publish_links": {
+    "instagram": "https://www.instagram.com/reel/DglaQ46KvpT/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1392251949493028",
+    "stories": "story 18129769885899805"
+   }
+  },
+  {
    "id": "2026-12-05-8-truefalse",
    "date": "2026-12-05",
    "slot": 8,
