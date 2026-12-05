@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T18:14:06+00:00",
+ "updated_at": "2026-12-05T20:17:07+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -19,6 +19,23 @@
     "comments": 0
    }
   },
+  "2026-12-05-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "title": "Quantos denários de pão os discípulos disseram que seria preciso comprar para a multidão?",
+   "hook": "Desafio bíblico do dia",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1698778158574687"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-05-6-truefalse": {
    "type": "truefalse",
    "date": "2026-12-05",
@@ -33,13 +50,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 16,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 4.5,
+    "watch_time_s": 40.6
    },
    "facebook": {
     "likes": 0,
@@ -49,8 +66,8 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 0,
-    "likes": 0,
+    "views": 48,
+    "likes": 3,
     "comments": 0
    }
   },
@@ -66,9 +83,9 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 263,
-    "avg_watch_s": 3.6,
-    "watch_time_s": 745.1
+    "views": 265,
+    "avg_watch_s": 3.8,
+    "watch_time_s": 799.9
    }
   },
   "2026-12-05-4-quiz": {
@@ -85,23 +102,23 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 16,
+    "reach": 61,
     "saved": 0,
     "shares": 0,
-    "views": 26,
+    "views": 81,
     "total_interactions": 1,
     "avg_watch_s": 4.8,
-    "watch_time_s": 76.8
+    "watch_time_s": 286.4
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 270,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 1087.8
+    "views": 285,
+    "avg_watch_s": 5.3,
+    "watch_time_s": 1162.3
    },
    "youtube": {
-    "views": 48,
+    "views": 78,
     "likes": 1,
     "comments": 0
    }
@@ -118,9 +135,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 284,
-    "avg_watch_s": 8.1,
-    "watch_time_s": 1475.1
+    "views": 316,
+    "avg_watch_s": 7.7,
+    "watch_time_s": 1629.8
    }
   },
   "2026-12-05-2-quiz": {
@@ -141,8 +158,8 @@
     "watch_time_s": 997.1
    },
    "youtube": {
-    "views": 61,
-    "likes": 0,
+    "views": 100,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -201,7 +218,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 102,
+    "views": 118,
     "likes": 2,
     "comments": 0
    }
@@ -224,7 +241,7 @@
     "watch_time_s": 45.8
    },
    "youtube": {
-    "views": 347,
+    "views": 353,
     "likes": 3,
     "comments": 0
    }
@@ -276,7 +293,7 @@
     "watch_time_s": 1194.7
    },
    "youtube": {
-    "views": 155,
+    "views": 161,
     "likes": 1,
     "comments": 0
    }
@@ -293,9 +310,9 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 297,
+    "views": 298,
     "avg_watch_s": 5.0,
-    "watch_time_s": 1181.9
+    "watch_time_s": 1188.4
    }
   },
   "2026-12-04-4-quiz": {
@@ -328,7 +345,7 @@
     "watch_time_s": 13.1
    },
    "youtube": {
-    "views": 109,
+    "views": 121,
     "likes": 2,
     "comments": 0
    }
@@ -368,7 +385,7 @@
     "watch_time_s": 1.6
    },
    "youtube": {
-    "views": 250,
+    "views": 257,
     "likes": 7,
     "comments": 0
    }
@@ -428,7 +445,7 @@
     "watch_time_s": 35.9
    },
    "youtube": {
-    "views": 131,
+    "views": 135,
     "likes": 3,
     "comments": 0
    }
@@ -451,7 +468,7 @@
     "watch_time_s": 33.4
    },
    "youtube": {
-    "views": 72,
+    "views": 76,
     "likes": 4,
     "comments": 0
    }
@@ -503,7 +520,7 @@
     "watch_time_s": 1108.9
    },
    "youtube": {
-    "views": 157,
+    "views": 160,
     "likes": 3,
     "comments": 0
    }
@@ -2272,8 +2289,8 @@
     "likes": 0,
     "comments": 0,
     "views": 1,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 0.3,
+    "watch_time_s": 0.3
    },
    "youtube": {
     "views": 172,
@@ -6846,9 +6863,9 @@
    "facebook": {
     "likes": 6,
     "comments": 2,
-    "views": 1582,
+    "views": 1583,
     "avg_watch_s": 5.3,
-    "watch_time_s": 6396.7
+    "watch_time_s": 6397.2
    },
    "youtube": {
     "views": 130,
@@ -10874,7 +10891,7 @@
     "youtube": "https://youtu.be/85sTRwfSOPk"
    },
    "youtube": {
-    "views": 171,
+    "views": 172,
     "likes": 2,
     "comments": 0
    }
