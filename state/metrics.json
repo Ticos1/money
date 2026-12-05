@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-12-05T11:53:05+00:00",
+ "updated_at": "2026-12-05T13:00:02+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-05-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "title": "Em que Boaz convidou Rute a molhar o seu pedaço de pão?",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1188267627102023"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-05-2-quiz": {
    "type": "quiz",
    "date": "2026-12-05",
@@ -15,14 +32,14 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1636870574252987"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 110,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 34.3
+    "views": 269,
+    "avg_watch_s": 4.6,
+    "watch_time_s": 967.4
    },
    "youtube": {
-    "views": 0,
+    "views": 18,
     "likes": 0,
     "comments": 0
    }
@@ -82,8 +99,8 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 83,
-    "likes": 1,
+    "views": 87,
+    "likes": 2,
     "comments": 0
    }
   },
@@ -105,7 +122,7 @@
     "watch_time_s": 45.8
    },
    "youtube": {
-    "views": 311,
+    "views": 327,
     "likes": 3,
     "comments": 0
    }
@@ -249,7 +266,7 @@
     "watch_time_s": 1.6
    },
    "youtube": {
-    "views": 235,
+    "views": 236,
     "likes": 7,
     "comments": 0
    }
@@ -5324,7 +5341,7 @@
     "comments": 2,
     "views": 2266,
     "avg_watch_s": 5.3,
-    "watch_time_s": 8782.7
+    "watch_time_s": 8784.2
    }
   },
   "2026-11-11-6-truefalse": {
