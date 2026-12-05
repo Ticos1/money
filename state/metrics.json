@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T16:34:18+00:00",
+ "updated_at": "2026-12-05T18:14:06+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -19,6 +19,41 @@
     "comments": 0
    }
   },
+  "2026-12-05-6-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "title": "'Alegrei-me quando me disseram: Vamos à casa do...'",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "links": {
+    "youtube": "https://youtube.com/shorts/6xTOVQMxyPE",
+    "instagram": "https://www.instagram.com/reel/Dgk4gixA0fN/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2084931672160368"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-05-5-quiz": {
    "type": "quiz",
    "date": "2026-12-05",
@@ -29,11 +64,11 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1506879671398232"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 263,
+    "avg_watch_s": 3.6,
+    "watch_time_s": 745.1
    }
   },
   "2026-12-05-4-quiz": {
@@ -48,26 +83,26 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1460996602770909"
    },
    "instagram": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "reach": 1,
+    "reach": 16,
     "saved": 0,
     "shares": 0,
-    "views": 3,
-    "total_interactions": 0,
-    "avg_watch_s": 8.1,
-    "watch_time_s": 8.1
+    "views": 26,
+    "total_interactions": 1,
+    "avg_watch_s": 4.8,
+    "watch_time_s": 76.8
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 270,
+    "avg_watch_s": 5.2,
+    "watch_time_s": 1087.8
    },
    "youtube": {
-    "views": 7,
-    "likes": 0,
+    "views": 48,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -83,9 +118,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 232,
-    "avg_watch_s": 8.4,
-    "watch_time_s": 1248.9
+    "views": 284,
+    "avg_watch_s": 8.1,
+    "watch_time_s": 1475.1
    }
   },
   "2026-12-05-2-quiz": {
@@ -101,12 +136,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 275,
+    "views": 277,
     "avg_watch_s": 4.6,
-    "watch_time_s": 987.4
+    "watch_time_s": 997.1
    },
    "youtube": {
-    "views": 73,
+    "views": 61,
     "likes": 0,
     "comments": 0
    }
@@ -166,7 +201,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 92,
+    "views": 102,
     "likes": 2,
     "comments": 0
    }
@@ -189,7 +224,7 @@
     "watch_time_s": 45.8
    },
    "youtube": {
-    "views": 335,
+    "views": 347,
     "likes": 3,
     "comments": 0
    }
@@ -206,9 +241,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 295,
+    "views": 296,
     "avg_watch_s": 4.8,
-    "watch_time_s": 1092.8
+    "watch_time_s": 1093.5
    }
   },
   "2026-12-04-6-truefalse": {
@@ -241,7 +276,7 @@
     "watch_time_s": 1194.7
    },
    "youtube": {
-    "views": 151,
+    "views": 155,
     "likes": 1,
     "comments": 0
    }
@@ -288,12 +323,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 2,
-    "avg_watch_s": 11.1,
-    "watch_time_s": 11.1
+    "views": 3,
+    "avg_watch_s": 6.5,
+    "watch_time_s": 13.1
    },
    "youtube": {
-    "views": 100,
+    "views": 109,
     "likes": 2,
     "comments": 0
    }
@@ -310,9 +345,9 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 289,
+    "views": 290,
     "avg_watch_s": 6.2,
-    "watch_time_s": 1298.9
+    "watch_time_s": 1299.2
    }
   },
   "2026-12-04-2-quiz": {
@@ -333,7 +368,7 @@
     "watch_time_s": 1.6
    },
    "youtube": {
-    "views": 237,
+    "views": 250,
     "likes": 7,
     "comments": 0
    }
@@ -393,7 +428,7 @@
     "watch_time_s": 35.9
    },
    "youtube": {
-    "views": 128,
+    "views": 131,
     "likes": 3,
     "comments": 0
    }
@@ -416,7 +451,7 @@
     "watch_time_s": 33.4
    },
    "youtube": {
-    "views": 68,
+    "views": 72,
     "likes": 4,
     "comments": 0
    }
@@ -468,7 +503,7 @@
     "watch_time_s": 1108.9
    },
    "youtube": {
-    "views": 152,
+    "views": 157,
     "likes": 3,
     "comments": 0
    }
@@ -520,7 +555,7 @@
     "watch_time_s": 2021.7
    },
    "youtube": {
-    "views": 87,
+    "views": 88,
     "likes": 4,
     "comments": 0
    }
@@ -2236,7 +2271,7 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
+    "views": 1,
     "avg_watch_s": 0.0,
     "watch_time_s": 0.0
    },
@@ -6093,9 +6128,9 @@
    "facebook": {
     "likes": 6,
     "comments": 0,
-    "views": 1270,
+    "views": 1271,
     "avg_watch_s": 5.4,
-    "watch_time_s": 5224.0
+    "watch_time_s": 5224.7
    },
    "youtube": {
     "views": 56,
