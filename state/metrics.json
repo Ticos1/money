@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T20:29:12+00:00",
+ "updated_at": "2026-12-05T21:43:39+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -19,6 +19,29 @@
     "comments": 0
    }
   },
+  "2026-12-05-8-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "title": "Em que lugar o profeta Jeremias foi lançado?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "youtube": "https://youtube.com/shorts/kHZzLRpHuYM",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1538553075142128"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-05-7-quiz": {
    "type": "quiz",
    "date": "2026-12-05",
@@ -29,11 +52,11 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1698778158574687"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 3,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 298,
+    "avg_watch_s": 5.0,
+    "watch_time_s": 1118.6
    }
   },
   "2026-12-05-6-truefalse": {
@@ -50,13 +73,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 10,
+    "reach": 17,
     "saved": 0,
     "shares": 0,
-    "views": 21,
+    "views": 29,
     "total_interactions": 0,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 50.6
+    "avg_watch_s": 6.4,
+    "watch_time_s": 102.0
    },
    "facebook": {
     "likes": 0,
@@ -66,7 +89,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 51,
+    "views": 104,
     "likes": 3,
     "comments": 0
    }
@@ -102,23 +125,23 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 61,
+    "reach": 68,
     "saved": 0,
     "shares": 0,
-    "views": 82,
+    "views": 89,
     "total_interactions": 1,
     "avg_watch_s": 4.7,
-    "watch_time_s": 297.6
+    "watch_time_s": 312.5
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 287,
+    "views": 318,
     "avg_watch_s": 5.2,
-    "watch_time_s": 1163.6
+    "watch_time_s": 1234.6
    },
    "youtube": {
-    "views": 76,
+    "views": 78,
     "likes": 1,
     "comments": 0
    }
@@ -153,9 +176,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 277,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 997.1
+    "views": 279,
+    "avg_watch_s": 4.7,
+    "watch_time_s": 1009.5
    },
    "youtube": {
     "views": 100,
@@ -218,7 +241,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 128,
+    "views": 118,
     "likes": 2,
     "comments": 0
    }
@@ -288,12 +311,12 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 301,
+    "views": 303,
     "avg_watch_s": 5.4,
     "watch_time_s": 1194.7
    },
    "youtube": {
-    "views": 159,
+    "views": 161,
     "likes": 1,
     "comments": 0
    }
@@ -310,7 +333,7 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 298,
+    "views": 299,
     "avg_watch_s": 5.0,
     "watch_time_s": 1188.4
    }
@@ -345,7 +368,7 @@
     "watch_time_s": 13.1
    },
    "youtube": {
-    "views": 122,
+    "views": 121,
     "likes": 2,
     "comments": 0
    }
@@ -485,7 +508,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 286,
+    "views": 289,
     "avg_watch_s": 5.5,
     "watch_time_s": 1235.2
    }
