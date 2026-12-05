@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T15:04:37+00:00",
+ "updated_at": "2026-12-05T15:20:42+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -19,6 +19,41 @@
     "comments": 0
    }
   },
+  "2026-12-05-4-quiz": {
+   "type": "quiz",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "title": "Em Cantares, a amada é como um lírio entre o quê?",
+   "hook": "Desafio bíblico do dia",
+   "links": {
+    "youtube": "https://youtube.com/shorts/2KF5uydXalM",
+    "instagram": "https://www.instagram.com/reel/Dgkke1xSrkR/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1460996602770909"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-05-3-truefalse": {
    "type": "truefalse",
    "date": "2026-12-05",
@@ -31,9 +66,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 2,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 10,
+    "avg_watch_s": 12.7,
+    "watch_time_s": 12.7
    }
   },
   "2026-12-05-2-quiz": {
@@ -49,7 +84,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 272,
+    "views": 273,
     "avg_watch_s": 4.6,
     "watch_time_s": 970.1
    },
@@ -185,8 +220,8 @@
     "likes": 2,
     "comments": 0,
     "views": 301,
-    "avg_watch_s": 5.5,
-    "watch_time_s": 1194.0
+    "avg_watch_s": 5.4,
+    "watch_time_s": 1194.7
    },
    "youtube": {
     "views": 151,
@@ -241,7 +276,7 @@
     "watch_time_s": 11.1
    },
    "youtube": {
-    "views": 100,
+    "views": 103,
     "likes": 2,
     "comments": 0
    }
