@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T21:43:39+00:00",
+ "updated_at": "2026-12-05T23:07:33+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -14,9 +14,38 @@
     "youtube": "https://youtu.be/VxxthBqBhWM"
    },
    "youtube": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0
+   }
+  },
+  "2026-12-05-9-quiz": {
+   "type": "quiz",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "title": "Qual era o nome da sogra de Rute?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DglaQ46KvpT/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1392251949493028"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
    }
   },
   "2026-12-05-8-truefalse": {
@@ -37,8 +66,8 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 0,
-    "likes": 0,
+    "views": 38,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -54,9 +83,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 298,
+    "views": 300,
     "avg_watch_s": 5.0,
-    "watch_time_s": 1118.6
+    "watch_time_s": 1166.2
    }
   },
   "2026-12-05-6-truefalse": {
@@ -73,13 +102,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 17,
+    "reach": 26,
     "saved": 0,
     "shares": 0,
-    "views": 29,
+    "views": 38,
     "total_interactions": 0,
-    "avg_watch_s": 6.4,
-    "watch_time_s": 102.0
+    "avg_watch_s": 5.0,
+    "watch_time_s": 125.1
    },
    "facebook": {
     "likes": 0,
@@ -89,7 +118,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 104,
+    "views": 136,
     "likes": 3,
     "comments": 0
    }
@@ -106,9 +135,9 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 265,
-    "avg_watch_s": 3.8,
-    "watch_time_s": 799.9
+    "views": 269,
+    "avg_watch_s": 3.7,
+    "watch_time_s": 802.3
    }
   },
   "2026-12-05-4-quiz": {
@@ -125,24 +154,24 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 68,
+    "reach": 75,
     "saved": 0,
     "shares": 0,
-    "views": 89,
+    "views": 98,
     "total_interactions": 1,
-    "avg_watch_s": 4.7,
-    "watch_time_s": 312.5
+    "avg_watch_s": 4.6,
+    "watch_time_s": 358.2
    },
    "facebook": {
-    "likes": 1,
+    "likes": 3,
     "comments": 0,
-    "views": 318,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 1234.6
+    "views": 390,
+    "avg_watch_s": 5.3,
+    "watch_time_s": 1568.4
    },
    "youtube": {
-    "views": 78,
-    "likes": 1,
+    "views": 119,
+    "likes": 2,
     "comments": 0
    }
   },
@@ -181,7 +210,7 @@
     "watch_time_s": 1009.5
    },
    "youtube": {
-    "views": 100,
+    "views": 128,
     "likes": 1,
     "comments": 0
    }
@@ -241,7 +270,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 118,
+    "views": 149,
     "likes": 2,
     "comments": 0
    }
@@ -264,7 +293,7 @@
     "watch_time_s": 45.8
    },
    "youtube": {
-    "views": 353,
+    "views": 373,
     "likes": 3,
     "comments": 0
    }
@@ -312,11 +341,11 @@
     "likes": 2,
     "comments": 0,
     "views": 303,
-    "avg_watch_s": 5.4,
-    "watch_time_s": 1194.7
+    "avg_watch_s": 5.5,
+    "watch_time_s": 1206.8
    },
    "youtube": {
-    "views": 161,
+    "views": 163,
     "likes": 1,
     "comments": 0
    }
@@ -335,7 +364,7 @@
     "comments": 0,
     "views": 299,
     "avg_watch_s": 5.0,
-    "watch_time_s": 1188.4
+    "watch_time_s": 1189.2
    }
   },
   "2026-12-04-4-quiz": {
@@ -368,7 +397,7 @@
     "watch_time_s": 13.1
    },
    "youtube": {
-    "views": 121,
+    "views": 124,
     "likes": 2,
     "comments": 0
    }
@@ -408,7 +437,7 @@
     "watch_time_s": 1.6
    },
    "youtube": {
-    "views": 257,
+    "views": 265,
     "likes": 7,
     "comments": 0
    }
@@ -468,7 +497,7 @@
     "watch_time_s": 35.9
    },
    "youtube": {
-    "views": 135,
+    "views": 137,
     "likes": 3,
     "comments": 0
    }
@@ -510,7 +539,7 @@
     "comments": 0,
     "views": 289,
     "avg_watch_s": 5.5,
-    "watch_time_s": 1235.2
+    "watch_time_s": 1252.2
    }
   },
   "2026-12-03-6-truefalse": {
