@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-05T02:59:00+00:00",
- "date": "2026-12-04",
+ "updated_at": "2026-12-05T09:02:59+00:00",
+ "date": "2026-12-05",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 1,
   "max": 20,
   "enabled": true
  },
@@ -16,8 +16,8 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 520,
-   "days_left": 520,
+   "fresh": 519,
+   "days_left": 519,
    "warn": false
   },
   {
@@ -30,15 +30,15 @@
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 746,
-   "days_left": 82,
+   "fresh": 731,
+   "days_left": 81,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 787,
-   "days_left": 87,
+   "fresh": 773,
+   "days_left": 85,
    "warn": false
   },
   {
@@ -49,254 +49,6 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-04-10-truefalse",
-   "date": "2026-12-04",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-04T21:27",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-05T00:30:43+00:00",
-    "stories": "2026-12-05T00:31:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1002453285792373",
-    "stories": "story 18420875512082965"
-   },
-   "title": "Barnabé, apelido de José, quer dizer 'Filho da...'?"
-  },
-  {
-   "id": "2026-12-04-9-quiz",
-   "date": "2026-12-04",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-04T20:05",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-04T23:05:39+00:00",
-    "instagram": "2026-12-04T23:06:14+00:00",
-    "facebook": "2026-12-04T23:06:19+00:00",
-    "stories": "2026-12-04T23:06:58+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/xmRNYyP40C0",
-    "instagram": "https://www.instagram.com/reel/Dgi2C1ZM62Y/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1141811155423972",
-    "stories": "story 18085248086434043"
-   },
-   "title": "Qual o nome do lugar onde o Senhor confundiu a língua de toda a terra?"
-  },
-  {
-   "id": "2026-12-04-8-truefalse",
-   "date": "2026-12-04",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-04T18:26",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-04T21:30:50+00:00",
-    "instagram": null,
-    "facebook": "2026-12-04T21:30:56+00:00",
-    "stories": "2026-12-04T21:31:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/ON_EzIH0oGs",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1123371790747119",
-    "stories": "story 18579620413077120"
-   },
-   "title": "Qual destes é um dos nomes do menino anunciado em Isaías 9:6?"
-  },
-  {
-   "id": "2026-12-04-7-quiz",
-   "date": "2026-12-04",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-04T16:53",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-04T19:55:50+00:00",
-    "stories": "2026-12-04T19:56:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1697956698691820",
-    "stories": "story 18647177926022992"
-   },
-   "title": "Quantos anos Neemias serviu como governador?"
-  },
-  {
-   "id": "2026-12-04-6-truefalse",
-   "date": "2026-12-04",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-04T15:08",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-04T18:10:40+00:00",
-    "instagram": "2026-12-04T18:11:14+00:00",
-    "facebook": "2026-12-04T18:11:18+00:00",
-    "stories": "2026-12-04T18:11:51+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/qPtsjlq1ryE",
-    "instagram": "https://www.instagram.com/reel/DgiUSFsMpBU/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/901480696360647",
-    "stories": "story 18028574003937176"
-   },
-   "title": "Qual apóstolo, irmão de João, foi morto à espada por Herodes?"
-  },
-  {
-   "id": "2026-12-04-5-quiz",
-   "date": "2026-12-04",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-04T13:21",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-04T16:25:44+00:00",
-    "stories": "2026-12-04T16:27:08+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/993865890072987",
-    "stories": "story 17917655436556088"
-   },
-   "title": "O que Saul fez quando seu escudeiro se recusou a matá-lo?"
-  },
-  {
-   "id": "2026-12-04-4-quiz",
-   "date": "2026-12-04",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-04T12:00",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-04T15:00:51+00:00",
-    "instagram": "2026-12-04T15:01:25+00:00",
-    "facebook": "2026-12-04T15:01:29+00:00",
-    "stories": "2026-12-04T15:02:03+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/X1mpAAGEIrk",
-    "instagram": "https://www.instagram.com/reel/Dgh-j1QtcT6/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1636223364968473",
-    "stories": "story 17941617195126124"
-   },
-   "title": "Quantos pães de cevada o homem de Baal-Salisa trouxe a Eliseu?"
-  },
-  {
-   "id": "2026-12-04-3-truefalse",
-   "date": "2026-12-04",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-04T10:07",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-04T13:10:52+00:00",
-    "stories": "2026-12-04T13:11:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1159117453271553",
-    "stories": "story 18095070620214806"
-   },
-   "title": "O menino que nasceria (Sansão) seria um quê para Deus desde o ventre?"
-  },
-  {
-   "id": "2026-12-04-2-quiz",
-   "date": "2026-12-04",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-04T08:03",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-04T11:05:45+00:00",
-    "instagram": null,
-    "facebook": "2026-12-04T11:05:50+00:00",
-    "stories": "2026-12-04T11:06:55+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/aI_wVNaGEdA",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1846059939762083",
-    "stories": "story 18067074731797889"
-   },
-   "title": "Em que rio Jesus foi batizado por João?"
-  },
-  {
-   "id": "2026-12-04-1-verse",
-   "date": "2026-12-04",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-04T06:23",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-04T09:26:14+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18122590270968698"
-   },
-   "title": "Salmos 28:7"
-  }
- ],
+ "today_done": [],
  "specials": {}
 }
