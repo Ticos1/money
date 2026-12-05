@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T21:43:42+00:00",
+ "updated_at": "2026-12-05T23:07:36+00:00",
  "date": "2026-12-05",
  "paused": false,
  "problems": [],
@@ -72,6 +72,34 @@
     "youtube": "https://youtu.be/VxxthBqBhWM"
    },
    "title": "QUIZ BÍBLICO: 40 perguntas (só 1% acerta todas!) | 10 min"
+  },
+  {
+   "id": "2026-12-05-9-quiz",
+   "date": "2026-12-05",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-05T19:57",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": "2026-12-05T23:01:22+00:00",
+    "facebook": "2026-12-05T23:01:26+00:00",
+    "stories": "2026-12-05T23:01:59+00:00",
+    "whatsapp": null
+   },
+   "publish_skipped": {
+    "youtube": "pulado: limite de 5 vídeos por dia no YouTube (cota da API)"
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "instagram": "https://www.instagram.com/reel/DglaQ46KvpT/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1392251949493028",
+    "stories": "story 18129769885899805"
+   },
+   "title": "Qual era o nome da sogra de Rute?"
   },
   {
    "id": "2026-12-05-8-truefalse",
