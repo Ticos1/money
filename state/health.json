@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-05T15:04:42+00:00",
+ "updated_at": "2026-12-05T15:20:45+00:00",
  "date": "2026-12-05",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -72,6 +72,32 @@
     "youtube": "https://youtu.be/VxxthBqBhWM"
    },
    "title": "QUIZ BÍBLICO: 40 perguntas (só 1% acerta todas!) | 10 min"
+  },
+  {
+   "id": "2026-12-05-4-quiz",
+   "date": "2026-12-05",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-05T12:06",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-05T15:10:39+00:00",
+    "instagram": "2026-12-05T15:11:08+00:00",
+    "facebook": "2026-12-05T15:11:13+00:00",
+    "stories": "2026-12-05T15:12:28+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/2KF5uydXalM",
+    "instagram": "https://www.instagram.com/reel/Dgkke1xSrkR/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1460996602770909",
+    "stories": "story 17890966539492653"
+   },
+   "title": "Em Cantares, a amada é como um lírio entre o quê?"
   },
   {
    "id": "2026-12-05-3-truefalse",
