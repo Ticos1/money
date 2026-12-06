@@ -1,6 +1,102 @@
 {
  "posts": [
   {
+   "id": "2026-12-06-9-quiz",
+   "date": "2026-12-06",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-06T20:06",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-06T08:23:38+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Ezequiel 9:4",
+    "ref_label": "Ezequiel 9:4",
+    "question": "Qual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?",
+    "options": [
+     "marca",
+     "selo",
+     "coroa",
+     "cinto"
+    ],
+    "answer": 0,
+    "evidence": "marca",
+    "passage": "O SENHOR disse a ele: “Passe pelo meio da cidade, pelo meio de Jerusalém, e coloque uma marca na testa dos homens que suspiram e que choram por causa de todas as abominações que se cometem no meio dela.”",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #perguntasbiblicas #fe #palavradedeus #gospel #evangelico #deus #conhecimentobiblico #cristao #teste",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #cristao",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #desafio #conhecimentobiblico",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #gospel #cristao",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram? #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #gospel",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "ezequiel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    }
+   ],
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-06T23:10:45+00:00",
+    "instagram": "2026-12-06T23:11:19+00:00",
+    "facebook": "2026-12-06T23:11:22+00:00",
+    "stories": "2026-12-06T23:12:03+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/6hd3-Rn08CY",
+    "instagram": "https://www.instagram.com/reel/DgoAN5YCfAq/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2740298039750120",
+    "stories": "story 18656938531049042"
+   }
+  },
+  {
    "id": "2026-12-06-8-truefalse",
    "date": "2026-12-06",
    "slot": 8,
