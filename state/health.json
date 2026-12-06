@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T13:10:00+00:00",
+ "updated_at": "2026-12-06T15:18:22+00:00",
  "date": "2026-12-06",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-06-4-quiz",
+   "date": "2026-12-06",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-06T12:06",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-06T15:10:44+00:00",
+    "instagram": "2026-12-06T15:11:37+00:00",
+    "facebook": "2026-12-06T15:11:42+00:00",
+    "stories": "2026-12-06T15:12:17+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/_fO9T39HSMA",
+    "instagram": "https://www.instagram.com/reel/DgnJUzbi_Y4/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/4667453586907594",
+    "stories": "story 18113020895300441"
+   },
+   "title": "Jesus se apresenta no Apocalipse como a resplandecente estrela de quê?"
+  },
   {
    "id": "2026-12-06-3-truefalse",
    "date": "2026-12-06",
