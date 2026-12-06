@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-06T02:21:43+00:00",
- "date": "2026-12-05",
+ "updated_at": "2026-12-06T09:04:15+00:00",
+ "date": "2026-12-06",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 1,
+  "used": 4,
   "max": 20,
   "enabled": true
  },
@@ -16,312 +16,45 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 519,
-   "days_left": 519,
+   "fresh": 518,
+   "days_left": 518,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 434,
+   "fresh": 435,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 731,
-   "days_left": 81,
+   "fresh": 725,
+   "days_left": 80,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 773,
+   "fresh": 766,
    "days_left": 85,
    "warn": false
   },
   {
    "kind": "curiosity",
    "per_day": 0,
-   "fresh": 213,
+   "fresh": 212,
    "days_left": null,
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-05-11-compilation",
-   "date": "2026-12-05",
-   "slot": 11,
-   "time": "12:00",
-   "publish_at": "2026-12-05T11:56",
-   "type": "compilation",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-05T15:00:45+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": null,
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtu.be/VxxthBqBhWM"
-   },
-   "title": "QUIZ BÍBLICO: 40 perguntas (só 1% acerta todas!) | 10 min"
-  },
-  {
-   "id": "2026-12-05-10-truefalse",
-   "date": "2026-12-05",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-05T21:28",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-06T00:30:48+00:00",
-    "stories": "2026-12-06T00:32:15+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1585612396921970",
-    "stories": "story 18129288205911237"
-   },
-   "title": "Segundo Romanos 8:28, todas as coisas cooperam para o bem de quem?"
-  },
-  {
-   "id": "2026-12-05-9-quiz",
-   "date": "2026-12-05",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-05T19:57",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": "2026-12-05T23:01:22+00:00",
-    "facebook": "2026-12-05T23:01:26+00:00",
-    "stories": "2026-12-05T23:01:59+00:00",
-    "whatsapp": null
-   },
-   "publish_skipped": {
-    "youtube": "pulado: limite de 5 vídeos por dia no YouTube (cota da API)"
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "instagram": "https://www.instagram.com/reel/DglaQ46KvpT/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1392251949493028",
-    "stories": "story 18129769885899805"
-   },
-   "title": "Qual era o nome da sogra de Rute?"
-  },
-  {
-   "id": "2026-12-05-8-truefalse",
-   "date": "2026-12-05",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-05T18:34",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-05T21:35:39+00:00",
-    "instagram": null,
-    "facebook": "2026-12-05T21:35:44+00:00",
-    "stories": "2026-12-05T21:37:07+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/kHZzLRpHuYM",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1538553075142128",
-    "stories": "story 18112108547219140"
-   },
-   "title": "Em que lugar o profeta Jeremias foi lançado?"
-  },
-  {
-   "id": "2026-12-05-7-quiz",
-   "date": "2026-12-05",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-05T17:06",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-05T20:10:42+00:00",
-    "stories": "2026-12-05T20:12:06+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1698778158574687",
-    "stories": "story 18218804626366186"
-   },
-   "title": "Quantos denários de pão os discípulos disseram que seria preciso comprar para a multidão?"
-  },
-  {
-   "id": "2026-12-05-6-truefalse",
-   "date": "2026-12-05",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-05T15:04",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-05T18:05:41+00:00",
-    "instagram": "2026-12-05T18:06:17+00:00",
-    "facebook": "2026-12-05T18:06:21+00:00",
-    "stories": "2026-12-05T18:06:53+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/6xTOVQMxyPE",
-    "instagram": "https://www.instagram.com/reel/Dgk4gixA0fN/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2084931672160368",
-    "stories": "story 18129831748901542"
-   },
-   "title": "'Alegrei-me quando me disseram: Vamos à casa do...'"
-  },
-  {
-   "id": "2026-12-05-5-quiz",
-   "date": "2026-12-05",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-05T13:23",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-05T16:25:41+00:00",
-    "stories": "2026-12-05T16:26:14+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1506879671398232",
-    "stories": "story 18122474971972860"
-   },
-   "title": "A visão de Obadias foi a respeito de qual nação?"
-  },
-  {
-   "id": "2026-12-05-4-quiz",
-   "date": "2026-12-05",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-05T12:06",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-05T15:10:39+00:00",
-    "instagram": "2026-12-05T15:11:08+00:00",
-    "facebook": "2026-12-05T15:11:13+00:00",
-    "stories": "2026-12-05T15:12:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/2KF5uydXalM",
-    "instagram": "https://www.instagram.com/reel/Dgkke1xSrkR/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1460996602770909",
-    "stories": "story 17890966539492653"
-   },
-   "title": "Em Cantares, a amada é como um lírio entre o quê?"
-  },
-  {
-   "id": "2026-12-05-3-truefalse",
-   "date": "2026-12-05",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-05T09:51",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-05T12:55:45+00:00",
-    "stories": "2026-12-05T12:56:16+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1188267627102023",
-    "stories": "story 18651839656012289"
-   },
-   "title": "Em que Boaz convidou Rute a molhar o seu pedaço de pão?"
-  },
-  {
-   "id": "2026-12-05-2-quiz",
-   "date": "2026-12-05",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-05T07:57",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-05T11:00:51+00:00",
-    "instagram": null,
-    "facebook": "2026-12-05T11:00:55+00:00",
-    "stories": "2026-12-05T11:01:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/jywvj13b86U",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1636870574252987",
-    "stories": "story 18107292077566576"
-   },
-   "title": "De que poço Davi disse, com saudade, que gostaria de beber água?"
-  },
-  {
-   "id": "2026-12-05-1-verse",
-   "date": "2026-12-05",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-05T06:24",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-05T09:26:41+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 17993474748086991"
-   },
-   "title": "Hebreus 4:12"
+ "today_done": [],
+ "specials": {
+  "2026-12-13": {
+   "key": "biblia",
+   "name": "Dia da Bíblia",
+   "hook": "Hoje é o Dia da Bíblia! 📖"
   }
- ],
- "specials": {}
+ }
 }
