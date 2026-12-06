@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T21:28:35+00:00",
+ "updated_at": "2026-12-06T23:14:41+00:00",
  "date": "2026-12-06",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-06-9-quiz",
+   "date": "2026-12-06",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-06T20:06",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-06T23:10:45+00:00",
+    "instagram": "2026-12-06T23:11:19+00:00",
+    "facebook": "2026-12-06T23:11:22+00:00",
+    "stories": "2026-12-06T23:12:03+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/6hd3-Rn08CY",
+    "instagram": "https://www.instagram.com/reel/DgoAN5YCfAq/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2740298039750120",
+    "stories": "story 18656938531049042"
+   },
+   "title": "Qual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?"
+  },
   {
    "id": "2026-12-06-8-truefalse",
    "date": "2026-12-06",
