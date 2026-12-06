@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T18:16:28+00:00",
+ "updated_at": "2026-12-06T20:06:37+00:00",
  "date": "2026-12-06",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-06-7-quiz",
+   "date": "2026-12-06",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-06T17:00",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-06T20:00:45+00:00",
+    "stories": "2026-12-06T20:01:17+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2228317041226298",
+    "stories": "story 18194452234434278"
+   },
+   "title": "Enquanto construíam o muro, o que seguravam com a outra mão?"
+  },
   {
    "id": "2026-12-06-6-truefalse",
    "date": "2026-12-06",
