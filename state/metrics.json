@@ -1,9 +1,32 @@
 {
- "updated_at": "2026-12-06T09:48:35+00:00",
+ "updated_at": "2026-12-06T11:06:22+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-06-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-06",
+   "time": "08:00",
+   "title": "Qual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "links": {
+    "youtube": "https://youtube.com/shorts/ubNnlP0XDpo",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1168006782293237"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-06-1-verse": {
    "type": "verse",
    "date": "2026-12-06",
@@ -143,7 +166,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 221,
+    "views": 222,
     "likes": 4,
     "comments": 0
    }
