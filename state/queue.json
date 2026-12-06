@@ -1,3 +1,999 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-06-10-truefalse",
+   "date": "2026-12-06",
+   "slot": 10,
+   "time": "21:30",
+   "publish_at": "2026-12-06T21:38",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-06T08:23:57+00:00",
+   "source": "bank",
+   "bank_id": "q1026",
+   "model": null,
+   "content": {
+    "ref": "Ester 2:12",
+    "ref_label": "Ester 2:12",
+    "question": "Quanto tempo durava a purificação de cada jovem antes de ir ao rei Assuero?",
+    "shown": "Dois anos",
+    "is_true": false,
+    "correct": "Doze meses",
+    "evidence": "purificação de doze meses",
+    "passage": "Chegava a vez de cada jovem ir ao rei Assuero após a sua purificação de doze meses (pois assim se cumpriam os dias da purificação delas: seis meses com óleo de mirra, e seis meses com perfumes e com preparações para o embelezamento das mulheres).",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuanto tempo durava a purificação de cada jovem antes de ir ao rei Assuero?\nResposta: Dois anos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #evangelico #fe #jesus #conhecimentobiblico #palavradedeus #cristao #desafiobiblico #deus #gospel #biblia",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuanto tempo durava a purificação de cada jovem antes de ir ao rei Assuero?\nResposta: Dois anos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #deus",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #desafiobiblico #fe",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #desafiobiblico #biblia #deus",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nQuanto tempo durava a purificação de cada jovem antes de ir ao rei Assuero?\nResposta: Dois anos\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuanto tempo durava a purificação de cada jovem antes de ir ao rei Assuero?\nResposta: Dois anos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #jesus",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "ester"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.92,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-10-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-9-quiz",
+   "date": "2026-12-06",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-06T20:06",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-06T08:23:38+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Ezequiel 9:4",
+    "ref_label": "Ezequiel 9:4",
+    "question": "Qual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?",
+    "options": [
+     "marca",
+     "selo",
+     "coroa",
+     "cinto"
+    ],
+    "answer": 0,
+    "evidence": "marca",
+    "passage": "O SENHOR disse a ele: “Passe pelo meio da cidade, pelo meio de Jerusalém, e coloque uma marca na testa dos homens que suspiram e que choram por causa de todas as abominações que se cometem no meio dela.”",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #perguntasbiblicas #fe #palavradedeus #gospel #evangelico #deus #conhecimentobiblico #cristao #teste",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #cristao",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #desafio #conhecimentobiblico",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #gospel #cristao",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram? #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual palavra Ezequiel 9:4 instrui a colocar na testa dos que choram?\n\nA) marca\nB) selo\nC) coroa\nD) cinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #gospel",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "ezequiel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.55,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-9-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-8-truefalse",
+   "date": "2026-12-06",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-06T18:20",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-06T08:23:17+00:00",
+   "source": "bank",
+   "bank_id": "q096",
+   "model": null,
+   "content": {
+    "ref": "Gênesis 2:8",
+    "ref_label": "Gênesis 2:8",
+    "question": "Em que lugar Deus plantou um jardim e colocou o homem?",
+    "shown": "Éden",
+    "is_true": true,
+    "correct": "Éden",
+    "evidence": "plantou um jardim no oriente, no Éden",
+    "passage": "O SENHOR Deus plantou um jardim no oriente, no Éden, e ali colocou o homem que havia formado.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nEm que lugar Deus plantou um jardim e colocou o homem?\nResposta: Éden\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #jesus #palavradedeus #desafiobiblico #biblia #deus #gospel #cristao #conhecimentobiblico #evangelico #perguntasbiblicas",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nEm que lugar Deus plantou um jardim e colocou o homem?\nResposta: Éden\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #perguntasbiblicas",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #gospel #cristao",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #gospel #perguntasbiblicas #biblia",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nEm que lugar Deus plantou um jardim e colocou o homem?\nResposta: Éden\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nEm que lugar Deus plantou um jardim e colocou o homem?\nResposta: Éden\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #fe",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "gênesis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.74,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-7-quiz",
+   "date": "2026-12-06",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-06T17:00",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-06T08:23:01+00:00",
+   "source": "bank",
+   "bank_id": "q764",
+   "model": null,
+   "content": {
+    "ref": "Neemias 4:17",
+    "ref_label": "Neemias 4:17",
+    "question": "Enquanto construíam o muro, o que seguravam com a outra mão?",
+    "options": [
+     "Uma tocha",
+     "Uma trombeta",
+     "Um pão",
+     "Sua arma"
+    ],
+    "answer": 3,
+    "evidence": "com a outra segurava a sua arma",
+    "passage": "Aqueles que construíam o muro e os que carregavam os fardos se equiparam; cada um com uma das mãos fazia a obra, e com a outra segurava a sua arma.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nEnquanto construíam o muro, o que seguravam com a outra mão?\n\nA) Uma tocha\nB) Uma trombeta\nC) Um pão\nD) Sua arma\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #teste #perguntasbiblicas #cristao #evangelico #desafio #palavradedeus #deus #fe #conhecimentobiblico",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nEnquanto construíam o muro, o que seguravam com a outra mão?\n\nA) Uma tocha\nB) Uma trombeta\nC) Um pão\nD) Sua arma\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #jesus",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #gospel #teste",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #conhecimentobiblico #jesus",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nEnquanto construíam o muro, o que seguravam com a outra mão?\n\nA) Uma tocha\nB) Uma trombeta\nC) Um pão\nD) Sua arma\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Enquanto construíam o muro, o que seguravam com a outra mão? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nEnquanto construíam o muro, o que seguravam com a outra mão?\n\nA) Uma tocha\nB) Uma trombeta\nC) Um pão\nD) Sua arma\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #cristao",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "neemias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.92,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-7-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-6-truefalse",
+   "date": "2026-12-06",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-06T15:01",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-06T08:22:42+00:00",
+   "source": "bank",
+   "bank_id": "q200",
+   "model": null,
+   "content": {
+    "ref": "Mateus 25:2",
+    "ref_label": "Mateus 25:2",
+    "question": "Na parábola das dez virgens, quantas eram prudentes?",
+    "shown": "Três",
+    "is_true": false,
+    "correct": "Cinco",
+    "evidence": "cinco eram prudentes",
+    "passage": "Cinco delas eram insensatas, e cinco eram prudentes.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nNa parábola das dez virgens, quantas eram prudentes?\nResposta: Três\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #jesus #biblia #conhecimentobiblico #palavradedeus #gospel #evangelico #deus #desafiobiblico #perguntasbiblicas",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nNa parábola das dez virgens, quantas eram prudentes?\nResposta: Três\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #gospel",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #biblia #jesus #cristao",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #fe #biblia #palavradedeus",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nNa parábola das dez virgens, quantas eram prudentes?\nResposta: Três\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nNa parábola das dez virgens, quantas eram prudentes?\nResposta: Três\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #palavradedeus",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "mateus"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.65,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-5-quiz",
+   "date": "2026-12-06",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-06T13:36",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-06T08:22:26+00:00",
+   "source": "bank",
+   "bank_id": "q631",
+   "model": null,
+   "content": {
+    "ref": "Salmos 127:1",
+    "ref_label": "Salmos 127:1",
+    "question": "Segundo o Salmo 127, se o SENHOR não edificar a casa, como trabalham os que a edificam?",
+    "options": [
+     "Com pressa",
+     "Em segredo",
+     "Com alegria",
+     "Em vão"
+    ],
+    "answer": 3,
+    "evidence": "em vão trabalham os que a edificam",
+    "passage": "Um Cântico das Subidas. De Salomão. Se o SENHOR não edificar a casa, em vão trabalham os que a edificam. Se o SENHOR não guardar a cidade, em vão vigia a sentinela.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nSegundo o Salmo 127, se o SENHOR não edificar a casa, como trabalham os que a edificam?\n\nA) Com pressa\nB) Em segredo\nC) Com alegria\nD) Em vão\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #deus #palavradedeus #perguntasbiblicas #evangelico #biblia #teste #gospel #cristao #fe",
+    "facebook": "Desafio bíblico do dia 🤔\n\nSegundo o Salmo 127, se o SENHOR não edificar a casa, como trabalham os que a edificam?\n\nA) Com pressa\nB) Em segredo\nC) Com alegria\nD) Em vão\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #gospel",
+    "tiktok": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #jesus #teste",
+    "kwai": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #gospel #fe #conhecimentobiblico",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nSegundo o Salmo 127, se o SENHOR não edificar a casa, como trabalham os que a edificam?\n\nA) Com pressa\nB) Em segredo\nC) Com alegria\nD) Em vão\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: só 1% acerta essa pergunta 🤔 #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nSegundo o Salmo 127, se o SENHOR não edificar a casa, como trabalham os que a edificam?\n\nA) Com pressa\nB) Em segredo\nC) Com alegria\nD) Em vão\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #gospel",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "salmos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-5-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-4-quiz",
+   "date": "2026-12-06",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-06T12:06",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-06T08:22:05+00:00",
+   "source": "bank",
+   "bank_id": "q617",
+   "model": null,
+   "content": {
+    "ref": "Apocalipse 22:16",
+    "ref_label": "Apocalipse 22:16",
+    "question": "Jesus se apresenta no Apocalipse como a resplandecente estrela de quê?",
+    "options": [
+     "Da Tarde",
+     "Da Manhã",
+     "De Belém",
+     "Do Norte"
+    ],
+    "answer": 1,
+    "evidence": "a resplandecente Estrela da Manhã",
+    "passage": "Eu, Jesus, enviei o meu anjo para dar testemunho destas coisas a vocês, para as igrejas. Eu sou a raiz e a descendência de Davi, a resplandecente Estrela da Manhã.”",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nJesus se apresenta no Apocalipse como a resplandecente estrela de quê?\n\nA) Da Tarde\nB) Da Manhã\nC) De Belém\nD) Do Norte\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #gospel #cristao #jesus #evangelico #deus #fe #perguntasbiblicas #teste #desafio",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nJesus se apresenta no Apocalipse como a resplandecente estrela de quê?\n\nA) Da Tarde\nB) Da Manhã\nC) De Belém\nD) Do Norte\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #cristao",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #desafio #biblia #cristao",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #evangelico #deus",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nJesus se apresenta no Apocalipse como a resplandecente estrela de quê?\n\nA) Da Tarde\nB) Da Manhã\nC) De Belém\nD) Do Norte\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Jesus se apresenta no Apocalipse como a resplandecente estrela de quê? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nJesus se apresenta no Apocalipse como a resplandecente estrela de quê?\n\nA) Da Tarde\nB) Da Manhã\nC) De Belém\nD) Do Norte\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #fe",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "apocalipse"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.24,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-4-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-3-truefalse",
+   "date": "2026-12-06",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-06T09:57",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-06T08:21:45+00:00",
+   "source": "bank",
+   "bank_id": "q002",
+   "model": null,
+   "content": {
+    "ref": "Jonas 1:17",
+    "ref_label": "Jonas 1:17",
+    "question": "Quantos dias Jonas ficou no ventre do grande peixe?",
+    "shown": "Sete dias",
+    "is_true": false,
+    "correct": "Três dias",
+    "evidence": "três dias e três noites",
+    "passage": "O SENHOR preparou um grande peixe para engolir Jonas, e Jonas esteve no ventre do peixe três dias e três noites.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuantos dias Jonas ficou no ventre do grande peixe?\nResposta: Sete dias\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #conhecimentobiblico #evangelico #biblia #desafiobiblico #gospel #cristao #palavradedeus #deus #jesus",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuantos dias Jonas ficou no ventre do grande peixe?\nResposta: Sete dias\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #jesus #palavradedeus",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #fe #palavradedeus #perguntasbiblicas",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #deus #evangelico #cristao",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nQuantos dias Jonas ficou no ventre do grande peixe?\nResposta: Sete dias\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuantos dias Jonas ficou no ventre do grande peixe?\nResposta: Sete dias\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #deus",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jonas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.83,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-2-quiz",
+   "date": "2026-12-06",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-06T07:56",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-06T08:21:29+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "2 Crônicas 10:7",
+    "ref_label": "2 Crônicas 10:7",
+    "question": "Qual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?",
+    "options": [
+     "boas palavras",
+     "grande bênção",
+     "paz eterna",
+     "coração puro"
+    ],
+    "answer": 0,
+    "evidence": "boas palavras",
+    "passage": "Eles lhe falaram, dizendo: “Se você for bom para com este povo, agradá-los e lhes falar boas palavras, então eles serão seus servos para sempre.”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #jesus #gospel #perguntasbiblicas #desafio #conhecimentobiblico #teste #biblia #palavradedeus #fe",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #teste",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #cristao #jesus #palavradedeus",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #cristao #evangelico #jesus",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: só 1% acerta essa pergunta 🤔 #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #cristao",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 crônicas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-2-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: Groq tentativa 1 descartada: alternativa errada 'Lança' também aparece no texto (ambígua)",
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-06-1-verse",
+   "date": "2026-12-06",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-06T06:36",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-06T08:21:07+00:00",
+   "source": "bank",
+   "bank_id": "v631",
+   "model": null,
+   "content": {
+    "ref": "Salmos 122:1",
+    "skip_prefix": "Um Cântico de Subidas. De Davi.",
+    "ref_label": "Salmos 122:1",
+    "verse_text": "Alegrei-me quando me disseram: “Vamos à casa do SENHOR!”.",
+    "on_screen": "Alegrei-me quando me disseram: Vamos à casa do SENHOR!",
+    "reflection": "Domingo é dia de se alegrar com a família da fé. Reunir-se para louvar nos fortalece e lembra que não caminhamos sozinhos.",
+    "theme": "alegria",
+    "mood": "alegria",
+    "tags": [
+     "domingo",
+     "igreja",
+     "comunhao",
+     "louvor"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de alegria: Salmos 122:1\nBom domingo! Dia de louvar e de estar com a família da fé. 🙌\n\n“Alegrei-me quando me disseram: “Vamos à casa do SENHOR!”.” (Salmos 122:1)\n\nDomingo é o dia perfeito para nos reunirmos com a família da fé e celebrar juntos. Cada encontro fortalece nosso espírito e nos lembra que caminhamos lado a lado, apoiados na presença do Senhor. Que a alegria desse momento nos acompanhe toda a semana! Salve este post e compartilhe essa bênção com quem precisa de um lembrete de união e esperança.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodealegria #alegria #domingo #igreja #comunhao #louvor #versiculododia #versiculo #evangelico #esperanca #fe #reflexao",
+    "facebook": "Versículo de alegria: Salmos 122:1\nBom domingo! Dia de louvar e de estar com a família da fé. 🙌\n\n“Alegrei-me quando me disseram: “Vamos à casa do SENHOR!”.” (Salmos 122:1)\n\nDomingo é o dia perfeito para nos reunirmos com a família da fé e celebrar juntos. Cada encontro fortalece nosso espírito e nos lembra que caminhamos lado a lado, apoiados na presença do Senhor. Que a alegria desse momento nos acompanhe toda a semana! Salve este post e compartilhe essa bênção com quem precisa de um lembrete de união e esperança.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodealegria #alegria #domingo #igreja",
+    "tiktok": "Versículo de alegria\nBom domingo! Dia de louvar e de estar com a família da fé. 🙌\nReunir-se com a família da fé renova nossa alegria e força. Compartilhe!\n#versiculodealegria #alegria #domingo #igreja #comunhao",
+    "kwai": "Versículo de alegria\nBom domingo! Dia de louvar e de estar com a família da fé. 🙌\nReunir-se com a família da fé renova nossa alegria e força. Compartilhe!\n#versiculodealegria #alegria #domingo #igreja #comunhao",
+    "whatsapp": "Bom domingo! Dia de louvar e de estar com a família da fé. 🙌\n\n“Alegrei-me quando me disseram: “Vamos à casa do SENHOR!”.” (Salmos 122:1)\n\nDomingo é o dia perfeito para nos reunirmos com a família da fé e celebrar juntos. Cada encontro fortalece nosso espírito e nos lembra que caminhamos lado a lado, apoiados na presença do Senhor. Que a alegria desse momento nos acompanhe toda a semana! Salve este post e compartilhe essa bênção com quem precisa de um lembrete de união e esperança.\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de alegria: Salmos 122:1 🙏 #shorts",
+     "description": "Versículo de alegria: Salmos 122:1\nBom domingo! Dia de louvar e de estar com a família da fé. 🙌\n\n“Alegrei-me quando me disseram: “Vamos à casa do SENHOR!”.” (Salmos 122:1)\n\nDomingo é o dia perfeito para nos reunirmos com a família da fé e celebrar juntos. Cada encontro fortalece nosso espírito e nos lembra que caminhamos lado a lado, apoiados na presença do Senhor. Que a alegria desse momento nos acompanhe toda a semana! Salve este post e compartilhe essa bênção com quem precisa de um lembrete de união e esperança.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculodealegria #alegria #domingo",
+     "tags": [
+      "versículo de alegria",
+      "versículos de alegria",
+      "alegria",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "domingo",
+      "igreja",
+      "comunhao",
+      "louvor",
+      "salmos"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-alegria-1",
+    "title": "Manhã de Graça",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Oh Quão Lindo Esse Nome É",
+     "artist": "Ana Nóbrega"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 16.63,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-06/2026-12-06-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "verse: data especial (Domingo), conteúdo temático"
+   ],
+   "error": null
+  }
+ ]
 }
