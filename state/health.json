@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T09:48:37+00:00",
+ "updated_at": "2026-12-06T11:06:26+00:00",
  "date": "2026-12-06",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-06-2-quiz",
+   "date": "2026-12-06",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-06T07:56",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-06T11:00:55+00:00",
+    "instagram": null,
+    "facebook": "2026-12-06T11:01:00+00:00",
+    "stories": "2026-12-06T11:01:33+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/ubNnlP0XDpo",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1168006782293237",
+    "stories": "story 17997733554116618"
+   },
+   "title": "Qual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?"
+  },
   {
    "id": "2026-12-06-1-verse",
    "date": "2026-12-06",
