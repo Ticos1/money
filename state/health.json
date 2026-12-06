@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T16:48:37+00:00",
+ "updated_at": "2026-12-06T18:16:28+00:00",
  "date": "2026-12-06",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-06-6-truefalse",
+   "date": "2026-12-06",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-06T15:01",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-06T18:05:39+00:00",
+    "instagram": "2026-12-06T18:06:16+00:00",
+    "facebook": "2026-12-06T18:06:22+00:00",
+    "stories": "2026-12-06T18:06:55+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/osnKan6QhSM",
+    "instagram": "https://www.instagram.com/reel/DgndTLIBAfS/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1724164639498918",
+    "stories": "story 18135873416308586"
+   },
+   "title": "Na parábola das dez virgens, quantas eram prudentes?"
+  },
   {
    "id": "2026-12-06-5-quiz",
    "date": "2026-12-06",
