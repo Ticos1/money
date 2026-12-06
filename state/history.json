@@ -1,6 +1,102 @@
 {
  "posts": [
   {
+   "id": "2026-12-06-2-quiz",
+   "date": "2026-12-06",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-06T07:56",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-06T08:21:29+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "2 Crônicas 10:7",
+    "ref_label": "2 Crônicas 10:7",
+    "question": "Qual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?",
+    "options": [
+     "boas palavras",
+     "grande bênção",
+     "paz eterna",
+     "coração puro"
+    ],
+    "answer": 0,
+    "evidence": "boas palavras",
+    "passage": "Eles lhe falaram, dizendo: “Se você for bom para com este povo, agradá-los e lhes falar boas palavras, então eles serão seus servos para sempre.”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #jesus #gospel #perguntasbiblicas #desafio #conhecimentobiblico #teste #biblia #palavradedeus #fe",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #teste",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #cristao #jesus #palavradedeus",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #cristao #evangelico #jesus",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: só 1% acerta essa pergunta 🤔 #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual expressão o rei Reoboão usou ao aconselhar o povo em 2 Crônicas 10:7?\n\nA) boas palavras\nB) grande bênção\nC) paz eterna\nD) coração puro\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #cristao",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 crônicas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-06T11:00:55+00:00",
+    "instagram": null,
+    "facebook": "2026-12-06T11:01:00+00:00",
+    "stories": "2026-12-06T11:01:33+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: Groq tentativa 1 descartada: alternativa errada 'Lança' também aparece no texto (ambígua)",
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/ubNnlP0XDpo",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1168006782293237",
+    "stories": "story 17997733554116618"
+   }
+  },
+  {
    "id": "2026-12-06-1-verse",
    "date": "2026-12-06",
    "slot": 1,
