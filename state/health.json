@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T15:11:53+00:00",
+ "updated_at": "2026-12-07T16:41:56+00:00",
  "date": "2026-12-07",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-07-5-quiz",
+   "date": "2026-12-07",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-07T13:34",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-07T16:35:46+00:00",
+    "stories": "2026-12-07T16:37:07+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1185087287305713",
+    "stories": "story 18167710732494769"
+   },
+   "title": "Com o que Davi venceu o gigante Golias?"
+  },
   {
    "id": "2026-12-07-4-quiz",
    "date": "2026-12-07",
