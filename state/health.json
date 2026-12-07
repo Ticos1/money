@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T13:21:45+00:00",
+ "updated_at": "2026-12-07T15:11:53+00:00",
  "date": "2026-12-07",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-07-4-quiz",
+   "date": "2026-12-07",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-07T12:02",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-07T15:06:00+00:00",
+    "instagram": "2026-12-07T15:06:34+00:00",
+    "facebook": "2026-12-07T15:06:38+00:00",
+    "stories": "2026-12-07T15:07:10+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/wfpyldhE4Dg",
+    "instagram": "https://www.instagram.com/reel/DgptiDYzTtL/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1347702567446889",
+    "stories": "story 18214485667367794"
+   },
+   "title": "Qual era o nome da primeira filha de Jó após a sua restauração?"
+  },
   {
    "id": "2026-12-07-3-truefalse",
    "date": "2026-12-07",
