@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T09:40:25+00:00",
+ "updated_at": "2026-12-07T11:04:28+00:00",
  "date": "2026-12-07",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-07-2-quiz",
+   "date": "2026-12-07",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-07T07:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-07T11:00:57+00:00",
+    "instagram": null,
+    "facebook": "2026-12-07T11:01:02+00:00",
+    "stories": "2026-12-07T11:01:34+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/gemZJdTG_J8",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1160616523556577",
+    "stories": "story 18031779419870429"
+   },
+   "title": "Quantos anos Abrão tinha quando partiu de Harã?"
+  },
   {
    "id": "2026-12-07-1-verse",
    "date": "2026-12-07",
