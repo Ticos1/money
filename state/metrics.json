@@ -1,9 +1,44 @@
 {
- "updated_at": "2026-12-07T13:21:39+00:00",
+ "updated_at": "2026-12-07T15:11:48+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-07-4-quiz": {
+   "type": "quiz",
+   "date": "2026-12-07",
+   "time": "12:00",
+   "title": "Qual era o nome da primeira filha de Jó após a sua restauração?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "links": {
+    "youtube": "https://youtube.com/shorts/wfpyldhE4Dg",
+    "instagram": "https://www.instagram.com/reel/DgptiDYzTtL/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1347702567446889"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-07-3-truefalse": {
    "type": "truefalse",
    "date": "2026-12-07",
@@ -16,9 +51,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 4,
+    "avg_watch_s": 0.9,
+    "watch_time_s": 2.6
    }
   },
   "2026-12-07-2-quiz": {
@@ -34,13 +69,13 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 276,
+    "views": 284,
     "avg_watch_s": 4.3,
-    "watch_time_s": 891.6
+    "watch_time_s": 911.1
    },
    "youtube": {
-    "views": 30,
-    "likes": 0,
+    "views": 42,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -99,7 +134,7 @@
     "watch_time_s": 4.8
    },
    "youtube": {
-    "views": 185,
+    "views": 186,
     "likes": 3,
     "comments": 0
    }
@@ -122,7 +157,7 @@
     "watch_time_s": 0.8
    },
    "youtube": {
-    "views": 294,
+    "views": 298,
     "likes": 5,
     "comments": 0
    }
@@ -141,7 +176,7 @@
     "comments": 0,
     "views": 326,
     "avg_watch_s": 4.8,
-    "watch_time_s": 1217.8
+    "watch_time_s": 1219.0
    }
   },
   "2026-12-06-6-truefalse": {
@@ -161,7 +196,7 @@
     "reach": 54,
     "saved": 0,
     "shares": 0,
-    "views": 73,
+    "views": 75,
     "total_interactions": 0,
     "avg_watch_s": 4.6,
     "watch_time_s": 256.5
@@ -174,7 +209,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 431,
+    "views": 434,
     "likes": 5,
     "comments": 0
    }
@@ -221,12 +256,12 @@
    "facebook": {
     "likes": 5,
     "comments": 1,
-    "views": 313,
+    "views": 315,
     "avg_watch_s": 6.8,
-    "watch_time_s": 1547.4
+    "watch_time_s": 1547.7
    },
    "youtube": {
-    "views": 133,
+    "views": 134,
     "likes": 2,
     "comments": 0
    }
@@ -241,11 +276,11 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/3110506325961829"
    },
    "facebook": {
-    "likes": 2,
-    "comments": 2,
-    "views": 292,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 1065.0
+    "likes": 3,
+    "comments": 3,
+    "views": 298,
+    "avg_watch_s": 5.1,
+    "watch_time_s": 1110.5
    }
   },
   "2026-12-06-2-quiz": {
@@ -410,7 +445,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 300,
+    "views": 301,
     "likes": 4,
     "comments": 0
    }
@@ -427,9 +462,9 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 282,
+    "views": 283,
     "avg_watch_s": 4.0,
-    "watch_time_s": 883.6
+    "watch_time_s": 891.7
    }
   },
   "2026-12-05-4-quiz": {
@@ -462,7 +497,7 @@
     "watch_time_s": 1743.8
    },
    "youtube": {
-    "views": 244,
+    "views": 247,
     "likes": 3,
     "comments": 0
    }
@@ -8448,9 +8483,9 @@
    "facebook": {
     "likes": 12,
     "comments": 2,
-    "views": 2104,
+    "views": 2105,
     "avg_watch_s": 7.2,
-    "watch_time_s": 10803.8
+    "watch_time_s": 10813.5
    }
   },
   "2026-10-30-6-truefalse": {
