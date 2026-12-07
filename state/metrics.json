@@ -1,9 +1,32 @@
 {
- "updated_at": "2026-12-07T20:20:42+00:00",
+ "updated_at": "2026-12-07T21:42:34+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-07-8-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "title": "Que nome Caim deu à cidade que construiu?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "links": {
+    "youtube": "https://youtube.com/shorts/gZChKVLandI",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1519745523416042"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-07-7-quiz": {
    "type": "quiz",
    "date": "2026-12-07",
@@ -14,11 +37,11 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1692330445585687"
    },
    "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "likes": 2,
+    "comments": 1,
+    "views": 280,
+    "avg_watch_s": 5.5,
+    "watch_time_s": 1031.9
    }
   },
   "2026-12-07-6-truefalse": {
@@ -33,25 +56,25 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1800229464404435"
    },
    "instagram": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "reach": 1,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
-    "views": 2,
-    "total_interactions": 0,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 4.3
+    "views": 19,
+    "total_interactions": 1,
+    "avg_watch_s": 8.3,
+    "watch_time_s": 57.8
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 14,
-    "avg_watch_s": 14.4,
-    "watch_time_s": 43.3
+    "views": 15,
+    "avg_watch_s": 7.6,
+    "watch_time_s": 68.4
    },
    "youtube": {
-    "views": 38,
+    "views": 60,
     "likes": 2,
     "comments": 0
    }
@@ -68,9 +91,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 281,
-    "avg_watch_s": 4.5,
-    "watch_time_s": 952.0
+    "views": 303,
+    "avg_watch_s": 4.7,
+    "watch_time_s": 1055.3
    }
   },
   "2026-12-07-4-quiz": {
@@ -87,23 +110,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 1,
+    "views": 5,
     "total_interactions": 0,
-    "avg_watch_s": 3.1,
-    "watch_time_s": 3.1
+    "avg_watch_s": 3.5,
+    "watch_time_s": 7.0
    },
    "facebook": {
-    "likes": 2,
+    "likes": 4,
     "comments": 1,
-    "views": 461,
-    "avg_watch_s": 6.6,
-    "watch_time_s": 1890.5
+    "views": 587,
+    "avg_watch_s": 7.0,
+    "watch_time_s": 2692.6
    },
    "youtube": {
-    "views": 72,
+    "views": 76,
     "likes": 1,
     "comments": 0
    }
@@ -121,8 +144,8 @@
     "likes": 0,
     "comments": 0,
     "views": 7,
-    "avg_watch_s": 3.9,
-    "watch_time_s": 19.4
+    "avg_watch_s": 4.8,
+    "watch_time_s": 29.1
    }
   },
   "2026-12-07-2-quiz": {
@@ -138,12 +161,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 309,
-    "avg_watch_s": 4.7,
-    "watch_time_s": 1045.8
+    "views": 313,
+    "avg_watch_s": 4.6,
+    "watch_time_s": 1055.1
    },
    "youtube": {
-    "views": 56,
+    "views": 77,
     "likes": 1,
     "comments": 0
    }
@@ -169,8 +192,8 @@
     "likes": 0,
     "comments": 0,
     "views": 4,
-    "avg_watch_s": 0.3,
-    "watch_time_s": 0.6
+    "avg_watch_s": 3.6,
+    "watch_time_s": 10.9
    }
   },
   "2026-12-06-9-quiz": {
@@ -199,11 +222,11 @@
     "likes": 0,
     "comments": 0,
     "views": 5,
-    "avg_watch_s": 1.6,
-    "watch_time_s": 4.8
+    "avg_watch_s": 3.9,
+    "watch_time_s": 15.6
    },
    "youtube": {
-    "views": 190,
+    "views": 192,
     "likes": 3,
     "comments": 0
    }
@@ -222,11 +245,11 @@
     "likes": 0,
     "comments": 0,
     "views": 3,
-    "avg_watch_s": 0.4,
-    "watch_time_s": 0.8
+    "avg_watch_s": 2.5,
+    "watch_time_s": 7.4
    },
    "youtube": {
-    "views": 302,
+    "views": 323,
     "likes": 5,
     "comments": 0
    }
@@ -245,7 +268,7 @@
     "comments": 0,
     "views": 329,
     "avg_watch_s": 4.8,
-    "watch_time_s": 1225.0
+    "watch_time_s": 1234.9
    }
   },
   "2026-12-06-6-truefalse": {
@@ -274,11 +297,11 @@
     "likes": 0,
     "comments": 0,
     "views": 1,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 7.9,
+    "watch_time_s": 7.9
    },
    "youtube": {
-    "views": 460,
+    "views": 470,
     "likes": 5,
     "comments": 0
    }
@@ -296,8 +319,8 @@
     "likes": 2,
     "comments": 0,
     "views": 398,
-    "avg_watch_s": 5.3,
-    "watch_time_s": 1619.7
+    "avg_watch_s": 5.4,
+    "watch_time_s": 1629.0
    }
   },
   "2026-12-06-4-quiz": {
@@ -325,9 +348,9 @@
    "facebook": {
     "likes": 5,
     "comments": 2,
-    "views": 326,
-    "avg_watch_s": 6.9,
-    "watch_time_s": 1604.2
+    "views": 327,
+    "avg_watch_s": 7.0,
+    "watch_time_s": 1633.1
    },
    "youtube": {
     "views": 134,
@@ -347,9 +370,9 @@
    "facebook": {
     "likes": 3,
     "comments": 3,
-    "views": 307,
+    "views": 309,
     "avg_watch_s": 5.1,
-    "watch_time_s": 1137.4
+    "watch_time_s": 1146.8
    }
   },
   "2026-12-06-2-quiz": {
@@ -367,10 +390,10 @@
     "comments": 0,
     "views": 274,
     "avg_watch_s": 3.7,
-    "watch_time_s": 832.5
+    "watch_time_s": 843.1
    },
    "youtube": {
-    "views": 228,
+    "views": 229,
     "likes": 4,
     "comments": 0
    }
@@ -411,8 +434,8 @@
     "likes": 0,
     "comments": 0,
     "views": 1,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 9.0,
+    "watch_time_s": 9.0
    }
   },
   "2026-12-05-9-quiz": {
@@ -440,8 +463,8 @@
     "likes": 0,
     "comments": 0,
     "views": 2,
-    "avg_watch_s": 2.4,
-    "watch_time_s": 2.4
+    "avg_watch_s": 4.7,
+    "watch_time_s": 9.4
    }
   },
   "2026-12-05-8-truefalse": {
@@ -458,8 +481,8 @@
     "likes": 0,
     "comments": 0,
     "views": 5,
-    "avg_watch_s": 33.9,
-    "watch_time_s": 33.9
+    "avg_watch_s": 20.9,
+    "watch_time_s": 41.7
    },
    "youtube": {
     "views": 188,
@@ -481,7 +504,7 @@
     "comments": 0,
     "views": 313,
     "avg_watch_s": 5.1,
-    "watch_time_s": 1228.6
+    "watch_time_s": 1239.0
    }
   },
   "2026-12-05-6-truefalse": {
@@ -510,8 +533,8 @@
     "likes": 0,
     "comments": 0,
     "views": 1,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 6.8,
+    "watch_time_s": 6.8
    },
    "youtube": {
     "views": 303,
@@ -533,7 +556,7 @@
     "comments": 0,
     "views": 284,
     "avg_watch_s": 4.0,
-    "watch_time_s": 891.7
+    "watch_time_s": 899.7
    }
   },
   "2026-12-05-4-quiz": {
@@ -563,10 +586,10 @@
     "comments": 1,
     "views": 415,
     "avg_watch_s": 5.6,
-    "watch_time_s": 1744.1
+    "watch_time_s": 1753.6
    },
    "youtube": {
-    "views": 247,
+    "views": 246,
     "likes": 3,
     "comments": 0
    }
@@ -585,7 +608,7 @@
     "comments": 0,
     "views": 321,
     "avg_watch_s": 7.7,
-    "watch_time_s": 1641.5
+    "watch_time_s": 1649.6
    }
   },
   "2026-12-05-2-quiz": {
@@ -603,7 +626,7 @@
     "comments": 0,
     "views": 283,
     "avg_watch_s": 4.7,
-    "watch_time_s": 1019.6
+    "watch_time_s": 1032.8
    },
    "youtube": {
     "views": 204,
@@ -632,8 +655,8 @@
     "likes": 0,
     "comments": 0,
     "views": 2,
-    "avg_watch_s": 0.6,
-    "watch_time_s": 0.6
+    "avg_watch_s": 4.5,
+    "watch_time_s": 9.0
    }
   },
   "2026-12-04-9-quiz": {
@@ -662,8 +685,8 @@
     "likes": 0,
     "comments": 0,
     "views": 2,
-    "avg_watch_s": 6.7,
-    "watch_time_s": 6.7
+    "avg_watch_s": 7.4,
+    "watch_time_s": 14.8
    },
    "youtube": {
     "views": 286,
@@ -685,8 +708,8 @@
     "likes": 0,
     "comments": 0,
     "views": 11,
-    "avg_watch_s": 21.5,
-    "watch_time_s": 64.4
+    "avg_watch_s": 18.5,
+    "watch_time_s": 73.9
    },
    "youtube": {
     "views": 458,
@@ -708,7 +731,7 @@
     "comments": 0,
     "views": 300,
     "avg_watch_s": 4.9,
-    "watch_time_s": 1112.2
+    "watch_time_s": 1120.9
    }
   },
   "2026-12-04-6-truefalse": {
@@ -738,7 +761,7 @@
     "comments": 0,
     "views": 308,
     "avg_watch_s": 5.5,
-    "watch_time_s": 1230.1
+    "watch_time_s": 1238.3
    },
    "youtube": {
     "views": 184,
@@ -760,7 +783,7 @@
     "comments": 0,
     "views": 301,
     "avg_watch_s": 5.0,
-    "watch_time_s": 1191.7
+    "watch_time_s": 1201.0
    }
   },
   "2026-12-04-4-quiz": {
@@ -789,8 +812,8 @@
     "likes": 0,
     "comments": 0,
     "views": 5,
-    "avg_watch_s": 6.5,
-    "watch_time_s": 13.1
+    "avg_watch_s": 7.8,
+    "watch_time_s": 23.5
    },
    "youtube": {
     "views": 133,
@@ -812,7 +835,7 @@
     "comments": 0,
     "views": 292,
     "avg_watch_s": 6.2,
-    "watch_time_s": 1299.3
+    "watch_time_s": 1309.0
    }
   },
   "2026-12-04-2-quiz": {
@@ -829,8 +852,8 @@
     "likes": 0,
     "comments": 0,
     "views": 2,
-    "avg_watch_s": 1.6,
-    "watch_time_s": 1.6
+    "avg_watch_s": 4.2,
+    "watch_time_s": 8.4
    },
    "youtube": {
     "views": 286,
@@ -859,8 +882,8 @@
     "likes": 0,
     "comments": 0,
     "views": 3,
-    "avg_watch_s": 0.8,
-    "watch_time_s": 0.8
+    "avg_watch_s": 4.8,
+    "watch_time_s": 9.7
    }
   },
   "2026-12-03-9-quiz": {
@@ -889,8 +912,8 @@
     "likes": 0,
     "comments": 0,
     "views": 5,
-    "avg_watch_s": 18.0,
-    "watch_time_s": 35.9
+    "avg_watch_s": 15.3,
+    "watch_time_s": 46.0
    },
    "youtube": {
     "views": 138,
@@ -912,8 +935,8 @@
     "likes": 0,
     "comments": 0,
     "views": 7,
-    "avg_watch_s": 11.1,
-    "watch_time_s": 33.4
+    "avg_watch_s": 10.2,
+    "watch_time_s": 40.7
    },
    "youtube": {
     "views": 79,
@@ -935,7 +958,7 @@
     "comments": 0,
     "views": 291,
     "avg_watch_s": 5.5,
-    "watch_time_s": 1252.2
+    "watch_time_s": 1261.5
    }
   },
   "2026-12-03-6-truefalse": {
@@ -965,7 +988,7 @@
     "comments": 0,
     "views": 302,
     "avg_watch_s": 5.0,
-    "watch_time_s": 1117.0
+    "watch_time_s": 1125.2
    },
    "youtube": {
     "views": 160,
@@ -986,8 +1009,8 @@
     "likes": 0,
     "comments": 0,
     "views": 22,
-    "avg_watch_s": 5.6,
-    "watch_time_s": 95.0
+    "avg_watch_s": 5.8,
+    "watch_time_s": 104.8
    }
   },
   "2026-12-03-4-quiz": {
@@ -1017,7 +1040,7 @@
     "comments": 0,
     "views": 460,
     "avg_watch_s": 5.8,
-    "watch_time_s": 2035.2
+    "watch_time_s": 2044.5
    },
    "youtube": {
     "views": 88,
@@ -1039,7 +1062,7 @@
     "comments": 0,
     "views": 394,
     "avg_watch_s": 7.0,
-    "watch_time_s": 1946.6
+    "watch_time_s": 1955.7
    }
   },
   "2026-12-03-2-quiz": {
@@ -1057,7 +1080,7 @@
     "comments": 0,
     "views": 270,
     "avg_watch_s": 4.1,
-    "watch_time_s": 892.9
+    "watch_time_s": 900.6
    },
    "youtube": {
     "views": 55,
@@ -1086,8 +1109,8 @@
     "likes": 0,
     "comments": 0,
     "views": 1,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 7.4,
+    "watch_time_s": 7.4
    }
   },
   "2026-12-02-9-quiz": {
@@ -1116,8 +1139,8 @@
     "likes": 0,
     "comments": 0,
     "views": 3,
-    "avg_watch_s": 0.3,
-    "watch_time_s": 0.3
+    "avg_watch_s": 5.0,
+    "watch_time_s": 9.9
    },
    "youtube": {
     "views": 42,
@@ -1139,8 +1162,8 @@
     "likes": 0,
     "comments": 0,
     "views": 2,
-    "avg_watch_s": 0.2,
-    "watch_time_s": 0.2
+    "avg_watch_s": 3.9,
+    "watch_time_s": 7.8
    },
    "youtube": {
     "views": 40,
@@ -1162,7 +1185,7 @@
     "comments": 0,
     "views": 249,
     "avg_watch_s": 4.7,
-    "watch_time_s": 900.7
+    "watch_time_s": 908.2
    }
   },
   "2026-12-02-6-truefalse": {
@@ -1191,8 +1214,8 @@
     "likes": 3,
     "comments": 0,
     "views": 258,
-    "avg_watch_s": 3.5,
-    "watch_time_s": 769.3
+    "avg_watch_s": 3.6,
+    "watch_time_s": 782.0
    },
    "youtube": {
     "views": 67,
@@ -1741,7 +1764,7 @@
     "watch_time_s": 1325.7
    },
    "youtube": {
-    "views": 68,
+    "views": 69,
     "likes": 0,
     "comments": 0
    }
