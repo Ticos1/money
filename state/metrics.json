@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-07T09:06:29+00:00",
+ "updated_at": "2026-12-07T09:40:22+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-07-1-verse": {
+   "type": "verse",
+   "date": "2026-12-07",
+   "time": "06:30",
+   "title": "Isaías 30:21",
+   "hook": "Legenda da IA",
+   "links": {}
+  },
   "2026-12-06-10-truefalse": {
    "type": "truefalse",
    "date": "2026-12-06",
@@ -46,7 +54,7 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 1,
+    "views": 2,
     "avg_watch_s": 1.0,
     "watch_time_s": 1.0
    },
@@ -74,7 +82,7 @@
     "watch_time_s": 0.8
    },
    "youtube": {
-    "views": 293,
+    "views": 287,
     "likes": 5,
     "comments": 0
    }
