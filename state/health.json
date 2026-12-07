@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T16:41:56+00:00",
+ "updated_at": "2026-12-07T18:17:22+00:00",
  "date": "2026-12-07",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-07-6-truefalse",
+   "date": "2026-12-07",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-07T15:07",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-07T18:10:42+00:00",
+    "instagram": "2026-12-07T18:11:17+00:00",
+    "facebook": "2026-12-07T18:11:22+00:00",
+    "stories": "2026-12-07T18:12:04+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/ziutOlOor44",
+    "instagram": "https://www.instagram.com/reel/DgqCq-RBo27/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1800229464404435",
+    "stories": "story 17926477116451729"
+   },
+   "title": "Segundo Eclesiastes, o que não há debaixo do sol?"
+  },
   {
    "id": "2026-12-07-5-quiz",
    "date": "2026-12-07",
