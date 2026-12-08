@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T00:30:30+00:00",
+ "updated_at": "2026-12-08T04:22:50+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -16,9 +16,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 10,
+    "avg_watch_s": 8.2,
+    "watch_time_s": 49.1
    }
   },
   "2026-12-07-9-quiz": {
@@ -33,26 +33,26 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/4615972201986012"
    },
    "instagram": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "reach": 12,
+    "reach": 90,
     "saved": 0,
     "shares": 0,
-    "views": 21,
-    "total_interactions": 0,
-    "avg_watch_s": 5.6,
-    "watch_time_s": 67.0
+    "views": 131,
+    "total_interactions": 1,
+    "avg_watch_s": 5.8,
+    "watch_time_s": 519.8
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 4,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 8,
+    "avg_watch_s": 3.6,
+    "watch_time_s": 25.3
    },
    "youtube": {
-    "views": 24,
-    "likes": 0,
+    "views": 60,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -69,12 +69,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 7,
-    "avg_watch_s": 3.7,
-    "watch_time_s": 22.4
+    "views": 9,
+    "avg_watch_s": 3.8,
+    "watch_time_s": 30.5
    },
    "youtube": {
-    "views": 103,
+    "views": 176,
     "likes": 0,
     "comments": 0
    }
@@ -91,9 +91,9 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 287,
+    "views": 292,
     "avg_watch_s": 6.2,
-    "watch_time_s": 1352.8
+    "watch_time_s": 1375.5
    }
   },
   "2026-12-07-6-truefalse": {
@@ -110,23 +110,23 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 40,
+    "reach": 103,
     "saved": 0,
     "shares": 0,
-    "views": 71,
+    "views": 157,
     "total_interactions": 1,
-    "avg_watch_s": 7.5,
-    "watch_time_s": 313.5
+    "avg_watch_s": 5.8,
+    "watch_time_s": 612.5
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 15,
-    "avg_watch_s": 7.6,
-    "watch_time_s": 68.4
+    "views": 16,
+    "avg_watch_s": 7.7,
+    "watch_time_s": 77.0
    },
    "youtube": {
-    "views": 90,
+    "views": 118,
     "likes": 2,
     "comments": 0
    }
@@ -143,9 +143,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 342,
-    "avg_watch_s": 4.7,
-    "watch_time_s": 1220.0
+    "views": 361,
+    "avg_watch_s": 4.8,
+    "watch_time_s": 1324.4
    }
   },
   "2026-12-07-4-quiz": {
@@ -162,23 +162,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 8,
+    "reach": 46,
     "saved": 0,
     "shares": 0,
-    "views": 12,
+    "views": 59,
     "total_interactions": 0,
-    "avg_watch_s": 3.6,
-    "watch_time_s": 32.0
+    "avg_watch_s": 4.5,
+    "watch_time_s": 209.2
    },
    "facebook": {
     "likes": 9,
     "comments": 1,
-    "views": 867,
-    "avg_watch_s": 7.4,
-    "watch_time_s": 4314.9
+    "views": 942,
+    "avg_watch_s": 7.5,
+    "watch_time_s": 4768.9
    },
    "youtube": {
-    "views": 102,
+    "views": 140,
     "likes": 2,
     "comments": 0
    }
@@ -213,12 +213,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 317,
+    "views": 318,
     "avg_watch_s": 4.7,
-    "watch_time_s": 1083.3
+    "watch_time_s": 1084.2
    },
    "youtube": {
-    "views": 100,
+    "views": 120,
     "likes": 2,
     "comments": 0
    }
@@ -243,9 +243,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 4,
-    "avg_watch_s": 3.6,
-    "watch_time_s": 10.9
+    "views": 7,
+    "avg_watch_s": 7.3,
+    "watch_time_s": 29.2
    }
   },
   "2026-12-06-9-quiz": {
@@ -278,7 +278,7 @@
     "watch_time_s": 15.6
    },
    "youtube": {
-    "views": 193,
+    "views": 204,
     "likes": 3,
     "comments": 0
    }
@@ -301,7 +301,7 @@
     "watch_time_s": 7.4
    },
    "youtube": {
-    "views": 328,
+    "views": 345,
     "likes": 5,
     "comments": 0
    }
@@ -353,7 +353,7 @@
     "watch_time_s": 7.9
    },
    "youtube": {
-    "views": 470,
+    "views": 493,
     "likes": 5,
     "comments": 0
    }
@@ -405,7 +405,7 @@
     "watch_time_s": 1680.9
    },
    "youtube": {
-    "views": 135,
+    "views": 136,
     "likes": 2,
     "comments": 0
    }
@@ -440,9 +440,9 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 274,
-    "avg_watch_s": 3.7,
-    "watch_time_s": 843.1
+    "views": 278,
+    "avg_watch_s": 3.8,
+    "watch_time_s": 865.8
    },
    "youtube": {
     "views": 230,
@@ -1095,7 +1095,7 @@
     "watch_time_s": 2044.5
    },
    "youtube": {
-    "views": 88,
+    "views": 89,
     "likes": 4,
     "comments": 0
    }
@@ -1811,9 +1811,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 331,
-    "avg_watch_s": 5.7,
-    "watch_time_s": 1325.7
+    "views": 334,
+    "avg_watch_s": 5.8,
+    "watch_time_s": 1341.7
    },
    "youtube": {
     "views": 69,
@@ -2066,7 +2066,7 @@
     "youtube": "https://youtu.be/e5mzrjq-Kig"
    },
    "youtube": {
-    "views": 93,
+    "views": 95,
     "likes": 2,
     "comments": 0
    }
@@ -4414,7 +4414,7 @@
     "watch_time_s": 0.0
    },
    "youtube": {
-    "views": 152,
+    "views": 154,
     "likes": 5,
     "comments": 0
    }
@@ -4518,7 +4518,7 @@
     "watch_time_s": 1036.7
    },
    "youtube": {
-    "views": 182,
+    "views": 187,
     "likes": 1,
     "comments": 0
    }
@@ -6668,9 +6668,9 @@
    "facebook": {
     "likes": 6,
     "comments": 0,
-    "views": 1273,
+    "views": 1274,
     "avg_watch_s": 5.4,
-    "watch_time_s": 5229.1
+    "watch_time_s": 5231.7
    },
    "youtube": {
     "views": 56,
@@ -6760,9 +6760,9 @@
    "facebook": {
     "likes": 12,
     "comments": 0,
-    "views": 1522,
+    "views": 1524,
     "avg_watch_s": 5.1,
-    "watch_time_s": 5907.9
+    "watch_time_s": 5919.1
    },
    "youtube": {
     "views": 46,
@@ -8928,9 +8928,9 @@
    "facebook": {
     "likes": 13,
     "comments": 1,
-    "views": 1286,
+    "views": 1288,
     "avg_watch_s": 6.2,
-    "watch_time_s": 6141.8
+    "watch_time_s": 6144.2
    },
    "youtube": {
     "views": 207,
@@ -9147,9 +9147,9 @@
    "facebook": {
     "likes": 13,
     "comments": 1,
-    "views": 1763,
+    "views": 1764,
     "avg_watch_s": 5.7,
-    "watch_time_s": 7689.0
+    "watch_time_s": 7698.3
    },
    "youtube": {
     "views": 6,
