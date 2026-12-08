@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-08T09:36:58+00:00",
+ "updated_at": "2026-12-08T11:12:24+00:00",
  "date": "2026-12-08",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-08-2-quiz",
+   "date": "2026-12-08",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-08T08:03",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-08T11:05:43+00:00",
+    "instagram": null,
+    "facebook": "2026-12-08T11:05:48+00:00",
+    "stories": "2026-12-08T11:06:20+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/bh1os1l3R0w",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2236547123656295",
+    "stories": "story 18162543577516652"
+   },
+   "title": "Qual expressão usada por Deus em Jeremias 28:13 descreve o jugo substituto?"
+  },
   {
    "id": "2026-12-08-1-verse",
    "date": "2026-12-08",
