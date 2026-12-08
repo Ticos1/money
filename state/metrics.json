@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-12-08T15:12:44+00:00",
+ "updated_at": "2026-12-08T16:46:43+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-08-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-08",
+   "time": "13:30",
+   "title": "Qual servo de Eliseu correu atrás de Naamã para pegar presentes?",
+   "hook": "Desafio bíblico do dia",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2261231151468507"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-08-4-quiz": {
    "type": "quiz",
    "date": "2026-12-08",
@@ -29,12 +46,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 3,
+    "avg_watch_s": 0.6,
+    "watch_time_s": 1.7
    },
    "youtube": {
-    "views": 0,
+    "views": 14,
     "likes": 0,
     "comments": 0
    }
@@ -51,9 +68,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 3,
-    "avg_watch_s": 10.7,
-    "watch_time_s": 10.7
+    "views": 8,
+    "avg_watch_s": 7.2,
+    "watch_time_s": 29.0
    }
   },
   "2026-12-08-2-quiz": {
@@ -69,13 +86,13 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 286,
+    "views": 291,
     "avg_watch_s": 5.2,
-    "watch_time_s": 1158.6
+    "watch_time_s": 1171.3
    },
    "youtube": {
-    "views": 38,
-    "likes": 2,
+    "views": 45,
+    "likes": 3,
     "comments": 0
    }
   },
@@ -134,7 +151,7 @@
     "watch_time_s": 25.4
    },
    "youtube": {
-    "views": 73,
+    "views": 74,
     "likes": 1,
     "comments": 0
    }
@@ -204,9 +221,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 17,
-    "avg_watch_s": 7.7,
-    "watch_time_s": 84.2
+    "views": 19,
+    "avg_watch_s": 7.1,
+    "watch_time_s": 85.6
    },
    "youtube": {
     "views": 120,
@@ -256,9 +273,9 @@
    "facebook": {
     "likes": 10,
     "comments": 1,
-    "views": 991,
+    "views": 996,
     "avg_watch_s": 7.5,
-    "watch_time_s": 5031.0
+    "watch_time_s": 5053.4
    },
    "youtube": {
     "views": 146,
@@ -361,7 +378,7 @@
     "watch_time_s": 15.6
    },
    "youtube": {
-    "views": 206,
+    "views": 207,
     "likes": 3,
     "comments": 0
    }
@@ -436,7 +453,7 @@
     "watch_time_s": 7.9
    },
    "youtube": {
-    "views": 505,
+    "views": 506,
     "likes": 5,
     "comments": 0
    }
@@ -7255,7 +7272,7 @@
     "watch_time_s": 6392.2
    },
    "youtube": {
-    "views": 137,
+    "views": 138,
     "likes": 1,
     "comments": 0
    }
