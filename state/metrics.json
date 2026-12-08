@@ -1,9 +1,44 @@
 {
- "updated_at": "2026-12-08T13:12:21+00:00",
+ "updated_at": "2026-12-08T15:12:44+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-08-4-quiz": {
+   "type": "quiz",
+   "date": "2026-12-08",
+   "time": "12:00",
+   "title": "Qual era o nome original de Sara, esposa de Abraão?",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "links": {
+    "youtube": "https://youtube.com/shorts/1sWWjjufngY",
+    "instagram": "https://www.instagram.com/reel/DgsSUlXushM/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1948905272762561"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-08-3-truefalse": {
    "type": "truefalse",
    "date": "2026-12-08",
@@ -16,9 +51,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 3,
+    "avg_watch_s": 10.7,
+    "watch_time_s": 10.7
    }
   },
   "2026-12-08-2-quiz": {
@@ -34,12 +69,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 276,
-    "avg_watch_s": 5.3,
-    "watch_time_s": 1121.2
+    "views": 286,
+    "avg_watch_s": 5.2,
+    "watch_time_s": 1158.6
    },
    "youtube": {
-    "views": 21,
+    "views": 38,
     "likes": 2,
     "comments": 0
    }
@@ -86,10 +121,10 @@
     "reach": 100,
     "saved": 0,
     "shares": 0,
-    "views": 137,
+    "views": 138,
     "total_interactions": 1,
     "avg_watch_s": 5.6,
-    "watch_time_s": 561.0
+    "watch_time_s": 561.6
    },
    "facebook": {
     "likes": 0,
@@ -122,8 +157,8 @@
     "watch_time_s": 31.4
    },
    "youtube": {
-    "views": 194,
-    "likes": 1,
+    "views": 200,
+    "likes": 2,
     "comments": 0
    }
   },
@@ -169,12 +204,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 16,
+    "views": 17,
     "avg_watch_s": 7.7,
-    "watch_time_s": 77.0
+    "watch_time_s": 84.2
    },
    "youtube": {
-    "views": 119,
+    "views": 120,
     "likes": 2,
     "comments": 0
    }
@@ -210,23 +245,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 52,
+    "reach": 54,
     "saved": 0,
     "shares": 0,
-    "views": 68,
+    "views": 69,
     "total_interactions": 0,
-    "avg_watch_s": 4.4,
-    "watch_time_s": 233.9
+    "avg_watch_s": 4.3,
+    "watch_time_s": 235.9
    },
    "facebook": {
-    "likes": 9,
+    "likes": 10,
     "comments": 1,
-    "views": 977,
+    "views": 991,
     "avg_watch_s": 7.5,
-    "watch_time_s": 4959.4
+    "watch_time_s": 5031.0
    },
    "youtube": {
-    "views": 145,
+    "views": 146,
     "likes": 2,
     "comments": 0
    }
@@ -261,12 +296,12 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 318,
+    "views": 319,
     "avg_watch_s": 4.7,
-    "watch_time_s": 1084.2
+    "watch_time_s": 1085.2
    },
    "youtube": {
-    "views": 124,
+    "views": 126,
     "likes": 2,
     "comments": 0
    }
@@ -349,7 +384,7 @@
     "watch_time_s": 7.4
    },
    "youtube": {
-    "views": 348,
+    "views": 349,
     "likes": 5,
     "comments": 0
    }
@@ -401,7 +436,7 @@
     "watch_time_s": 7.9
    },
    "youtube": {
-    "views": 504,
+    "views": 505,
     "likes": 5,
     "comments": 0
    }
@@ -1634,7 +1669,7 @@
     "comments": 0,
     "views": 271,
     "avg_watch_s": 3.8,
-    "watch_time_s": 872.2
+    "watch_time_s": 873.8
    },
    "youtube": {
     "views": 149,
