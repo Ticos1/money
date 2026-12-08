@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T15:12:51+00:00",
+ "updated_at": "2026-12-08T16:46:48+00:00",
  "date": "2026-12-08",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-08-5-quiz",
+   "date": "2026-12-08",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-08T13:40",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-08T16:40:57+00:00",
+    "stories": "2026-12-08T16:41:31+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2261231151468507",
+    "stories": "story 18152385067581459"
+   },
+   "title": "Qual servo de Eliseu correu atrás de Naamã para pegar presentes?"
+  },
   {
    "id": "2026-12-08-4-quiz",
    "date": "2026-12-08",
