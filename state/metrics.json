@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-12-08T18:19:53+00:00",
+ "updated_at": "2026-12-08T20:10:23+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-08-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "title": "O profeta Zacarias era filho de quem?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1617456574776082"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 1,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-08-6-truefalse": {
    "type": "truefalse",
    "date": "2026-12-08",
@@ -18,24 +35,24 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 10,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 5.7,
+    "watch_time_s": 39.6
    },
    "facebook": {
-    "likes": 0,
+    "likes": 3,
     "comments": 0,
-    "views": 1,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 238,
+    "avg_watch_s": 4.5,
+    "watch_time_s": 839.7
    },
    "youtube": {
-    "views": 0,
-    "likes": 0,
+    "views": 52,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -51,9 +68,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 171,
-    "avg_watch_s": 6.2,
-    "watch_time_s": 534.1
+    "views": 246,
+    "avg_watch_s": 6.1,
+    "watch_time_s": 1016.4
    }
   },
   "2026-12-08-4-quiz": {
@@ -70,13 +87,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 3,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 1.9,
+    "watch_time_s": 3.9
    },
    "facebook": {
     "likes": 0,
@@ -86,8 +103,8 @@
     "watch_time_s": 2.4
    },
    "youtube": {
-    "views": 55,
-    "likes": 0,
+    "views": 67,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -126,7 +143,7 @@
     "watch_time_s": 1173.5
    },
    "youtube": {
-    "views": 51,
+    "views": 61,
     "likes": 3,
     "comments": 0
    }
@@ -181,7 +198,7 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 9,
+    "views": 10,
     "avg_watch_s": 3.2,
     "watch_time_s": 25.4
    },
@@ -261,8 +278,8 @@
     "watch_time_s": 85.6
    },
    "youtube": {
-    "views": 121,
-    "likes": 3,
+    "views": 123,
+    "likes": 2,
     "comments": 0
    }
   },
@@ -278,9 +295,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 366,
+    "views": 367,
     "avg_watch_s": 4.7,
-    "watch_time_s": 1334.5
+    "watch_time_s": 1335.3
    }
   },
   "2026-12-07-4-quiz": {
@@ -308,12 +325,12 @@
    "facebook": {
     "likes": 10,
     "comments": 1,
-    "views": 998,
+    "views": 1000,
     "avg_watch_s": 7.5,
-    "watch_time_s": 5062.7
+    "watch_time_s": 5071.0
    },
    "youtube": {
-    "views": 146,
+    "views": 153,
     "likes": 2,
     "comments": 0
    }
@@ -353,7 +370,7 @@
     "watch_time_s": 1085.2
    },
    "youtube": {
-    "views": 129,
+    "views": 130,
     "likes": 2,
     "comments": 0
    }
@@ -575,9 +592,9 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 278,
+    "views": 279,
     "avg_watch_s": 3.8,
-    "watch_time_s": 865.8
+    "watch_time_s": 866.7
    },
    "youtube": {
     "views": 244,
@@ -603,7 +620,7 @@
     "youtube": "https://youtu.be/VxxthBqBhWM"
    },
    "youtube": {
-    "views": 6,
+    "views": 10,
     "likes": 0,
     "comments": 0
    }
@@ -811,9 +828,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 283,
+    "views": 284,
     "avg_watch_s": 4.7,
-    "watch_time_s": 1032.8
+    "watch_time_s": 1033.8
    },
    "youtube": {
     "views": 205,
@@ -1497,7 +1514,7 @@
     "watch_time_s": 927.5
    },
    "youtube": {
-    "views": 114,
+    "views": 115,
     "likes": 3,
     "comments": 0
    }
@@ -2201,7 +2218,7 @@
     "youtube": "https://youtu.be/e5mzrjq-Kig"
    },
    "youtube": {
-    "views": 95,
+    "views": 96,
     "likes": 2,
     "comments": 0
    }
@@ -7877,7 +7894,7 @@
    "facebook": {
     "likes": 15,
     "comments": 1,
-    "views": 2105,
+    "views": 2106,
     "avg_watch_s": 6.3,
     "watch_time_s": 10015.4
    }
