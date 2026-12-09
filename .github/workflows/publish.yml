@@ -96,7 +96,14 @@ jobs:
           for attempt in 1 2 3 4 5; do
             git fetch -q origin "$GITHUB_REF_NAME"
             git reset -q --hard "origin/$GITHUB_REF_NAME"
-            if [ -s "$RUNNER_TEMP/metrics.json" ]; then cp "$RUNNER_TEMP/metrics.json" state/metrics.json; fi
+            if [ -s "$RUNNER_TEMP/metrics.json" ]; then
+              cp "$RUNNER_TEMP/metrics.json" state/metrics.json
+              # histórico permanente (state/metrics_history/, só acrescenta; a mesma coleta não duplica
+              # nas novas tentativas). Se falhar, o metrics.json sai assim mesmo e a coleta pode ser
+              # recuperada depois do Git com scripts/rebuild_metrics_history.py.
+              python -m app.metrics_history append state/metrics.json \
+                || echo "::warning::histórico de métricas não gravado nesta coleta"
+            fi
             # grade adaptativa: formato com alcance zero por 2 semanas cede 1 horário (app/adapt.py)
             python -m app.adapt --apply || echo "::warning::ajuste automático da grade falhou"
             git add state config

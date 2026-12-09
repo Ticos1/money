@@ -37,6 +37,7 @@ Se a IA falhar ou o limite grátis acabar, o sistema usa o banco **automaticamen
 
 ### Medir → ajustar (sozinho)
 
+- **Histórico permanente de métricas** (`state/metrics_history/`): cada coleta guarda os números de cada post em cada rede, sem apagar nada por idade (o `metrics.json` continua cobrindo só 60 dias) → [docs/HISTORICO-METRICAS.md](docs/HISTORICO-METRICAS.md).
 - **Alerta de automação parada / token vencendo** (`app/health.py`, de hora em hora): se nada for publicado há 12h, se um post aprovado atrasar mais de 2h, se os posts do dia não forem gerados até as 08:00 ou se o token da Meta, do YouTube ou do TikTok estiver vencido ou para vencer em até 7 dias, abre uma **issue no GitHub** (chega no seu e-mail). Ela fecha sozinha quando tudo volta ao normal. Limites em `alerts` no `config/settings.json`.
 - **Teste A/B de ganchos**: cada post registra qual frase abriu a legenda (`hook`; legenda escrita pela IA conta como "Legenda da IA"). O resumo semanal compara o tempo assistido médio de cada gancho por formato (só conclui com 10+ posts por gancho).
 - **Resumo semanal com recomendação** (segunda-feira): além dos números, diz "corte X, aumente Y", qual gancho aposentar e qual horário mudar. O indicador principal é o **tempo assistido** (visualizações × tempo médio assistido, somando Facebook, Instagram e YouTube), não curtidas.
@@ -158,6 +159,7 @@ content/bank/         banco: verses.json, quizzes.json, curiosities.json
 content/              hashtags.json, gospel_suggestions.json
 config/settings.json  configurações (também editáveis pelo painel)
 state/                fila, histórico e controle de repetição (gravados pelo sistema)
+  metrics_history/    histórico permanente de métricas (só acrescenta) → docs/HISTORICO-METRICAS.md
 assets/               fontes (OFL) e músicas
 dashboard/            painel (public/ = telas, functions/ = API, lib/ = login e GitHub)
 data/bible/           Bíblia Portuguesa Mundial (domínio público)
@@ -180,6 +182,8 @@ python -m app.site --out /tmp/site       # gera o mini-site público (versículo
 python scripts/make_music.py             # recria as faixas instrumentais
 python -m app.report --analysis           # desempenho de todo o histórico (por tipo e horário)
 python scripts/audit_bible.py            # procura restos de tradução automática na Bíblia local
+python -m app.metrics_history verify     # confere o histórico permanente de métricas (stats = resumo)
+python scripts/rebuild_metrics_history.py --dry-run   # reconstrói o histórico pelo Git (sem --dry-run grava)
 ```
 
 ## Próximos passos
