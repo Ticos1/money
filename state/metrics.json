@@ -1,9 +1,44 @@
 {
- "updated_at": "2026-12-09T13:03:15+00:00",
+ "updated_at": "2026-12-09T14:59:49+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-09-4-quiz": {
+   "type": "quiz",
+   "date": "2026-12-09",
+   "time": "12:00",
+   "title": "Quantas medidas de cevada Boaz colocou no manto de Rute?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "youtube": "https://youtube.com/shorts/OZ-WV5G9d2o",
+    "instagram": "https://www.instagram.com/reel/Dgu1ZcMBwcm/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1471715664493882"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "2026-12-09-3-truefalse": {
    "type": "truefalse",
    "date": "2026-12-09",
@@ -16,9 +51,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 200,
+    "avg_watch_s": 4.0,
+    "watch_time_s": 615.6
    }
   },
   "2026-12-09-2-quiz": {
@@ -34,12 +69,12 @@
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 283,
+    "views": 291,
     "avg_watch_s": 4.9,
-    "watch_time_s": 1020.0
+    "watch_time_s": 1078.8
    },
    "youtube": {
-    "views": 0,
+    "views": 28,
     "likes": 0,
     "comments": 0
    }
@@ -139,9 +174,9 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 310,
+    "views": 311,
     "avg_watch_s": 4.6,
-    "watch_time_s": 1051.1
+    "watch_time_s": 1052.0
    }
   },
   "2026-12-08-6-truefalse": {
@@ -158,13 +193,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 70,
+    "reach": 73,
     "saved": 0,
     "shares": 0,
-    "views": 92,
+    "views": 96,
     "total_interactions": 0,
-    "avg_watch_s": 4.1,
-    "watch_time_s": 293.2
+    "avg_watch_s": 4.0,
+    "watch_time_s": 296.7
    },
    "facebook": {
     "likes": 3,
@@ -322,8 +357,8 @@
     "likes": 0,
     "comments": 0,
     "views": 11,
-    "avg_watch_s": 3.2,
-    "watch_time_s": 29.2
+    "avg_watch_s": 3.8,
+    "watch_time_s": 37.7
    },
    "youtube": {
     "views": 89,
@@ -697,9 +732,9 @@
    "facebook": {
     "likes": 3,
     "comments": 3,
-    "views": 312,
+    "views": 313,
     "avg_watch_s": 5.2,
-    "watch_time_s": 1169.3
+    "watch_time_s": 1174.6
    }
   },
   "2026-12-06-2-quiz": {
@@ -743,7 +778,7 @@
     "youtube": "https://youtu.be/VxxthBqBhWM"
    },
    "youtube": {
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "comments": 0
    }
@@ -1058,7 +1093,7 @@
     "comments": 0,
     "views": 301,
     "avg_watch_s": 4.9,
-    "watch_time_s": 1120.9
+    "watch_time_s": 1125.6
    }
   },
   "2026-12-04-6-truefalse": {
