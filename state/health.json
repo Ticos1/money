@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-09T20:07:53+00:00",
+ "updated_at": "2026-12-09T21:35:35+00:00",
  "date": "2026-12-09",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-09-8-truefalse",
+   "date": "2026-12-09",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-09T18:28",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-09T21:30:48+00:00",
+    "instagram": null,
+    "facebook": "2026-12-09T21:30:54+00:00",
+    "stories": "2026-12-09T21:31:26+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/EoF7Doy-bCs",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1705386851079645",
+    "stories": "story 18124365289949071"
+   },
+   "title": "O que aconteceu com a muralha de Jericó quando o povo gritou?"
+  },
   {
    "id": "2026-12-09-7-quiz",
    "date": "2026-12-09",
