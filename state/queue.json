@@ -1,3 +1,995 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-09-10-truefalse",
+   "date": "2026-12-09",
+   "slot": 10,
+   "time": "21:30",
+   "publish_at": "2026-12-09T21:38",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-09T08:25:29+00:00",
+   "source": "bank",
+   "bank_id": "q554",
+   "model": null,
+   "content": {
+    "ref": "Atos 5:15",
+    "ref_label": "Atos 5:15",
+    "question": "O que os doentes esperavam que os cobrisse quando Pedro passasse?",
+    "shown": "As suas mãos",
+    "is_true": false,
+    "correct": "A sua sombra",
+    "evidence": "ao menos a sua sombra cobrisse alguns deles",
+    "passage": "Eles até levavam os doentes para as ruas e os colocavam em macas e leitos, para que, ao passar Pedro, ao menos a sua sombra cobrisse alguns deles.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nO que os doentes esperavam que os cobrisse quando Pedro passasse?\nResposta: As suas mãos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #evangelico #jesus #cristao #deus #gospel #fe #conhecimentobiblico #perguntasbiblicas #palavradedeus",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nO que os doentes esperavam que os cobrisse quando Pedro passasse?\nResposta: As suas mãos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #desafiobiblico #fe",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #cristao #biblia #conhecimentobiblico",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #evangelico #jesus #gospel",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nO que os doentes esperavam que os cobrisse quando Pedro passasse?\nResposta: As suas mãos\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nO que os doentes esperavam que os cobrisse quando Pedro passasse?\nResposta: As suas mãos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #fe",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "atos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-10-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-9-quiz",
+   "date": "2026-12-09",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-09T20:09",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-09T08:25:03+00:00",
+   "source": "bank",
+   "bank_id": "q277",
+   "model": null,
+   "content": {
+    "ref": "Daniel 6:22",
+    "ref_label": "Daniel 6:22",
+    "question": "Segundo Daniel, por que os leões não lhe fizeram mal?",
+    "options": [
+     "Estavam dormindo",
+     "Deus enviou o seu anjo e fechou a boca dos leões",
+     "O rei os alimentou antes",
+     "Daniel fugiu da cova"
+    ],
+    "answer": 1,
+    "evidence": "enviou o seu anjo, e fechou a boca dos leões",
+    "passage": "O meu Deus enviou o seu anjo, e fechou a boca dos leões, e eles não me fizeram mal, porque inocência foi achada em mim diante dele; e também diante de você, ó rei, eu não fiz nenhum mal.”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nSegundo Daniel, por que os leões não lhe fizeram mal?\n\nA) Estavam dormindo\nB) Deus enviou o seu anjo e fechou a boca dos leões\nC) O rei os alimentou antes\nD) Daniel fugiu da cova\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #evangelico #conhecimentobiblico #deus #perguntasbiblicas #jesus #biblia #teste #palavradedeus #gospel",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nSegundo Daniel, por que os leões não lhe fizeram mal?\n\nA) Estavam dormindo\nB) Deus enviou o seu anjo e fechou a boca dos leões\nC) O rei os alimentou antes\nD) Daniel fugiu da cova\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #palavradedeus #jesus",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #gospel #conhecimentobiblico #cristao",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #teste #biblia",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nSegundo Daniel, por que os leões não lhe fizeram mal?\n\nA) Estavam dormindo\nB) Deus enviou o seu anjo e fechou a boca dos leões\nC) O rei os alimentou antes\nD) Daniel fugiu da cova\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Segundo Daniel, por que os leões não lhe fizeram mal? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nSegundo Daniel, por que os leões não lhe fizeram mal?\n\nA) Estavam dormindo\nB) Deus enviou o seu anjo e fechou a boca dos leões\nC) O rei os alimentou antes\nD) Daniel fugiu da cova\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #palavradedeus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "daniel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-9-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-8-truefalse",
+   "date": "2026-12-09",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-09T18:28",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-09T08:24:33+00:00",
+   "source": "bank",
+   "bank_id": "q359",
+   "model": null,
+   "content": {
+    "ref": "Josué 6:20",
+    "ref_label": "Josué 6:20",
+    "question": "O que aconteceu com a muralha de Jericó quando o povo gritou?",
+    "shown": "Pegou fogo",
+    "is_true": false,
+    "correct": "Caiu rente ao chão",
+    "evidence": "a muralha caiu rente ao chão",
+    "passage": "Então o povo gritou e os sacerdotes tocaram as trombetas. Quando o povo ouviu o som da trombeta, o povo gritou com grande brado, e a muralha caiu rente ao chão, de modo que o povo subiu à cidade, cada homem indo direto para a frente, e tomaram a cidade.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que aconteceu com a muralha de Jericó quando o povo gritou?\nResposta: Pegou fogo\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #fe #conhecimentobiblico #biblia #palavradedeus #cristao #gospel #desafiobiblico #jesus #evangelico",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que aconteceu com a muralha de Jericó quando o povo gritou?\nResposta: Pegou fogo\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #gospel #conhecimentobiblico",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #fe #jesus #conhecimentobiblico",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #fe #evangelico #desafiobiblico",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nO que aconteceu com a muralha de Jericó quando o povo gritou?\nResposta: Pegou fogo\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que aconteceu com a muralha de Jericó quando o povo gritou?\nResposta: Pegou fogo\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #cristao",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "josué"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.33,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-7-quiz",
+   "date": "2026-12-09",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-09T16:59",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-09T08:24:08+00:00",
+   "source": "bank",
+   "bank_id": "q398",
+   "model": null,
+   "content": {
+    "ref": "1 Reis 10:14",
+    "ref_label": "1 Reis 10:14",
+    "question": "Quantos talentos de ouro chegavam a Salomão em um ano?",
+    "options": [
+     "777",
+     "1.000",
+     "144",
+     "666"
+    ],
+    "answer": 3,
+    "evidence": "seiscentos e sessenta e seis talentos de ouro",
+    "passage": "Ora, o peso do ouro que chegava a Salomão em um ano era de seiscentos e sessenta e seis talentos de ouro,",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos talentos de ouro chegavam a Salomão em um ano?\n\nA) 777\nB) 1.000\nC) 144\nD) 666\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #palavradedeus #evangelico #deus #biblia #desafio #conhecimentobiblico #perguntasbiblicas #fe #gospel #cristao",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos talentos de ouro chegavam a Salomão em um ano?\n\nA) 777\nB) 1.000\nC) 144\nD) 666\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #palavradedeus",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #evangelico #biblia",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #desafio #gospel #jesus",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQuantos talentos de ouro chegavam a Salomão em um ano?\n\nA) 777\nB) 1.000\nC) 144\nD) 666\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Quantos talentos de ouro chegavam a Salomão em um ano? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos talentos de ouro chegavam a Salomão em um ano?\n\nA) 777\nB) 1.000\nC) 144\nD) 666\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "1 reis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.69,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-7-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-6-truefalse",
+   "date": "2026-12-09",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-09T14:55",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-09T08:23:43+00:00",
+   "source": "bank",
+   "bank_id": "q744",
+   "model": null,
+   "content": {
+    "ref": "1 Reis 12:28",
+    "ref_label": "1 Reis 12:28",
+    "question": "Quantos bezerros de ouro Jeroboão fez para Israel?",
+    "shown": "Um só",
+    "is_true": false,
+    "correct": "Dois",
+    "evidence": "fez dois bezerros de ouro",
+    "passage": "Então o rei tomou conselho, e fez dois bezerros de ouro; e ele lhes disse: “É trabalho demais para vocês subirem a Jerusalém. Eis aqui os seus deuses, ó Israel, que os tiraram da terra do Egito!”",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuantos bezerros de ouro Jeroboão fez para Israel?\nResposta: Um só\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #fe #desafiobiblico #jesus #palavradedeus #deus #gospel #evangelico #biblia #perguntasbiblicas",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuantos bezerros de ouro Jeroboão fez para Israel?\nResposta: Um só\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #fe",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #fe #conhecimentobiblico",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #desafiobiblico #fe #cristao",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nQuantos bezerros de ouro Jeroboão fez para Israel?\nResposta: Um só\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuantos bezerros de ouro Jeroboão fez para Israel?\nResposta: Um só\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #deus",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "1 reis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-5-quiz",
+   "date": "2026-12-09",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-09T13:34",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-09T08:23:20+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Jó 25:5",
+    "ref_label": "Jó 25:5",
+    "question": "Qual elemento celeste é mencionado como sem brilho em Jó 25?",
+    "options": [
+     "lua",
+     "sol",
+     "estrela",
+     "planeta"
+    ],
+    "answer": 0,
+    "evidence": "lua",
+    "passage": "Eis que nem mesmo a lua tem brilho, e as estrelas não são puras aos seus olhos;",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual elemento celeste é mencionado como sem brilho em Jó 25?\n\nA) lua\nB) sol\nC) estrela\nD) planeta\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #perguntasbiblicas #deus #teste #desafio #fe #cristao #jesus #biblia #evangelico",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual elemento celeste é mencionado como sem brilho em Jó 25?\n\nA) lua\nB) sol\nC) estrela\nD) planeta\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #fe #palavradedeus",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #cristao #conhecimentobiblico",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #evangelico #perguntasbiblicas #teste",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQual elemento celeste é mencionado como sem brilho em Jó 25?\n\nA) lua\nB) sol\nC) estrela\nD) planeta\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual elemento celeste é mencionado como sem brilho em Jó 25? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual elemento celeste é mencionado como sem brilho em Jó 25?\n\nA) lua\nB) sol\nC) estrela\nD) planeta\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jó"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.24,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-5-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-4-quiz",
+   "date": "2026-12-09",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-09T11:50",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-09T08:22:53+00:00",
+   "source": "bank",
+   "bank_id": "q1022",
+   "model": null,
+   "content": {
+    "ref": "Rute 3:15",
+    "ref_label": "Rute 3:15",
+    "question": "Quantas medidas de cevada Boaz colocou no manto de Rute?",
+    "options": [
+     "Seis",
+     "Duas",
+     "Dez",
+     "Doze"
+    ],
+    "answer": 0,
+    "evidence": "ele mediu seis medidas de cevada",
+    "passage": "Ele disse também: “Traga o manto que você está usando e segure-o.” Ela o segurou, e ele mediu seis medidas de cevada, e colocou sobre ela; então ele foi para a cidade.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQuantas medidas de cevada Boaz colocou no manto de Rute?\n\nA) Seis\nB) Duas\nC) Dez\nD) Doze\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #biblia #evangelico #palavradedeus #conhecimentobiblico #perguntasbiblicas #teste #gospel #cristao #fe",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQuantas medidas de cevada Boaz colocou no manto de Rute?\n\nA) Seis\nB) Duas\nC) Dez\nD) Doze\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #palavradedeus",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #evangelico #cristao",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #fe #gospel #perguntasbiblicas",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQuantas medidas de cevada Boaz colocou no manto de Rute?\n\nA) Seis\nB) Duas\nC) Dez\nD) Doze\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Quantas medidas de cevada Boaz colocou no manto de Rute? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQuantas medidas de cevada Boaz colocou no manto de Rute?\n\nA) Seis\nB) Duas\nC) Dez\nD) Doze\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #fe",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "rute"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.83,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-4-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-3-truefalse",
+   "date": "2026-12-09",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-09T09:52",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-09T08:22:27+00:00",
+   "source": "bank",
+   "bank_id": "q290",
+   "model": null,
+   "content": {
+    "ref": "João 4:52",
+    "ref_label": "João 4:52",
+    "question": "A que hora a febre deixou o filho do oficial do rei?",
+    "shown": "Hora nona",
+    "is_true": false,
+    "correct": "Hora sétima",
+    "evidence": "à hora sétima, a febre o deixou",
+    "passage": "Então ele lhes perguntou a hora em que ele começou a melhorar. Eles lhe disseram: “Ontem, à hora sétima, a febre o deixou.”",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nA que hora a febre deixou o filho do oficial do rei?\nResposta: Hora nona\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #palavradedeus #evangelico #conhecimentobiblico #deus #biblia #jesus #perguntasbiblicas #cristao #desafiobiblico #fe",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nA que hora a febre deixou o filho do oficial do rei?\nResposta: Hora nona\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #deus #jesus",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #deus #gospel #palavradedeus",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #biblia #desafiobiblico #conhecimentobiblico",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nA que hora a febre deixou o filho do oficial do rei?\nResposta: Hora nona\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nA que hora a febre deixou o filho do oficial do rei?\nResposta: Hora nona\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #gospel",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "joão"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.87,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-2-quiz",
+   "date": "2026-12-09",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-09T07:52",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-09T08:22:03+00:00",
+   "source": "bank",
+   "bank_id": "q1288",
+   "model": null,
+   "content": {
+    "ref": "João 19:17",
+    "ref_label": "João 19:17",
+    "question": "Como se chama, em hebraico, o lugar onde Jesus foi crucificado?",
+    "options": [
+     "Gólgota",
+     "Betânia",
+     "Siloé",
+     "Getsêmani"
+    ],
+    "answer": 0,
+    "evidence": "Gólgota",
+    "passage": "Ele saiu, carregando a sua cruz, para o lugar chamado “Lugar da Caveira”, que em hebraico é chamado “Gólgota”,",
+    "difficulty": "facil",
+    "tags": [
+     "sextasanta"
+    ]
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nComo se chama, em hebraico, o lugar onde Jesus foi crucificado?\n\nA) Gólgota\nB) Betânia\nC) Siloé\nD) Getsêmani\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#sextasanta #quizbiblico #desafiobiblico #deus #jesus #palavradedeus #gospel #teste #conhecimentobiblico #fe #evangelico #perguntasbiblicas",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nComo se chama, em hebraico, o lugar onde Jesus foi crucificado?\n\nA) Gólgota\nB) Betânia\nC) Siloé\nD) Getsêmani\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#sextasanta #quizbiblico #desafiobiblico #jesus",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#sextasanta #quizbiblico #desafiobiblico #biblia #perguntasbiblicas",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#sextasanta #quizbiblico #desafiobiblico #jesus #teste",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nComo se chama, em hebraico, o lugar onde Jesus foi crucificado?\n\nA) Gólgota\nB) Betânia\nC) Siloé\nD) Getsêmani\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Como se chama, em hebraico, o lugar onde Jesus foi crucificado? #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nComo se chama, em hebraico, o lugar onde Jesus foi crucificado?\n\nA) Gólgota\nB) Betânia\nC) Siloé\nD) Getsêmani\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #sextasanta #quizbiblico #desafiobiblico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "sextasanta",
+      "joão"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.74,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-2-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-09-1-verse",
+   "date": "2026-12-09",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-09T06:37",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-09T08:21:35+00:00",
+   "source": "bank",
+   "bank_id": "v163",
+   "model": null,
+   "content": {
+    "ref": "Hebreus 13:5",
+    "ref_label": "Hebreus 13:5",
+    "verse_text": "Sejam livres do amor ao dinheiro, contentando-se com o que vocês têm, pois ele mesmo disse: “De maneira nenhuma o deixarei, nem jamais o abandonarei.”.",
+    "on_screen": "Ele nunca vai abandonar você.",
+    "reflection": "O contentamento vem de saber que Deus está conosco. Com Ele, temos o que realmente importa.",
+    "theme": "contentamento",
+    "mood": "reflexao",
+    "tags": [
+     "contentamento",
+     "presenca"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de alegria: Hebreus 13:5\n“Sejam livres do amor ao dinheiro, contentando-se com o que vocês têm, pois ele mesmo disse: “De maneira nenhuma o deixarei, nem jamais o abandonarei.”.” (Hebreus 13:5)\n\nQuando reconhecemos que Deus está sempre ao nosso lado, aprendemos a valorizar o que realmente importa. O verdadeiro contentamento não depende de bens ou status, mas da certeza de que Ele nunca nos abandona. Salve este lembrete e compartilhe para inspirar quem precisa lembrar que a segurança vem da presença divina, não das coisas materiais.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodealegria #contentamento #presenca #versiculododia #versiculo #deus #gospel #biblia #cristao #evangelico #oracao #fe",
+    "facebook": "Versículo de alegria: Hebreus 13:5\n“Sejam livres do amor ao dinheiro, contentando-se com o que vocês têm, pois ele mesmo disse: “De maneira nenhuma o deixarei, nem jamais o abandonarei.”.” (Hebreus 13:5)\n\nQuando reconhecemos que Deus está sempre ao nosso lado, aprendemos a valorizar o que realmente importa. O verdadeiro contentamento não depende de bens ou status, mas da certeza de que Ele nunca nos abandona. Salve este lembrete e compartilhe para inspirar quem precisa lembrar que a segurança vem da presença divina, não das coisas materiais.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodealegria #contentamento #presenca #versiculododia",
+    "tiktok": "Versículo de alegria\nA segurança está na presença de Deus, não no dinheiro. Salve e compartilhe!\n#versiculodealegria #contentamento #presenca #versiculododia #versiculo",
+    "kwai": "Versículo de alegria\nA segurança está na presença de Deus, não no dinheiro. Salve e compartilhe!\n#versiculodealegria #contentamento #presenca #versiculododia #versiculo",
+    "whatsapp": "“Sejam livres do amor ao dinheiro, contentando-se com o que vocês têm, pois ele mesmo disse: “De maneira nenhuma o deixarei, nem jamais o abandonarei.”.” (Hebreus 13:5)\n\nQuando reconhecemos que Deus está sempre ao nosso lado, aprendemos a valorizar o que realmente importa. O verdadeiro contentamento não depende de bens ou status, mas da certeza de que Ele nunca nos abandona. Salve este lembrete e compartilhe para inspirar quem precisa lembrar que a segurança vem da presença divina, não das coisas materiais.\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de alegria: Hebreus 13:5 🙏 #shorts",
+     "description": "Versículo de alegria: Hebreus 13:5\n“Sejam livres do amor ao dinheiro, contentando-se com o que vocês têm, pois ele mesmo disse: “De maneira nenhuma o deixarei, nem jamais o abandonarei.”.” (Hebreus 13:5)\n\nQuando reconhecemos que Deus está sempre ao nosso lado, aprendemos a valorizar o que realmente importa. O verdadeiro contentamento não depende de bens ou status, mas da certeza de que Ele nunca nos abandona. Salve este lembrete e compartilhe para inspirar quem precisa lembrar que a segurança vem da presença divina, não das coisas materiais.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculodealegria #contentamento #presenca",
+     "tags": [
+      "versículo de alegria",
+      "versículos de alegria",
+      "contentamento",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "presenca",
+      "hebreus"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-reflexao-2",
+    "title": "Lugar de Descanso",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Deserto",
+     "artist": "Maria Marçal"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 21.42,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-09/2026-12-09-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "verse: Groq tentativa 1 descartada: conteúdo repetido",
+    "verse: Groq tentativa 2 descartada: conteúdo repetido"
+   ],
+   "error": null
+  }
+ ]
 }
