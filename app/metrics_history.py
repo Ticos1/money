@@ -42,7 +42,10 @@ from zoneinfo import ZoneInfo
 from . import state
 from .config import STATE_DIR
 
-SCHEMA_VERSION = 1
+# 1 = Etapa 2. 2 = Etapa 3: published_at gravado no metrics.json da própria coleta, scheduled_at em UTC,
+# time_flags, metrics_status e metrics_schema. Linhas antigas (1) ficam como estão e continuam válidas.
+SCHEMA_VERSION = 2
+SUPPORTED_SCHEMAS = (1, 2)
 HISTORY_DIR = STATE_DIR / "metrics_history"
 INDEX_NAME = "collections.jsonl"
 DEFAULT_TZ = "America/Sao_Paulo"
@@ -51,6 +54,10 @@ METRIC_PLATFORMS = state.PLATFORMS
 REQUIRED = ("schema_version", "collection_id", "collected_at", "collected_at_estimated",
             "post_id", "format", "platform", "published_at", "scheduled_at", "age_hours", "age_basis",
             "metrics")
+REQUIRED_BY_SCHEMA = {1: REQUIRED,
+                      2: REQUIRED + ("published_at_source", "metrics_schema", "metrics_status", "time_flags")}
+# diferença entre horário previsto e real acima da qual a linha é sinalizada (não corrigida)
+SCHEDULE_GAP_HOURS = 6
 
 
 class HistoryError(Exception):
@@ -120,7 +127,11 @@ def build_records(data: dict, *, source: str, fallback_collected_at: str | None 
                   tz: ZoneInfo | None = None) -> tuple[dict, list[dict]]:
     """Transforma um metrics.json em (linha do índice, registros). Uma linha por post × rede presente
     no post (a chave da rede existe no metrics.json, mesmo com valor null). Nada é inventado: rede
-    sem chave no post não vira registro; métricas são copiadas como estão."""
+    sem chave no post não vira registro; métricas são copiadas como estão.
+
+    Horário real de publicação: o "published_at" que o próprio metrics.json gravou na hora da coleta
+    (formato 2). Só nos metrics.json antigos, que não têm esse campo, usa `published` (estado atual
+    de history/queue), marcado em published_at_source = "state_lookup"."""
     if not isinstance(data, dict) or not isinstance(data.get("posts"), dict):
         raise HistoryError("metrics.json sem o objeto 'posts'")
     published = published or {}
@@ -135,32 +146,54 @@ def build_records(data: dict, *, source: str, fallback_collected_at: str | None 
             raise HistoryError("coleta sem horário: metrics.json sem updated_at e sem horário de commit")
     cid = collection_id(data)
     collected_iso = _utc_iso(collected)
+    metrics_schema = data.get("schema_version") if isinstance(data.get("schema_version"), int) else 1
     # dados da coleta que valem para todas as linhas (origem, commit, execução) ficam só no índice
     base = {"schema_version": SCHEMA_VERSION, "collection_id": cid, "collected_at": collected_iso,
-            "collected_at_estimated": estimated}
+            "collected_at_estimated": estimated, "metrics_schema": metrics_schema}
     records = []
     for post_id in sorted(data["posts"]):
         row = data["posts"][post_id]
         if not isinstance(row, dict):
             continue
-        slot = _slot_dt(row.get("date"), row.get("time"), tz)
+        scheduled = _parse_dt(row.get("scheduled_at")) or _slot_dt(row.get("date"), row.get("time"), tz)
+        snapshot = row.get("published_at") if isinstance(row.get("published_at"), dict) else None
+        status = row.get("metrics_status") if isinstance(row.get("metrics_status"), dict) else {}
         for platform in METRIC_PLATFORMS:
             if platform not in row:
                 continue
-            pub_dt = _parse_dt((published.get(post_id) or {}).get(platform))
-            ref, basis = (pub_dt, "published_at") if pub_dt else (slot, "scheduled_slot" if slot else None)
+            flags = []
+            if snapshot is not None:
+                raw_pub, pub_source = snapshot.get(platform), "collection"
+            else:
+                raw_pub, pub_source = (published.get(post_id) or {}).get(platform), "state_lookup"
+            pub_dt = _parse_dt(raw_pub)
+            if raw_pub and not pub_dt:
+                flags.append("invalid_published_at")
+            if not raw_pub:
+                pub_source = None
+            ref, basis = (pub_dt, "published_at") if pub_dt else (scheduled, "scheduled_slot" if scheduled else None)
+            age = round((collected - ref).total_seconds() / 3600, 2) if ref else None
+            if age is not None and age < 0:
+                flags.append("negative_age")  # guardado como está: nunca vira zero
+            if basis == "scheduled_slot":
+                flags.append("age_from_schedule")
+            if pub_dt and scheduled and abs((pub_dt - scheduled).total_seconds()) > SCHEDULE_GAP_HOURS * 3600:
+                flags.append("published_far_from_schedule")
             rec = {**base, "post_id": post_id, "format": row.get("type"), "platform": platform,
                    "published_at": _utc_iso(pub_dt) if pub_dt else None,
-                   "scheduled_at": slot.isoformat(timespec="minutes") if slot else None,
-                   "age_hours": round((collected - ref).total_seconds() / 3600, 2) if ref else None,
-                   "age_basis": basis}
+                   "published_at_source": pub_source,
+                   "scheduled_at": _utc_iso(scheduled) if scheduled else None,
+                   "age_hours": age, "age_basis": basis, "time_flags": flags,
+                   "metrics_status": status.get(platform)}
+            if raw_pub and not pub_dt:
+                rec["published_at_raw"] = raw_pub
             if "repost_of" in row:
                 rec["repost_of"] = row["repost_of"]
             rec["metrics"] = row[platform]
             records.append(rec)
     index = {"schema_version": SCHEMA_VERSION, "collection_id": cid, "collected_at": collected_iso,
              "collected_at_source": col_source, "collected_at_estimated": estimated, "source": source,
-             "source_commit": source_commit, "source_run": source_run,
+             "source_commit": source_commit, "source_run": source_run, "metrics_schema": metrics_schema,
              "file": _rel_day_file(collected_iso), "posts": len(data["posts"]),
              "records": len(records), "notes": data.get("notes")}
     return index, records
@@ -190,7 +223,22 @@ def inconsistencies(rec: dict) -> list[str]:
         out.append("idade_pelo_horario_da_grade")
     if rec.get("collected_at_estimated"):
         out.append("coleta_com_data_estimada")
+    flags = rec.get("time_flags") or []
+    if "invalid_published_at" in flags:
+        out.append("horario_de_publicacao_invalido")
+    if "published_far_from_schedule" in flags:
+        out.append("publicado_longe_do_horario_previsto")
+    if rec.get("schema_version", 1) < 2 or rec.get("published_at_source") == "state_lookup":
+        out.append("publicacao_pelo_estado_atual")
+    if (rec.get("metrics_schema") or 1) < 2:
+        out.append("zero_ambiguo")  # coleta anterior à Etapa 3: zero pode ser "não veio"
     return out
+
+
+def zero_is_reliable(rec: dict) -> bool:
+    """True quando um zero na linha foi de fato informado pela API (coleta no formato 2 em diante).
+    Nas coletas antigas, o app.metrics preenchia com 0 o que não vinha: não dá para separar."""
+    return (rec.get("metrics_schema") or 1) >= 2
 
 
 def _dumps(obj: dict) -> str:
@@ -329,12 +377,14 @@ def verify(root: Path | None = None) -> list[str]:
             except ValueError as exc:
                 problems.append(f"{where}: JSON inválido ({exc})")
                 continue
-            missing = [k for k in REQUIRED if k not in rec]
+            version = rec.get("schema_version")
+            if version not in SUPPORTED_SCHEMAS:
+                problems.append(f"{where}: versão de esquema desconhecida {version}")
+                continue
+            missing = [k for k in REQUIRED_BY_SCHEMA[version] if k not in rec]
             if missing:
                 problems.append(f"{where}: faltam campos {missing}")
                 continue
-            if rec["schema_version"] != SCHEMA_VERSION:
-                problems.append(f"{where}: versão de esquema desconhecida {rec['schema_version']}")
             if _rel_day_file(rec["collected_at"]) != path.relative_to(root).as_posix():
                 problems.append(f"{where}: coleta de {rec['collected_at']} no arquivo errado")
             key = (rec["collection_id"], rec["post_id"], rec["platform"])
@@ -374,6 +424,7 @@ def stats(root: Path | None = None) -> dict:
     return {"collections": len(items), "records": sum(i.get("records", 0) for i in items),
             "estimated_dates": sum(1 for i in items if i.get("collected_at_estimated")),
             "by_source": dict(Counter(i.get("source") for i in items)),
+            "by_schema": {str(k): v for k, v in sorted(Counter(i.get("schema_version", 1) for i in items).items())},
             "first": min((i["collected_at"] for i in items), default=None),
             "last": max((i["collected_at"] for i in items), default=None),
             "files": len(files), "bytes": sum(p.stat().st_size for p in files)

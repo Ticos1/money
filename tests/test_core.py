@@ -607,9 +607,23 @@ class MetricsTests(unittest.TestCase):
             state.save_history([post])
             data = metrics.collect(date(2026, 10, 10))
         row = data["posts"][post["id"]]
-        self.assertEqual(row["instagram"], {"likes": 7, "comments": 2})
-        self.assertEqual(row["facebook"], {"likes": 3, "comments": 1, "views": 120, "views_3s": 120,
-                                           "viewers": 90, "complete_views": 30, "avg_watch_s": 8.4})
+        ig = row["instagram"]
+        self.assertEqual((ig["likes"], ig["comments"]), (7, 2))
+        # sem permissão de insights: null com o motivo, nunca zero
+        for field in ("reach", "saved", "shares", "views", "total_interactions", "avg_watch_s", "watch_time_s"):
+            self.assertIsNone(ig[field])
+            self.assertEqual(ig["field_status"][field], "permission_denied")
+        fb = row["facebook"]
+        self.assertEqual({k: fb[k] for k in ("likes", "comments", "views", "views_3s", "viewers",
+                                              "complete_views", "avg_watch_s")},
+                         {"likes": 3, "comments": 1, "views": 120, "views_3s": 120,
+                          "viewers": 90, "complete_views": 30, "avg_watch_s": 8.4})
+        self.assertEqual(fb["views_source"], "total_video_views")
+        self.assertEqual(fb["views_definition"], "fb_video_views_3s")
+        self.assertIsNone(fb["watch_time_s"])
+        self.assertEqual(fb["field_status"], {"watch_time_s": "missing", "shares": "not_collected"})
+        self.assertEqual(row["metrics_status"], {"instagram": "available", "facebook": "available",
+                                                 "youtube": "available"})
         self.assertEqual(row["youtube"]["views"], 64)
         self.assertTrue(any("instagram_manage_insights" in n for n in data["notes"]))
         self.assertFalse(any("read_insights" in n for n in data["notes"]))
@@ -659,7 +673,10 @@ class MetricsTests(unittest.TestCase):
                 mock.patch.object(metrics, "collect_youtube", return_value={}):
             state.save_history([post])
             data = metrics.collect(date(2026, 10, 10))
-        self.assertEqual(data["posts"][post["id"]]["facebook"], {"likes": 4, "comments": 0})
+        fb = data["posts"][post["id"]]["facebook"]
+        self.assertEqual((fb["likes"], fb["comments"]), (4, 0))  # zero informado continua zero
+        self.assertIsNone(fb["views"])
+        self.assertEqual(fb["field_status"]["views"], "permission_denied")
         self.assertTrue(any("read_insights" in n for n in data["notes"]))
         self.assertEqual(sum(u.endswith("/video_insights") for u in calls), 1)
 
@@ -1316,7 +1333,7 @@ class RepostTests(unittest.TestCase):
         state.save_queue([])
         metrics = {"posts": {
             quiz["id"]: {"type": "quiz", "date": quiz["date"], "instagram": {"likes": 5, "comments": 3}},
-            verse["id"]: {"type": "verse", "date": verse["date"], "instagram": {"likes": 2}},
+            verse["id"]: {"type": "verse", "date": verse["date"], "instagram": {"likes": 2, "comments": 0}},
             "2026-10-03-2-quiz": {"type": "quiz", "date": "2026-10-03", "instagram": {"likes": 99}},  # semana passada
             "2026-10-10-11-quiz": {"type": "quiz", "date": "2026-10-10", "repost_of": "x",
                                    "instagram": {"likes": 99}},  # repost não vira repost

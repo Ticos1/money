@@ -99,9 +99,11 @@ class AnalysisTests(unittest.TestCase):
         self.assertNotEqual(by_type["curiosity"]["verdict"], "cortar")
         self.assertEqual(by_type["verse"]["verdict"], "sem vídeo")
 
-    def test_youtube_without_avg_uses_facebook_avg(self):
+    def test_youtube_without_avg_does_not_borrow_facebook_avg(self):
+        # Etapa 3: sem estimativa entre redes; o YouTube sem tempo médio não entra no tempo assistido
         row = {"facebook": {"views": 100, "avg_watch_s": 3.0}, "youtube": {"views": 50}}
-        self.assertEqual(report.watch_seconds(row), 450.0)
+        self.assertEqual(report.watch_seconds(row), 300.0)
+        self.assertIsNone(report.watch_seconds({"youtube": {"views": 50}}))
         self.assertIsNone(report.watch_seconds({"instagram": {"likes": 2}}))
 
     def test_frozen_grid(self):

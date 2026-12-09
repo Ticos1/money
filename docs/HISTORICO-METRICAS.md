@@ -26,19 +26,40 @@ state/metrics_history/
 
 | Campo | O que é |
 |---|---|
-| `schema_version` | versão do formato (hoje `1`) |
+| `schema_version` | versão do formato da linha: `1` (Etapa 2) ou `2` (Etapa 3, ver abaixo) |
 | `collection_id` | identificador da coleta: hash do conteúdo do metrics.json daquela coleta |
 | `collected_at` | horário da coleta (UTC) |
 | `collected_at_estimated` | `false` = horário real (`updated_at` do metrics.json); `true` = horário do commit, usado só se faltar `updated_at` |
 | `post_id` | ID do post (o mesmo de `state/history.json`) |
 | `format` | tipo do post (`verse`, `quiz`, `truefalse`, `fill`, `curiosity`, `book`) |
 | `platform` | `instagram`, `facebook` ou `youtube` (as redes que o `app.metrics` mede) |
-| `published_at` | horário real do envio para essa rede (campo `published` do post em history/queue), ou `null` |
-| `scheduled_at` | horário da grade (data + hora do post, fuso de Brasília), ou `null` |
+| `published_at` | horário real do envio para essa rede (UTC), ou `null`. Esquema 2: lido do metrics.json da própria coleta |
+| `scheduled_at` | horário previsto, ou `null`. Esquema 1: data + hora da grade com fuso de Brasília (`2026-11-30T07:00-03:00`); esquema 2: `publish_at` em UTC (`2026-11-30T10:03:00+00:00`) |
 | `age_hours` | idade do post na coleta, em horas (`collected_at` − referência) |
 | `age_basis` | referência da idade: `published_at` (real), `scheduled_slot` (sem horário real) ou `null` |
 | `repost_of` | só nos reposts: o post original |
 | `metrics` | o objeto da rede **exatamente como estava** no metrics.json (zeros, `null` e campos ausentes preservados) |
+
+### Esquema 2 (Etapa 3)
+
+Linhas gravadas a partir da Etapa 3 têm `schema_version: 2` e mais estes campos:
+
+| Campo | O que é |
+|---|---|
+| `metrics_schema` | formato do metrics.json de onde a linha veio: `1` = antigo (zero pode ser "não veio"), `2` = zero é zero e ausência é `null` com motivo (`docs/METRICAS.md`) |
+| `published_at_source` | `collection` (horário gravado no metrics.json da coleta), `state_lookup` (metrics.json antigo: horário do estado atual de history/queue, como no esquema 1) ou `null` (sem horário real) |
+| `metrics_status` | situação da rede nessa coleta (`available`, `missing`, `permission_denied`, `api_error`, `not_collected`), ou `null` em coleta antiga |
+| `time_flags` | avisos de horário, sem corrigir nada: `negative_age` (coleta antes da publicação), `invalid_published_at` (horário ilegível), `age_from_schedule` (idade pelo horário previsto), `published_far_from_schedule` (real e previsto a mais de 6 h) |
+| `published_at_raw` | só quando o horário real não pôde ser lido: o valor como veio |
+
+`age_hours` negativo nunca vira zero. `metrics_history.zero_is_reliable(linha)` diz se um zero da
+linha foi de fato informado pela API (`metrics_schema` ≥ 2).
+
+**Compatibilidade:** as linhas do esquema 1 continuam como estão (não são reescritas) e o `verify`
+aceita os dois esquemas, conferindo os campos obrigatórios de cada um. Coletas antigas que entrarem
+depois pela reconstrução do Git saem no esquema 2, mas com `metrics_schema: 1` e
+`published_at_source: "state_lookup"`, então dá para separá-las. `inconsistencies()` sinaliza
+`zero_ambiguo` e `publicacao_pelo_estado_atual` nesses casos.
 
 Título, gancho e links não se repetem em cada linha: estão em `state/history.json`, que guarda os
 posts publicados (junte por `post_id`).
@@ -46,15 +67,15 @@ posts publicados (junte por `post_id`).
 ### Linha do índice (`collections.jsonl`)
 
 `collection_id`, `collected_at`, `collected_at_source` (`updated_at` ou `commit_time`),
-`collected_at_estimated`, `source` (`live` = coleta do workflow; `git_backfill` = reconstruída do Git),
+`collected_at_estimated`, `metrics_schema` (esquema 2), `source` (`live` = coleta do workflow; `git_backfill` = reconstruída do Git),
 `source_commit` (commit de onde a versão foi lida, nas reconstruídas), `source_run`
 (`GITHUB_RUN_ID/tentativa`, nas coletas ao vivo), `file`, `posts`, `records`, `notes` (avisos da coleta).
 
 ## Regras
 
 - **Só acrescenta.** Linhas gravadas nunca são alteradas nem apagadas, e nada é removido por idade.
-- **Nada é reinterpretado.** As métricas são copiadas como vieram. A diferença entre zero e
-  "não coletado" e o significado de cada número ficam para as próximas etapas.
+- **Nada é reinterpretado.** As métricas são copiadas como vieram. Desde a Etapa 3 a própria coleta
+  distingue zero de "não veio" (`docs/METRICAS.md`); as linhas antigas não são corrigidas.
 - **Sem duplicação.** A mesma coleta (mesmo `collection_id`) nunca entra duas vezes: nem em novas
   tentativas do workflow, nem ao reconstruir do Git uma coleta que já entrou ao vivo.
 - **Números iguais também contam.** Coleta nova com os mesmos números é outra observação (outro
@@ -110,10 +131,13 @@ Em Python: `metrics_history.iter_records(post_id=..., platform=..., start="2026-
   Git). No ritmo atual, são ~150 MB de texto por mês. Isso pesa no checkout de cada execução do
   Actions, que baixa a árvore inteira. Se pesar, dá para comprimir os meses fechados (`.jsonl.gz`)
   ou mover o histórico para uma branch própria.
-- **`published_at` vem do estado atual** (`history.json`/`queue.json`), não do estado da época. Em 2
-  posts de 11/10/2026, refeitos com o mesmo ID pelo bug do cron (veja `scripts/recover_history.py`),
-  o horário de publicação é posterior ao de coletas antigas: 33 linhas com `age_hours` negativo,
-  guardadas como estão.
+- **Esquema 1: `published_at` vem do estado atual** (`history.json`/`queue.json`), não do estado da
+  época. Em 2 posts de 11/10/2026, refeitos com o mesmo ID pelo bug do cron (veja
+  `scripts/recover_history.py`), o horário de publicação é posterior ao de coletas antigas: 33 linhas
+  com `age_hours` negativo, guardadas como estão. Desde a Etapa 3 (esquema 2) o horário vem do
+  metrics.json da própria coleta.
+- **Tamanho no esquema 2:** cada linha ficou ~40–60% maior (campos de qualidade, `field_status`,
+  origem das views do Facebook e `raw_video_insights`): ~200–230 MB de texto por mês no ritmo atual.
 - **131 linhas com `metrics: null`** (7 coletas antigas): a rede tinha link, mas a API não devolveu
   números. Ficam `null`, sem inventar valores.
 - O app só mede Instagram, Facebook e YouTube. Stories, TikTok, Kwai e WhatsApp não têm métricas.

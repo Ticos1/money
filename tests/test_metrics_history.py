@@ -89,7 +89,7 @@ class RecordTests(TempHistory):
         self.assertEqual(yt["age_hours"], 13.0)
         fb = by[("v1", "facebook")]  # sem horário real: idade pela grade (07:00 de Brasília = 10:00 UTC)
         self.assertIsNone(fb["published_at"])
-        self.assertEqual(fb["scheduled_at"], "2026-11-30T07:00-03:00")
+        self.assertEqual(fb["scheduled_at"], "2026-11-30T10:00:00+00:00")  # esquema 2: UTC
         self.assertEqual(fb["age_basis"], "scheduled_slot")
         self.assertEqual(fb["age_hours"], 26.0)
 
