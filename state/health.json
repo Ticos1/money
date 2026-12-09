@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-09T00:38:16+00:00",
- "date": "2026-12-08",
+ "updated_at": "2026-12-09T05:43:58+00:00",
+ "date": "2026-12-09",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 436,
+   "fresh": 437,
    "days_left": null,
    "warn": false
   },
@@ -37,7 +37,7 @@
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 749,
+   "fresh": 754,
    "days_left": 83,
    "warn": false
   },
@@ -49,255 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-08-10-truefalse",
-   "date": "2026-12-08",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-08T21:27",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-09T00:30:46+00:00",
-    "stories": "2026-12-09T00:31:18+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1523339573195022",
-    "stories": "story 18141715885656191"
-   },
-   "title": "Que distância o povo deveria manter da arca ao atravessar o Jordão?"
-  },
-  {
-   "id": "2026-12-08-9-quiz",
-   "date": "2026-12-08",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-08T19:55",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-08T22:55:39+00:00",
-    "instagram": "2026-12-08T22:56:13+00:00",
-    "facebook": "2026-12-08T22:56:18+00:00",
-    "stories": "2026-12-08T22:57:50+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/sdnSIiaV8Vw",
-    "instagram": "https://www.instagram.com/reel/DgtIFBFqdJ_/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1071486955351099",
-    "stories": "story 17982029631174564"
-   },
-   "title": "O que fazia Davi, o filho mais novo de Jessé, quando Samuel o mandou buscar?"
-  },
-  {
-   "id": "2026-12-08-8-truefalse",
-   "date": "2026-12-08",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-08T18:39",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-08T21:40:44+00:00",
-    "instagram": null,
-    "facebook": "2026-12-08T21:40:48+00:00",
-    "stories": "2026-12-08T21:41:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/6RWg-SMn2Jg",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/999031506204441",
-    "stories": "story 17918332761356330"
-   },
-   "title": "Segundo Malaquias, em que o povo estava roubando a Deus?"
-  },
-  {
-   "id": "2026-12-08-7-quiz",
-   "date": "2026-12-08",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-08T17:02",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-08T20:05:51+00:00",
-    "stories": "2026-12-08T20:06:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1617456574776082",
-    "stories": "story 18223352341357886"
-   },
-   "title": "O profeta Zacarias era filho de quem?"
-  },
-  {
-   "id": "2026-12-08-6-truefalse",
-   "date": "2026-12-08",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-08T14:59",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-08T18:00:45+00:00",
-    "instagram": "2026-12-08T18:01:29+00:00",
-    "facebook": "2026-12-08T18:01:34+00:00",
-    "stories": "2026-12-08T18:02:08+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/pOvSe1i8_n0",
-    "instagram": "https://www.instagram.com/reel/DgsmV6hTk9E/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1213610797912876",
-    "stories": "story 18070138067513694"
-   },
-   "title": "Quais cidades-armazéns os israelitas construíram para o Faraó?"
-  },
-  {
-   "id": "2026-12-08-5-quiz",
-   "date": "2026-12-08",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-08T13:40",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-08T16:40:57+00:00",
-    "stories": "2026-12-08T16:41:31+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2261231151468507",
-    "stories": "story 18152385067581459"
-   },
-   "title": "Qual servo de Eliseu correu atrás de Naamã para pegar presentes?"
-  },
-  {
-   "id": "2026-12-08-4-quiz",
-   "date": "2026-12-08",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-08T12:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-08T15:05:56+00:00",
-    "instagram": "2026-12-08T15:06:32+00:00",
-    "facebook": "2026-12-08T15:06:37+00:00",
-    "stories": "2026-12-08T15:07:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/1sWWjjufngY",
-    "instagram": "https://www.instagram.com/reel/DgsSUlXushM/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1948905272762561",
-    "stories": "story 18031694090873117"
-   },
-   "title": "Qual era o nome original de Sara, esposa de Abraão?"
-  },
-  {
-   "id": "2026-12-08-3-truefalse",
-   "date": "2026-12-08",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-08T10:03",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-08T13:06:02+00:00",
-    "stories": "2026-12-08T13:06:44+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1887370858923977",
-    "stories": "story 18110640182125505"
-   },
-   "title": "Segundo o Salmo 150:6, quem deve louvar o SENHOR?"
-  },
-  {
-   "id": "2026-12-08-2-quiz",
-   "date": "2026-12-08",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-08T08:03",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-08T11:05:43+00:00",
-    "instagram": null,
-    "facebook": "2026-12-08T11:05:48+00:00",
-    "stories": "2026-12-08T11:06:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/bh1os1l3R0w",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2236547123656295",
-    "stories": "story 18162543577516652"
-   },
-   "title": "Qual expressão usada por Deus em Jeremias 28:13 descreve o jugo substituto?"
-  },
-  {
-   "id": "2026-12-08-1-verse",
-   "date": "2026-12-08",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-08T06:30",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-08T09:31:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 17924711622244158"
-   },
-   "title": "Isaías 12:3"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-13": {
    "key": "biblia",
