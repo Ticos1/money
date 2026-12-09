@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T20:07:50+00:00",
+ "updated_at": "2026-12-09T20:48:29+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -38,20 +38,20 @@
     "reach": 0,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 1,
     "total_interactions": 0,
     "avg_watch_s": 0.0,
     "watch_time_s": 0.0
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 165,
-    "avg_watch_s": 6.3,
-    "watch_time_s": 517.6
+    "views": 329,
+    "avg_watch_s": 5.6,
+    "watch_time_s": 1290.5
    },
    "youtube": {
-    "views": 45,
+    "views": 62,
     "likes": 1,
     "comments": 0
    }
@@ -68,9 +68,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 143,
+    "views": 144,
     "avg_watch_s": 4.7,
-    "watch_time_s": 522.9
+    "watch_time_s": 536.0
    }
   },
   "2026-12-09-4-quiz": {
@@ -87,20 +87,20 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 1,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 1.2,
+    "watch_time_s": 1.2
    },
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 251,
-    "avg_watch_s": 4.9,
-    "watch_time_s": 882.7
+    "views": 252,
+    "avg_watch_s": 5.0,
+    "watch_time_s": 910.0
    },
    "youtube": {
     "views": 48,
@@ -143,8 +143,8 @@
     "watch_time_s": 1111.7
    },
    "youtube": {
-    "views": 44,
-    "likes": 0,
+    "views": 45,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -365,9 +365,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 295,
+    "views": 296,
     "avg_watch_s": 5.2,
-    "watch_time_s": 1190.3
+    "watch_time_s": 1191.0
    },
    "youtube": {
     "views": 97,
