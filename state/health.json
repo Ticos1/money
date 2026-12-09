@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-09T16:39:53+00:00",
+ "updated_at": "2026-12-09T18:01:55+00:00",
  "date": "2026-12-09",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-09-6-truefalse",
+   "date": "2026-12-09",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-09T14:55",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-09T17:55:40+00:00",
+    "instagram": "2026-12-09T17:56:33+00:00",
+    "facebook": "2026-12-09T17:56:37+00:00",
+    "stories": "2026-12-09T17:57:03+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/gTye4SXqkS8",
+    "instagram": "https://www.instagram.com/reel/DgvKkzcRQRT/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1162490289992056",
+    "stories": "story 18090555929708216"
+   },
+   "title": "Quantos bezerros de ouro Jeroboão fez para Israel?"
+  },
   {
    "id": "2026-12-09-5-quiz",
    "date": "2026-12-09",
