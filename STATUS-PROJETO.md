@@ -9,8 +9,101 @@ já foi auditado e implementado, para não ser preciso refazer a auditoria geral
 |---|---|---|
 | 1. Auditoria técnica | ✅ concluída e aprovada | Mostrou que é preciso guardar todas as observações históricas antes de otimizar |
 | 2. Histórico permanente de métricas | ✅ concluída, commit `63f984c` (branch `claude/youthful-fermi-yjkdh1`) | `state/metrics_history/` + reconstrução do Git + coleta integrada ao `publish.yml` |
-| 3. Confiabilidade e normalização das métricas | ✅ concluída e aprovada, commitada na branch `claude/dazzling-einstein-pgtaw9` (sobre `63f984c`; sem merge na `main`) | Zero x null com motivo, origem das views do Facebook, horário real por rede, cálculos sem ausência virando zero |
-| 4. em diante | ⏸ não autorizadas | Ver "Fora do escopo da Etapa 3" abaixo |
+| 3. Confiabilidade e normalização das métricas | ✅ concluída e aprovada, commit `7e6cb3f` (consolidada na branch `claude/youthful-fermi-yjkdh1`; `claude/dazzling-einstein-pgtaw9` = backup; sem merge na `main`) | Zero x null com motivo, origem das views do Facebook, horário real por rede, cálculos sem ausência virando zero |
+| 4. Crescimento das contas | 🟡 implementada, **aguardando avaliação** (sem commit, sobre `7e6cb3f`) | Seguidores FB/IG e inscritos YT 1x por dia em `state/account_metrics_history/`, variações 7/30 dias, seção no painel |
+| 5. em diante | ⏸ não autorizadas | Ver "Preparado para a Etapa 5" abaixo |
+
+## Etapa 4: crescimento das contas (10/12/2026)
+
+Documentação: [docs/CRESCIMENTO-CONTAS.md](docs/CRESCIMENTO-CONTAS.md). Partiu do commit `7e6cb3f`
+(o clone local estava em `63f984c` e foi avançado por fast-forward até `origin`, árvore limpa).
+
+### O que foi feito
+
+1. **Coleta** (`app/account_metrics.py`), com os tokens atuais, cada plataforma isolada:
+   - Facebook: `GET /{page-id}?fields=followers_count` (Graph API v25.0, token da Página). `fan_count` não é usado.
+   - Instagram: `GET /{ig-user-id}?fields=followers_count`.
+   - YouTube: `GET /youtube/v3/channels?part=id,statistics&mine=true` → `subscriber_count` (precisão
+     registrada: arredondado a 3 algarismos a partir de 1.000) e `channel_view_count` (secundário).
+   - Status: `available`, `missing`, `permission_denied`, `api_error`, `not_configured`,
+     `not_applicable`, `hidden`. Falha = `value: null`. Mensagens de erro sem tokens.
+2. **Histórico** `state/account_metrics_history/AAAA-MM.jsonl` (só acrescenta, `record_id` único,
+   gravação atômica reaproveitada de `metrics_history`) + resumo `state/account_metrics.json` (derivado).
+3. **Crescimento:** série diária (última observação válida do dia), variações consecutivas com dias,
+   horas, `daily`, faixa `delta_min/delta_max` e `conclusive` (contagem arredondada), janelas de 7 e
+   30 dias com intervalo real ou `insufficient_history`.
+4. **Workflow:** passo "Coletar seguidores e inscritos (1x por dia)" no `publish.yml`, depois das
+   métricas dos posts, `continue-on-error`. Só chama as APIs depois das 06:00 (Brasília) e se a
+   plataforma ainda não tem resultado hoje; erro passageiro tenta de novo até 3x no dia.
+5. **Painel:** seção "Crescimento das contas" no topo da aba Métricas: 3 cards (valor atual, 7 dias,
+   30 dias, última atualização, aviso de arredondamento do YouTube) com gráfico de evolução por rede
+   (eixo de datas proporcional; lacunas tracejadas). Estados: "Aguardando primeiras observações." e
+   "Indisponível: motivo". Nova rota `GET /api/accounts`; lógica de texto em `dashboard/public/growth.js`.
+
+### Métricas disponíveis x indisponíveis
+
+| | Coletado agora | Disponível, não implementado | Exige permissão nova (Etapa 5) |
+|---|---|---|---|
+| Facebook | `followers_count` | `page_daily_follows_unique`/`page_daily_unfollows_unique` (read_insights; definições "Not defined"/estimadas, descontinuações anunciadas para 15/06/2026 sem lista) | — (`page_fans`/`page_fan_adds`/`page_fan_removes` descontinuadas em 15/11/2025) |
+| Instagram | `followers_count` | `follows_and_unfollows` (instagram_manage_insights; ≥100 seguidores, atraso até 48 h) | — |
+| YouTube | `subscriber_count` (arredondado), `channel_view_count` | — | `subscribersGained`/`subscribersLost` (`yt-analytics.readonly`) |
+
+Permissões deduzidas das coletas atuais (não testadas ao vivo nesta etapa: nenhuma chamada real foi
+feita): o token da Meta já lê insights do Instagram e dos vídeos do Facebook; o refresh token do
+YouTube lê `videos.list` mas não a Analytics. `channels.list mine=true` aceita `youtube.readonly`,
+`youtube`, `youtube.force-ssl` (o passo a passo do projeto gera com `youtube.force-ssl`); se o token
+tiver só `youtube.upload`, a coleta grava `permission_denied` e segue.
+
+### Arquivos
+
+- **Criados:** `app/account_metrics.py`, `tests/test_account_metrics.py` (53 testes),
+  `dashboard/functions/api/accounts.js`, `dashboard/public/growth.js`, `docs/CRESCIMENTO-CONTAS.md`.
+- **Modificados:** `.github/workflows/publish.yml` (1 passo novo), `dashboard/public/app.js` (seção
+  nova), `dashboard/public/index.html` (carrega `growth.js`), `dashboard/public/style.css`,
+  `README.md`, `docs/METRICAS.md`, `docs/HISTORICO-METRICAS.md`, `docs/PUBLICACAO.md`, este arquivo.
+- **Não modificados:** `state/` (nenhum histórico existente tocado; `state/account_metrics_history/`
+  nasce na 1ª coleta real), `config/settings.json`, segredos, grade, horários, publicação, adapt,
+  repost, `app/metrics.py`, `app/metrics_history.py`, `pipeline.yml`, `ci.yml`, Worker.
+
+### Testes
+
+- `python -m unittest`: **213 testes, todos passando** (160 anteriores + 53 novos).
+- Novos cobrem: coleta de cada plataforma (válida, zero, campo ausente, `fan_count` não usado, sem
+  permissão, erro de API, sem configuração, Instagram não conectado, erro sem credenciais), YouTube
+  arredondado/oculto/sem canal/token recusado, falha de uma rede não para as outras, append-only,
+  idempotência, arquivos por mês, data no fuso do projeto, falha nunca gravada como contagem,
+  integridade do JSONL, "já coletado hoje", horário mínimo, retomada após falha parcial, limite de
+  tentativas, variações (diárias, negativas, lacunas, sem histórico, janelas, arredondamento,
+  limiar de 1.000), resumo sem soma, e estados do painel rodando `growth.js` no Node.
+- Simulação do passo do workflow num remoto bare com checkouts rasos (sem credenciais → `not_configured`):
+  antes das 06:00 não coleta; 1ª execução grava 4 linhas e faz push; 2ª no mesmo dia: "coleta de hoje
+  já feita" sem chamar API; dia seguinte grava de novo; reaplicar a mesma coleta: 0 linhas novas;
+  checkout limpo final: `verify` íntegro.
+- Painel conferido no Chromium (vazio, parcial com indisponibilidade, 40 dias com lacuna), claro e
+  escuro, sem erros de console. `node --check` em todo o `dashboard/`. `python -m app.validate` ok.
+
+### Limitações conhecidas
+
+- Sem dados antes da primeira coleta real (nada reconstruído).
+- YouTube: contagem pública arredondada; variações pequenas aparecem como "inconclusivo".
+- Nenhuma chamada real às APIs foi feita nesta sessão (sem segredos aqui): o primeiro resultado real
+  sai na primeira execução do `publish.yml` depois das 06:00 após o merge na `main`.
+- O passo só roda na `main` (onde o `publish.yml` é disparado); antes do merge nada é coletado.
+
+### Preparado para a Etapa 5
+
+- Status por plataforma separa "sem permissão" de "erro" e de "oculto": após ampliar o token, o
+  efeito aparece direto no histórico.
+- Formato de linha genérico (plataforma × métrica): `subscribersGained`/`subscribersLost` e
+  `follows_and_unfollows` entram como novas métricas em `METRICS`, sem mudar o esquema.
+- Faixa de incerteza (`delta_min/delta_max`) pronta para comparar com ganhos − perdas exatos da Analytics.
+
+### Fora do escopo da Etapa 4 (não implementado de propósito)
+
+Regeneração de token / `yt-analytics.readonly`; inscritos ganhos/perdidos; novos seguidores/deixaram
+de seguir; retenção e tempo assistido; análise por publicação; comparação de formatos e de 24 h / 7
+dias; grade, horários, frequência, adapt e repost; decisões automáticas; reconstrução de seguidores
+antigos.
 
 ## Etapa 3: confiabilidade, normalização e qualidade das métricas (09/12/2026)
 

@@ -4,6 +4,9 @@ Regras de confiabilidade usadas na coleta (`app/metrics.py`), no histórico
 (`app/metrics_history.py`), no resumo semanal (`app/report.py`), na grade adaptativa
 (`app/adapt.py`), no repost (`app/repost.py`) e no painel (`dashboard/public/app.js`, aba Métricas).
 
+Seguidores e inscritos das contas (Etapa 4) têm regras próprias, no mesmo espírito (ausência ≠ zero,
+precisão registrada, sem soma entre redes): [CRESCIMENTO-CONTAS.md](CRESCIMENTO-CONTAS.md).
+
 **Objetivo:** guardar só o que as APIs realmente informaram. Nenhum número é preenchido, e um
 indicador sem dados aparece como indisponível ("—"), não como zero.
 

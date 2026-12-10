@@ -944,6 +944,82 @@ function downloadCsv(rows) {
   setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
 
+// ---------- crescimento das contas (Etapa 4): seguidores e inscritos, uma série por rede, sem soma
+// (lógica de texto em growth.js; histórico em state/account_metrics_history/, resumo em state/account_metrics.json)
+let ACCOUNTS = null;
+function svg(tag, attrs = {}, ...kids) {
+  const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, v);
+  for (const kid of kids.flat()) if (kid) el.append(kid);
+  return el;
+}
+// evolução de uma rede: eixo x proporcional às datas (lacunas aparecem como espaço e linha tracejada);
+// eixo y do menor ao maior valor observado (os rótulos mostram a escala; não começa em zero)
+function growthChart(card) {
+  const pts = card.series;
+  if (pts.length < 2) return h("p", { class: "muted small" }, pts.length ? "Gráfico a partir da 2ª observação." : "");
+  const W = 600, H = 120, L = 4, R = 4, T = 10, B = 10;
+  const t0 = Date.parse(pts[0].date), t1 = Date.parse(pts.at(-1).date);
+  const vs = pts.map((p) => p.value);
+  let lo = Math.min(...vs), hi = Math.max(...vs);
+  if (lo === hi) { lo -= 1; hi += 1; }
+  const x = (d) => L + ((Date.parse(d) - t0) / (t1 - t0)) * (W - L - R);
+  const y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+  const segs = [];
+  for (let i = 1; i < pts.length; i++) {
+    const gap = (Date.parse(pts[i].date) - Date.parse(pts[i - 1].date)) / 864e5 > 1;
+    segs.push(svg("line", { x1: x(pts[i - 1].date), y1: y(pts[i - 1].value), x2: x(pts[i].date), y2: y(pts[i].value),
+      stroke: "var(--series)", "stroke-width": 2, "stroke-dasharray": gap ? "4 4" : null, "vector-effect": "non-scaling-stroke" }));
+  }
+  const box = h("div", { class: "ch-box gr-box" });
+  const tip = chartTip(box);
+  const dots = pts.map((p) => {
+    const c = h("span", { class: pts.length > 20 ? "gr-dot sm" : "gr-dot", tabindex: "0", style: `left:${(x(p.date) / W) * 100}%;top:${(y(p.value) / H) * 100}%`,
+      "aria-label": `${ddmm(p.date)}: ${growthFmt(p.value)}` });
+    const show = () => tip.show(c, [h("b", {}, p.date.split("-").reverse().join("/")),
+      h("div", {}, `${card.label}: ${p.precision === "rounded_down_3_significant_figures" ? "≈ " : ""}${growthFmt(p.value)}`)]);
+    c.addEventListener("pointerenter", show); c.addEventListener("focus", show);
+    c.addEventListener("pointerleave", tip.hide); c.addEventListener("blur", tip.hide);
+    return c;
+  });
+  box.prepend(svg("svg", { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none", class: "gr-svg", role: "img",
+    "aria-label": `${card.name}: ${card.label.toLowerCase()} de ${ddmm(pts[0].date)} a ${ddmm(pts.at(-1).date)}` }, segs), ...dots);
+  return h("div", {}, box, h("div", { class: "ch-axis gr-axis" },
+    h("span", {}, ddmm(pts[0].date)), h("span", {}, `${growthFmt(Math.min(...vs))} – ${growthFmt(Math.max(...vs))}`), h("span", {}, ddmm(pts.at(-1).date))));
+}
+function growthCard(card) {
+  const when = card.updated ? new Date(card.updated).toLocaleString("pt-BR", { timeZone: TZ(), dateStyle: "short", timeStyle: "short" }) : "";
+  const head = h("div", { class: "gr-head" }, h("b", {}, card.name), h("span", { class: "muted" }, card.label));
+  if (card.state !== "ok") {
+    return h("div", { class: "gr-card" }, head, h("div", { class: "gr-n muted" }, "—"),
+      h("p", { class: "muted small" }, card.message), card.detail ? h("p", { class: "muted small" }, card.detail) : null,
+      when ? h("p", { class: "muted small" }, `Tentativa: ${when}`) : null);
+  }
+  const line = (lbl, c) => h("div", { class: "gr-ch" }, h("span", { class: "muted" }, lbl),
+    h("b", { class: c.delta < 0 ? "neg" : "" }, c.text), c.note ? h("small", { class: "muted" }, c.note) : null);
+  return h("div", { class: "gr-card" }, head, h("div", { class: "gr-n" }, card.value),
+    line("7 dias", card.c7), line("30 dias", card.c30),
+    h("p", { class: "muted small" }, `Atualizado: ${when}`),
+    card.warning ? h("p", { class: "alert warn small" }, card.warning) : null,
+    card.hidden ? h("p", { class: "muted small" }, card.hidden) : null,
+    card.stale ? h("p", { class: "muted small" }, card.stale) : null,
+    growthChart(card));
+}
+async function accountsSection() {
+  const box = h("div", { class: "card" }, h("div", { class: "sec" }, h("h3", {}, "Crescimento das contas"), h("p", { class: "muted" }, "Carregando…")));
+  (async () => {
+    let view;
+    try { ACCOUNTS = (await api("/api/accounts")).summary; view = growthView(ACCOUNTS); }
+    catch (e) { box.firstChild.replaceChildren(h("h3", {}, "Crescimento das contas"), h("div", { class: "alert bad" }, e.message)); return; }
+    box.firstChild.replaceChildren(h("h3", {}, "Crescimento das contas"),
+      view.empty ? h("p", { class: "empty" }, "Aguardando primeiras observações.") : h("div", { class: "gr-grid" }, view.cards.map(growthCard)),
+      h("p", { class: "muted small" }, "Coleta diária (1ª execução depois das 06:00). Cada rede é medida à parte: os números não são somados. "
+        + "Variação = diferença líquida entre duas contagens (não é quantas pessoas entraram ou saíram)."
+        + (view.since ? ` Histórico desde ${ddmm(view.since)}/${view.since.slice(0, 4)}.` : "")));
+  })();
+  return box;
+}
+
 let METRICS = null;
 async function renderMetrics(main) {
   const refresh = h("button", { class: "btn small", onclick: async () => {
@@ -952,6 +1028,7 @@ async function renderMetrics(main) {
   } }, "↻ Atualizar métricas");
   const csv = h("button", { class: "btn small", onclick: () => downloadCsv(Object.entries(METRICS?.posts || {}).map(([id, r]) => ({ id, ...r }))) }, "⬇ Baixar CSV");
   main.append(h("div", { class: "row", style: "margin-bottom:12px" }, refresh, csv));
+  main.append(await accountsSection());
   let data;
   try { data = METRICS = await api("/api/metrics"); } catch (e) { main.append(h("div", { class: "alert bad" }, e.message)); return; }
   if (TAB !== "metricas") return;

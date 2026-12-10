@@ -6,6 +6,9 @@ O `state/metrics.json` continua igual: é sobrescrito a cada coleta e só cobre 
 Ao lado dele, `state/metrics_history/` guarda **cada observação de cada publicação em cada coleta**,
 para sempre, só acrescentando linhas. Código: `app/metrics_history.py`.
 
+Seguidores e inscritos das contas ficam num histórico separado, `state/account_metrics_history/`
+(Etapa 4): [CRESCIMENTO-CONTAS.md](CRESCIMENTO-CONTAS.md).
+
 ## Arquivos
 
 ```

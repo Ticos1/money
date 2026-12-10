@@ -165,6 +165,10 @@ visualizações, views de 3 s, quantos assistiram até o fim e o **tempo médio 
 média por **tipo de post** e por **horário**, além do **Top 10**, para você
 descobrir o que funciona melhor.
 
+Uma vez por dia (1ª execução do `publish.yml` depois das 06:00) o mesmo workflow também grava os
+**seguidores** do Facebook e do Instagram e os **inscritos** do YouTube, com os mesmos segredos
+(passo "Coletar seguidores e inscritos"): [CRESCIMENTO-CONTAS.md](CRESCIMENTO-CONTAS.md).
+
 ### Liberar as métricas completas (passo a passo)
 
 **A) Instagram (alcance, salvamentos) e Facebook (views e tempo médio dos vídeos)** (cerca de 5 min)
