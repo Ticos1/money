@@ -10,13 +10,24 @@ já foi auditado e implementado, para não ser preciso refazer a auditoria geral
 | 1. Auditoria técnica | ✅ concluída e aprovada | Mostrou que é preciso guardar todas as observações históricas antes de otimizar |
 | 2. Histórico permanente de métricas | ✅ concluída, commit `63f984c` (branch `claude/youthful-fermi-yjkdh1`) | `state/metrics_history/` + reconstrução do Git + coleta integrada ao `publish.yml` |
 | 3. Confiabilidade e normalização das métricas | ✅ concluída e aprovada, commit `7e6cb3f` (consolidada na branch `claude/youthful-fermi-yjkdh1`; `claude/dazzling-einstein-pgtaw9` = backup; sem merge na `main`) | Zero x null com motivo, origem das views do Facebook, horário real por rede, cálculos sem ausência virando zero |
-| 4. Crescimento das contas | 🟡 implementada, **aguardando avaliação** (sem commit, sobre `7e6cb3f`) | Seguidores FB/IG e inscritos YT 1x por dia em `state/account_metrics_history/`, variações 7/30 dias, seção no painel |
+| 4. Crescimento das contas | ✅ concluída e aprovada, commit `bf10dce` (branch `claude/youthful-fermi-yjkdh1`; sem merge na `main`) | Seguidores FB/IG e inscritos YT 1x por dia em `state/account_metrics_history/`, variações 7/30 dias, seção no painel |
 | 5. em diante | ⏸ não autorizadas | Ver "Preparado para a Etapa 5" abaixo |
 
 ## Etapa 4: crescimento das contas (10/12/2026)
 
 Documentação: [docs/CRESCIMENTO-CONTAS.md](docs/CRESCIMENTO-CONTAS.md). Partiu do commit `7e6cb3f`
 (o clone local estava em `63f984c` e foi avançado por fast-forward até `origin`, árvore limpa).
+
+### Situação (aprovação)
+
+- **Etapa 4: concluída e aprovada.**
+- **Commit:** `bf10dceab0651067d3719b5275ac4f8874e9812d` ("Etapa 4: monitoramento do crescimento das contas", 14 arquivos).
+- **Branch oficial:** `claude/youthful-fermi-yjkdh1`. Push feito; branch local e remota sincronizadas.
+- **Testes:** 213 aprovados (`python -m unittest`).
+- **Coleta real das APIs ainda não validada em produção:** nenhuma chamada real foi feita (sem segredos
+  na sessão). A primeira coleta real acontece na primeira execução do `publish.yml` depois das 06:00
+  (Brasília) depois do merge. Conferir então `python -m app.account_metrics show` e os status gravados.
+- **Merge para a `main`: pendente.** Enquanto isso, nada é coletado (o `publish.yml` roda na `main`).
 
 ### O que foi feito
 
