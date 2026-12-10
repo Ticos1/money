@@ -1,6 +1,100 @@
 {
  "posts": [
   {
+   "id": "2026-12-10-4-quiz",
+   "date": "2026-12-10",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-10T11:58",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-10T08:23:06+00:00",
+   "source": "bank",
+   "bank_id": "q1178",
+   "model": null,
+   "content": {
+    "ref": "Romanos 16:23",
+    "ref_label": "Romanos 16:23",
+    "question": "Qual era a função de Erasto, que manda saudações aos romanos?",
+    "options": [
+     "Chefe da sinagoga",
+     "Juiz da cidade",
+     "Médico",
+     "Tesoureiro da cidade"
+    ],
+    "answer": 3,
+    "evidence": "Erasto, o tesoureiro da cidade",
+    "passage": "Gaio, que me hospeda e também recebe toda a igreja, saúda vocês. Erasto, o tesoureiro da cidade, saúda vocês, assim como Quarto, o irmão.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #desafio #deus #fe #gospel #evangelico #palavradedeus #biblia #teste #perguntasbiblicas",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #evangelico #fe",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #gospel #fe",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #biblia #teste",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual era a função de Erasto, que manda saudações aos romanos? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #teste",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "romanos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-10T15:00:54+00:00",
+    "instagram": "2026-12-10T15:01:25+00:00",
+    "facebook": "2026-12-10T15:01:30+00:00",
+    "stories": "2026-12-10T15:02:01+00:00",
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/wxAg5XX15s0",
+    "instagram": "https://www.instagram.com/reel/DgxbVY4p7vp/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1482226693999743",
+    "stories": "story 17906531820606961"
+   }
+  },
+  {
    "id": "2026-12-10-3-truefalse",
    "date": "2026-12-10",
    "slot": 3,
