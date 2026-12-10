@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-10T00:46:18+00:00",
- "date": "2026-12-09",
+ "updated_at": "2026-12-10T09:04:41+00:00",
+ "date": "2026-12-10",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 4,
+  "used": 3,
   "max": 20,
   "enabled": true
  },
@@ -16,29 +16,29 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 515,
-   "days_left": 515,
+   "fresh": 514,
+   "days_left": 514,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 436,
+   "fresh": 435,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 700,
-   "days_left": 77,
+   "fresh": 692,
+   "days_left": 76,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 746,
-   "days_left": 82,
+   "fresh": 777,
+   "days_left": 86,
    "warn": false
   },
   {
@@ -49,255 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-09-10-truefalse",
-   "date": "2026-12-09",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-09T21:38",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-10T00:40:58+00:00",
-    "stories": "2026-12-10T00:41:31+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1480344187618651",
-    "stories": "story 18150732073598412"
-   },
-   "title": "O que os doentes esperavam que os cobrisse quando Pedro passasse?"
-  },
-  {
-   "id": "2026-12-09-9-quiz",
-   "date": "2026-12-09",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-09T20:09",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-09T23:10:47+00:00",
-    "instagram": "2026-12-09T23:11:22+00:00",
-    "facebook": "2026-12-09T23:11:27+00:00",
-    "stories": "2026-12-09T23:11:59+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/6BEygsWTpog",
-    "instagram": "https://www.instagram.com/reel/Dgvumejh5He/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1875110403819393",
-    "stories": "story 18105925424426394"
-   },
-   "title": "Segundo Daniel, por que os leões não lhe fizeram mal?"
-  },
-  {
-   "id": "2026-12-09-8-truefalse",
-   "date": "2026-12-09",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-09T18:28",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-09T21:30:48+00:00",
-    "instagram": null,
-    "facebook": "2026-12-09T21:30:54+00:00",
-    "stories": "2026-12-09T21:31:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/EoF7Doy-bCs",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1705386851079645",
-    "stories": "story 18124365289949071"
-   },
-   "title": "O que aconteceu com a muralha de Jericó quando o povo gritou?"
-  },
-  {
-   "id": "2026-12-09-7-quiz",
-   "date": "2026-12-09",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-09T16:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-09T20:00:46+00:00",
-    "stories": "2026-12-09T20:01:19+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/928672740255801",
-    "stories": "story 18657442405000585"
-   },
-   "title": "Quantos talentos de ouro chegavam a Salomão em um ano?"
-  },
-  {
-   "id": "2026-12-09-6-truefalse",
-   "date": "2026-12-09",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-09T14:55",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-09T17:55:40+00:00",
-    "instagram": "2026-12-09T17:56:33+00:00",
-    "facebook": "2026-12-09T17:56:37+00:00",
-    "stories": "2026-12-09T17:57:03+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/gTye4SXqkS8",
-    "instagram": "https://www.instagram.com/reel/DgvKkzcRQRT/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1162490289992056",
-    "stories": "story 18090555929708216"
-   },
-   "title": "Quantos bezerros de ouro Jeroboão fez para Israel?"
-  },
-  {
-   "id": "2026-12-09-5-quiz",
-   "date": "2026-12-09",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-09T13:34",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-09T16:35:47+00:00",
-    "stories": "2026-12-09T16:37:00+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2064816170733244",
-    "stories": "story 17917563627484129"
-   },
-   "title": "Qual elemento celeste é mencionado como sem brilho em Jó 25?"
-  },
-  {
-   "id": "2026-12-09-4-quiz",
-   "date": "2026-12-09",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-09T11:50",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-09T14:50:45+00:00",
-    "instagram": "2026-12-09T14:51:27+00:00",
-    "facebook": "2026-12-09T14:51:33+00:00",
-    "stories": "2026-12-09T14:52:49+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/OZ-WV5G9d2o",
-    "instagram": "https://www.instagram.com/reel/Dgu1ZcMBwcm/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1471715664493882",
-    "stories": "story 17966908005255143"
-   },
-   "title": "Quantas medidas de cevada Boaz colocou no manto de Rute?"
-  },
-  {
-   "id": "2026-12-09-3-truefalse",
-   "date": "2026-12-09",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-09T09:52",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-09T12:55:58+00:00",
-    "stories": "2026-12-09T12:56:32+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1445251361012464",
-    "stories": "story 17976278223239188"
-   },
-   "title": "A que hora a febre deixou o filho do oficial do rei?"
-  },
-  {
-   "id": "2026-12-09-2-quiz",
-   "date": "2026-12-09",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-09T07:52",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-09T10:55:45+00:00",
-    "instagram": null,
-    "facebook": "2026-12-09T10:55:50+00:00",
-    "stories": "2026-12-09T10:56:55+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/NhQc1oRFrPM",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2051544415562293",
-    "stories": "story 18073435319790331"
-   },
-   "title": "Como se chama, em hebraico, o lugar onde Jesus foi crucificado?"
-  },
-  {
-   "id": "2026-12-09-1-verse",
-   "date": "2026-12-09",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-09T06:37",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-09T09:41:08+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18023158586959795"
-   },
-   "title": "Hebreus 13:5"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-13": {
    "key": "biblia",
