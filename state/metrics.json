@@ -1,10 +1,21 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-10T09:04:34+00:00",
+ "updated_at": "2026-12-10T09:35:28+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-10-1-verse": {
+   "type": "verse",
+   "date": "2026-12-10",
+   "time": "06:30",
+   "title": "Isaías 51:12",
+   "hook": "Legenda da IA",
+   "links": {},
+   "scheduled_at": "2026-12-10T09:29:00+00:00",
+   "published_at": {},
+   "metrics_status": {}
+  },
   "2026-12-09-10-truefalse": {
    "type": "truefalse",
    "date": "2026-12-09",
@@ -72,13 +83,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 43,
+    "reach": 44,
     "saved": 0,
     "shares": 0,
-    "views": 53,
+    "views": 56,
     "total_interactions": 0,
-    "avg_watch_s": 4.1,
-    "watch_time_s": 176.8,
+    "avg_watch_s": 4.5,
+    "watch_time_s": 198.4,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -270,19 +281,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 340,
+    "views": 341,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1383.6,
+    "watch_time_s": 1389.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5764,
-     "post_video_view_time": 1383560,
-     "blue_reels_play_count": 240,
-     "fb_reels_total_plays": 340,
+     "post_video_avg_time_watched": 5766,
+     "post_video_view_time": 1389767,
+     "blue_reels_play_count": 241,
+     "fb_reels_total_plays": 341,
      "fb_reels_replay_count": 100,
      "post_video_followers": 0
     },
