@@ -3,8 +3,8 @@
   python -m app.adapt            # só mostra o que faria
   python -m app.adapt --apply    # grava em config/settings.json (usado no GitHub Actions)
 
-Regra: se um formato passa 2 semanas (adapt.zero_days) com ALCANCE ZERO em todos os posts
-medidos, um dos horários dele passa para o formato que mais alcança. Assim:
+Regra: se um formato passa 2 semanas (adapt.zero_days) com ALCANCE ZERO no Instagram (e nenhuma
+curtida/comentário lá) em todos os posts medidos, um dos horários dele passa para o formato que mais alcança. Assim:
 - o total de posts por dia não muda;
 - o primeiro horário (Versículo do dia) nunca é mexido;
 - cada formato fica com pelo menos 1 horário (continua sendo medido);
@@ -37,23 +37,30 @@ def load_history() -> dict:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"changes": []}
 
 
-def _signal(row: dict) -> int | None:
-    """Alcance + interações. None = sem dado de alcance (não conta como zero)."""
+def _signal(row: dict) -> tuple[int, float] | None:
+    """(alcance no Instagram, curtidas + comentários no Instagram). Mesma rede nas duas medidas;
+    alcance e interações não são somados (são unidades diferentes). None = sem dado de alcance
+    (não conta como zero)."""
     r = report.reach(row)
-    return None if r is None else r + report.engagement(row)
+    if r is None:
+        return None
+    return r, report.interactions(row, "instagram") or 0
 
 
 def performance(metrics: dict, today: date, days: int) -> dict[str, dict]:
-    """Por formato, no período (sem o dia de hoje, que ainda não tem números maduros)."""
+    """Por formato, no período (sem o dia de hoje, que ainda não tem números maduros).
+    total/avg = alcance do Instagram; interactions = curtidas + comentários no Instagram (só para
+    não chamar de "zero" um formato com quem interagiu)."""
     start, end = (today - timedelta(days=days)).isoformat(), today.isoformat()
     out: dict[str, dict] = {}
     for row in (metrics.get("posts") or {}).values():
         t, day, sig = row.get("type"), row.get("date", ""), _signal(row)
         if not t or t == "compilation" or row.get("repost_of") or sig is None or not start <= day < end:
             continue
-        p = out.setdefault(t, {"posts": 0, "total": 0, "first": day})
+        p = out.setdefault(t, {"posts": 0, "total": 0, "interactions": 0, "first": day})
         p["posts"] += 1
-        p["total"] += sig
+        p["total"] += sig[0]
+        p["interactions"] += sig[1]
         p["first"] = min(p["first"], day)
     for p in out.values():
         p["avg"] = round(p["total"] / p["posts"], 1)
@@ -89,9 +96,10 @@ def plan(metrics: dict, settings: dict, today: date, history: dict) -> dict:
     # o formato precisa ter sido medido desde o começo das 2 semanas (com 2 dias de folga)
     span_start = (today - timedelta(days=days - 2)).isoformat()
     zero = [t for t, p in perf.items()
-            if p["total"] == 0 and p["posts"] >= int(cfg["min_posts"]) and p["first"] <= span_start]
+            if p["total"] == 0 and p["interactions"] == 0 and p["posts"] >= int(cfg["min_posts"])
+            and p["first"] <= span_start]
     if not zero:
-        return {"skip": f"nenhum formato com alcance zero por {days} dias"}
+        return {"skip": f"nenhum formato com alcance zero no Instagram por {days} dias"}
     count = {t: sum(1 for s in slots if s["type"] == t) for t in perf}
     targets = sorted((t for t, p in perf.items() if p["avg"] > 0 and t != "verse"
                       and any(s["type"] == t for s in slots)), key=lambda t: perf[t]["avg"], reverse=True)
@@ -105,13 +113,13 @@ def plan(metrics: dict, settings: dict, today: date, history: dict) -> dict:
             new_slots[i]["type"] = good
             if not _bank_ok(good, new_slots, settings, today):
                 continue
-            reason = (f"{report.TYPE_NAME.get(bad, bad)} com alcance zero em {perf[bad]['posts']} posts "
-                      f"nos últimos {days} dias; {report.TYPE_NAME.get(good, good)} alcança em média "
-                      f"{perf[good]['avg']}")
+            reason = (f"{report.TYPE_NAME.get(bad, bad)} com alcance zero no Instagram em {perf[bad]['posts']} "
+                      f"posts nos últimos {days} dias; {report.TYPE_NAME.get(good, good)} alcança em média "
+                      f"{perf[good]['avg']} pessoas no Instagram")
             return {"change": {"date": today.isoformat(), "slot": i + 1, "time": slots[i]["time"],
                                "from": bad, "to": good, "reason": reason}, "slots": new_slots}
     names = ", ".join(report.TYPE_NAME.get(t, t) for t in zero)
-    return {"skip": f"alcance zero em {names}, mas já está com 1 horário ou não há formato melhor para pôr no lugar"}
+    return {"skip": f"alcance zero no Instagram em {names}, mas já está com 1 horário ou não há formato melhor para pôr no lugar"}
 
 
 def apply(result: dict, settings: dict) -> None:

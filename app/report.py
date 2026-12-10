@@ -6,10 +6,15 @@
 Usa o state/metrics.json (curtidas, comentários, visualizações) dos últimos 7 dias
 e mostra quanto conteúdo inédito ainda resta no banco (app/saturation.py).
 
-Indicador principal: TEMPO ASSISTIDO (visualizações × tempo médio assistido), somando
-Facebook, Instagram e YouTube. É o que os algoritmos de vídeo curto premiam; curtidas e
-comentários aparecem só como apoio. Quando o YouTube não informa o tempo médio, usa o tempo
-médio do mesmo vídeo no Facebook (estimativa).
+Indicador principal: TEMPO ASSISTIDO medido (o total informado pela rede, ou visualizações × tempo
+médio da própria rede), somando as redes onde foi medido. É o que os algoritmos de vídeo curto
+premiam; curtidas e comentários aparecem só como apoio. Desde a Etapa 3 não há estimativa entre
+redes: o YouTube sem tempo médio não usa o do Facebook, e fica sem tempo assistido.
+
+Regras de dados (Etapa 3, docs/METRICAS.md): número ausente (null, campo que não veio, falta de
+permissão, erro de API) nunca vira zero; um indicador sem dados é None ("—"), não 0. Visualizações
+de redes diferentes têm definições diferentes e são mostradas por rede, nunca somadas como se
+fossem a mesma unidade; alcance é só o do Instagram (pessoas alcançadas).
 
 --analysis compara os formatos no período (padrão: 28 dias), diz quais cortar e
 quais concentrar, e propõe uma agenda mais enxuta. Com --apply, grava essa agenda
@@ -43,65 +48,107 @@ MIN_POSTS_PER_HOOK = 10  # teste A/B: abaixo disso o gancho fica "em teste" (3 o
 HOOK_GAP = 0.6           # o pior gancho rende até 60% do melhor: vale trocar
 
 
-def _n(v) -> int:
-    return v if isinstance(v, (int, float)) else 0
+def _n(v) -> float | int | None:
+    """O número informado, ou None. Zero continua zero; ausência continua ausência (nunca vira 0)."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return None
+    return v
 
 
-def engagement(row: dict) -> int:
-    ig, fb, yt = row.get("instagram") or {}, row.get("facebook") or {}, row.get("youtube") or {}
-    return (_n(ig.get("likes")) + 2 * _n(ig.get("comments")) + 3 * _n(ig.get("saved")) + 3 * _n(ig.get("shares"))
-            + _n(fb.get("likes")) + 2 * _n(fb.get("comments")) + 3 * _n(fb.get("shares"))
-            + _n(yt.get("likes")) + 2 * _n(yt.get("comments")))
+def _sum(values) -> float | int | None:
+    """Soma dos números presentes; None se nenhum valor foi informado (não é zero)."""
+    nums = [x for x in (_n(v) for v in values) if x is not None]
+    return sum(nums) if nums else None
+
+
+def _mean(values) -> float | None:
+    nums = [x for x in (_n(v) for v in values) if x is not None]
+    return round(sum(nums) / len(nums), 1) if nums else None
 
 
 NETS = ("facebook", "instagram", "youtube")
+NET_SHORT = {"facebook": "FB", "instagram": "IG", "youtube": "YT"}
 
 
-def views(row: dict) -> int:
-    """Visualizações somando as três redes."""
-    return sum(_n((row.get(n) or {}).get("views")) for n in NETS)
+def interactions(row: dict, net: str) -> int | None:
+    """Curtidas + comentários numa rede (as duas interações que as três redes informam).
+    None se a rede não informou as duas: uma soma parcial pareceria completa."""
+    d = row.get(net) or {}
+    likes, comms = _n(d.get("likes")), _n(d.get("comments"))
+    return None if likes is None or comms is None else likes + comms
 
 
-def watch_seconds(row: dict) -> float | None:
-    """Tempo assistido (s) somando as redes: o total informado ou visualizações × tempo médio.
-    No YouTube sem tempo médio, usa o tempo médio do mesmo vídeo no Facebook.
-    None quando nenhuma rede informou visualizações (ex.: post de imagem)."""
-    fb_avg = (row.get("facebook") or {}).get("avg_watch_s")
-    total, seen = 0.0, False
-    for net in NETS:
-        d = row.get(net) or {}
-        if not isinstance(d.get("views"), (int, float)):
-            continue
-        seen = True
-        if isinstance(d.get("watch_time_s"), (int, float)) and d["watch_time_s"] > 0:
-            total += d["watch_time_s"]
-        elif isinstance(d.get("avg_watch_s"), (int, float)):
-            total += d["views"] * d["avg_watch_s"]
-        elif isinstance(fb_avg, (int, float)):
-            total += d["views"] * fb_avg
-    return round(total, 1) if seen else None
+def engagement(row: dict, nets=NETS) -> float | None:
+    """Engajamento = média de interações por rede: média, entre as redes com dado, de curtidas +
+    comentários por rede. É uma contagem (interações), NÃO uma taxa percentual de engajamento
+    (não divide por alcance nem por seguidores). Média (e não soma) para o post que saiu em mais
+    redes não ganhar só por isso; sem pesos. None quando nenhuma rede informou."""
+    return _mean(interactions(row, n) for n in nets)
 
 
-def comments(row: dict) -> int:
-    return sum(_n((row.get(n) or {}).get("comments")) for n in NETS)
+def views_by_net(row: dict, nets=NETS) -> dict[str, float]:
+    """Visualizações por rede, só onde a rede informou. Cada rede conta de um jeito
+    (Facebook: reproduções/3 s; Instagram: views; YouTube: viewCount): não some como se fosse igual."""
+    return {n: v for n in nets if (v := _n((row.get(n) or {}).get("views"))) is not None}
 
 
-def social_engagement(row: dict) -> int:
+def views(row: dict) -> int | float | None:
+    """Volume bruto de visualizações somando as redes (definições diferentes). Use só como volume
+    mínimo de dados; para mostrar, use views_by_net. None se nenhuma rede informou."""
+    return _sum(views_by_net(row).values())
+
+
+def _net_watch(d: dict) -> float | None:
+    total, avg, v = _n(d.get("watch_time_s")), _n(d.get("avg_watch_s")), _n(d.get("views"))
+    if total is not None and total > 0:
+        return total
+    if avg is not None and v is not None:
+        return v * avg
+    return total  # zero informado (ou None)
+
+
+def watch_seconds(row: dict, nets=NETS) -> float | None:
+    """Tempo assistido (s) somando as redes onde foi medido: o total informado ou visualizações ×
+    tempo médio da própria rede. Sem estimativa entre redes. None quando nenhuma rede mediu
+    (ex.: post de imagem, ou YouTube sem o escopo do Analytics)."""
+    parts = [w for n in nets if (w := _net_watch(row.get(n) or {})) is not None]
+    return round(sum(parts), 1) if parts else None
+
+
+def comments(row: dict) -> int | None:
+    """Comentários somando as redes que informaram (None se nenhuma informou)."""
+    return _sum((row.get(n) or {}).get("comments") for n in NETS)
+
+
+def social_engagement(row: dict) -> float | None:
     """Só Instagram + Facebook, onde todos os formatos saem: compara formatos de forma justa
-    (o YouTube só recebe alguns tipos, o que inflaria esses formatos)."""
-    return engagement({k: v for k, v in row.items() if k != "youtube"})
+    (o YouTube só recebe alguns tipos)."""
+    return engagement(row, ("facebook", "instagram"))
 
 
 def reach(row: dict) -> int | None:
-    """Alcance: pessoas alcançadas no Instagram + visualizações no YouTube.
-    None quando a rede não informou (ex.: token sem permissão de insights)."""
-    ig, yt = row.get("instagram") or {}, row.get("youtube") or {}
-    values = [v for v in (ig.get("reach"), yt.get("views")) if isinstance(v, (int, float))]
-    return int(sum(values)) if values else None
+    """Alcance DO INSTAGRAM = pessoas alcançadas no Instagram (métrica "reach"). Não é alcance geral:
+    Facebook e YouTube não entram, e visualizações não são alcance. None quando o Instagram não
+    informou (ex.: sem permissão)."""
+    return _n((row.get("instagram") or {}).get("reach"))
 
 
-def _avg(rows: list[dict], score=engagement) -> float:
-    return round(sum(score(r) for r in rows) / len(rows), 1) if rows else 0.0
+def _avg(rows: list[dict], score=engagement) -> float | None:
+    """Média do indicador entre os posts que têm o dado; None se nenhum tem."""
+    return _mean(score(r) for r in rows)
+
+
+def _fmt(v) -> str:
+    return "—" if v is None else str(v)
+
+
+def _views_text(per_net: dict) -> str:
+    """"FB 120 · IG 30 · YT 55" (cada rede com a própria definição)."""
+    return " · ".join(f"{NET_SHORT[n]} {_fmt(per_net.get(n))}" for n in NETS if per_net.get(n) is not None) or "—"
+
+
+def _avg_views_by_net(rows: list[dict]) -> dict[str, float]:
+    return {n: v for n in NETS if (v := _mean(views_by_net(r).get(n) for r in rows)) is not None}
 
 
 def _window(metrics: dict, today: date, days: int) -> list[dict]:
@@ -129,11 +176,12 @@ def hook_analysis(metrics: dict, today: date, days: int = 28) -> dict[str, list[
         out.setdefault(t, []).append({"hook": hook, "posts": len(rows), "watch": _avg_watch(rows),
                                       "engagement": _avg(rows, social_engagement)})
     for t, hooks in out.items():
-        use_watch = any(h["watch"] for h in hooks)
+        use_watch = any(h["watch"] is not None for h in hooks)
         for h in hooks:
-            h["score"] = (h["watch"] or 0) if use_watch else h["engagement"]
-            h["metric"] = "tempo assistido" if use_watch else "engajamento"
-        hooks.sort(key=lambda h: (h["posts"] >= MIN_POSTS_PER_HOOK, h["score"]), reverse=True)
+            h["score"] = h["watch"] if use_watch else h["engagement"]  # None = sem dado (não é zero)
+            h["metric"] = "tempo assistido" if use_watch else "interações médias por rede"
+        hooks.sort(key=lambda h: (h["posts"] >= MIN_POSTS_PER_HOOK, h["score"] is not None, h["score"] or 0),
+                   reverse=True)
     return out
 
 
@@ -145,11 +193,11 @@ def hooks_text(result: dict[str, list[dict]], days: int = 28) -> list[str]:
              f"Cada post abre a legenda com um gancho sorteado. Com {MIN_POSTS_PER_HOOK}+ posts, o gancho entra "
              "na comparação; com menos, fica \"em teste\" (a diferença ainda é acaso).", ""]
     for t, hooks in sorted(result.items(), key=lambda kv: TYPE_NAME.get(kv[0], kv[0])):
-        lines += [f"**{TYPE_NAME.get(t, t)}**", "", "| Gancho | Posts | Tempo assistido por post | Engajamento médio |",
+        lines += [f"**{TYPE_NAME.get(t, t)}**", "", "| Gancho | Posts | Tempo assistido por post | Interações por rede (média) |",
                   "|---|---|---|---|"]
         for h in hooks:
             mark = "" if h["posts"] >= MIN_POSTS_PER_HOOK else " _(em teste)_"
-            lines.append(f"| {h['hook']}{mark} | {h['posts']} | {_fmt_time(h['watch'])} | {h['engagement']} |")
+            lines.append(f"| {h['hook']}{mark} | {h['posts']} | {_fmt_time(h['watch'])} | {_fmt(h['engagement'])} |")
         lines.append("")
     return lines
 
@@ -178,7 +226,8 @@ def recommendations(metrics: dict, today: date, settings: dict, days: int = 28) 
     result = analyze(metrics, today, days)
     if not result["enough"]:
         recs.append(f"Formatos: ainda poucos dados para cortar ou aumentar ({result['views']} visualizações em "
-                    f"{days} dias; mínimo {MIN_TOTAL_VIEWS}, e {MIN_POSTS_PER_TYPE} posts por formato). "
+                    f"{days} dias, somando as redes só como volume; mínimo {MIN_TOTAL_VIEWS}, e "
+                    f"{MIN_POSTS_PER_TYPE} posts por formato com tempo assistido medido). "
                     "Mantenha a grade.")
     in_grid = {s["type"] for s in settings.get("schedule", {}).get("slots", [])}
     for f in result["formats"]:
@@ -191,7 +240,7 @@ def recommendations(metrics: dict, today: date, settings: dict, days: int = 28) 
         elif f["verdict"] == "concentrar":
             recs.append(f"**Aumente {name}**: prende {f['index']}× a média de tempo assistido ({f['posts']} posts).")
     for t, hooks in hook_analysis(metrics, today, days).items():
-        tested = [h for h in hooks if h["posts"] >= MIN_POSTS_PER_HOOK]
+        tested = [h for h in hooks if h["posts"] >= MIN_POSTS_PER_HOOK and h["score"] is not None]
         if len(tested) < 2:
             continue
         best, worst = tested[0], tested[-1]
@@ -229,7 +278,7 @@ def _adapt_lines(metrics: dict, today: date, settings: dict) -> list[str]:
         lines.append(f"- Próximo ajuste: {c['time']} de {TYPE_NAME.get(c['from'], c['from'])} para "
                      f"{TYPE_NAME.get(c['to'], c['to'])} ({c['reason']}).")
     elif not recent:
-        lines.append(f"- Sem ajuste: {plan.get('skip', 'nenhum formato com alcance zero por 2 semanas')}.")
+        lines.append(f"- Sem ajuste: {plan.get('skip', 'nenhum formato com alcance zero no Instagram por 2 semanas')}.")
     return lines
 
 
@@ -254,7 +303,7 @@ def retention_lines(rows: list[dict]) -> list[str]:
     for r in vids[:3]:
         fb = r["facebook"]
         lines.append(f"- **{fb['avg_watch_s']:.1f} s** de média: {r.get('title', r['id'])} "
-                     f"({TYPE_NAME.get(r.get('type'), r.get('type'))}, {_n(fb.get('views'))} views)")
+                     f"({TYPE_NAME.get(r.get('type'), r.get('type'))}, {_fmt(_n(fb.get('views')))} views no Facebook)")
     if len(vids) > 3:
         worst = vids[-1]
         lines.append(f"- Mais fraco: {worst['facebook']['avg_watch_s']:.1f} s ({worst.get('title', worst['id'])})")
@@ -266,19 +315,25 @@ def build(metrics: dict, today: date, mention: str = "") -> str | None:
     rows = [{"id": k, **v} for k, v in (metrics.get("posts") or {}).items() if v.get("date", "") >= limit]
     if not rows:
         return None
-    net_views = {n: sum(_n((r.get(n) or {}).get("views")) for r in rows) for n in NETS}
-    watched = sum(w for w in (watch_seconds(r) for r in rows) if w)
-    reach_ig = sum(_n((r.get("instagram") or {}).get("reach")) for r in rows)
+    net_views = {n: _sum((r.get(n) or {}).get("views") for r in rows) for n in NETS}
+    measured = [w for w in (watch_seconds(r) for r in rows) if w is not None]
+    watched = sum(measured) if measured else None
+    reach_ig = _sum(reach(r) for r in rows)
+    total_comments = _sum(comments(r) for r in rows)
+    view_text = lambda n: f"**{net_views[n]}**" if net_views[n] is not None else "indisponível"  # noqa: E731
     lines = []
     if mention:
         lines.append(f"@{mention}, o resumo da semana está pronto.\n")
     lines += [f"## Semana até {today.strftime('%d/%m/%Y')}", "",
               f"- **{len(rows)} posts** com números coletados",
-              f"- **{_fmt_time(watched)}** de tempo assistido somando as redes (o indicador principal)",
-              f"- Visualizações: **{net_views['facebook']}** no Facebook, **{net_views['instagram']}** no Instagram "
-              f"e **{net_views['youtube']}** no YouTube",
-              f"- **{reach_ig}** pessoas alcançadas no Instagram" if reach_ig else "- Alcance do Instagram: indisponível",
-              f"- **{sum(comments(r) for r in rows)}** comentários somando as três redes", ""]
+              f"- **{_fmt_time(watched)}** de tempo assistido medido, somando as redes ({len(measured)} posts com "
+              "tempo medido; o indicador principal)",
+              f"- Visualizações (cada rede conta de um jeito, não some): {view_text('facebook')} no Facebook, "
+              f"{view_text('instagram')} no Instagram e {view_text('youtube')} no YouTube",
+              f"- **{reach_ig}** pessoas alcançadas no Instagram" if reach_ig is not None
+              else "- Alcance do Instagram: indisponível",
+              f"- **{total_comments}** comentários somando as redes que informaram" if total_comments is not None
+              else "- Comentários: indisponível", ""]
 
     try:
         settings = config.load_settings()
@@ -292,12 +347,11 @@ def build(metrics: dict, today: date, mention: str = "") -> str | None:
     for r in rows:
         by_type.setdefault(r.get("type") or "?", []).append(r)
     lines += ["### Por tipo de post", "",
-              "| Tipo | Posts | Tempo assistido por post | Views por post | Comentários por post |", "|---|---|---|---|---|"]
+              "| Tipo | Posts | Tempo assistido por post | Views por post (por rede) | Comentários por post |",
+              "|---|---|---|---|---|"]
     for t, items in sorted(by_type.items(), key=lambda kv: _avg_watch(kv[1]) or -1, reverse=True):
-        vids = [r for r in items if watch_seconds(r) is not None]
-        per_view = round(sum(views(r) for r in vids) / len(vids), 1) if vids else "—"
-        lines.append(f"| {TYPE_NAME.get(t, t)} | {len(items)} | {_fmt_time(_avg_watch(items))} | {per_view} "
-                     f"| {round(sum(comments(r) for r in items) / len(items), 2)} |")
+        lines.append(f"| {TYPE_NAME.get(t, t)} | {len(items)} | {_fmt_time(_avg_watch(items))} "
+                     f"| {_views_text(_avg_views_by_net(items))} | {_fmt(_mean(comments(r) for r in items))} |")
 
     by_hour: dict[str, list[dict]] = {}
     for r in rows:
@@ -312,12 +366,12 @@ def build(metrics: dict, today: date, mention: str = "") -> str | None:
         if worst[0] != best[0]:
             lines.append(f"- Mais fraco: **{worst[0]}** ({_fmt_time(worst[1])} assistidos por post, {worst[2]} posts)")
 
-    top = sorted(rows, key=lambda r: watch_seconds(r) or 0, reverse=True)[:3]
+    top = sorted((r for r in rows if watch_seconds(r) is not None), key=watch_seconds, reverse=True)[:3]
     lines += ["", "### Os 3 vídeos mais assistidos", ""]
     for i, r in enumerate(top, start=1):
         links = " · ".join(f"[{k}]({u})" for k, u in (r.get("links") or {}).items())
         lines.append(f"{i}. **{r.get('title', r['id'])}** — {_fmt_time(watch_seconds(r))} assistidos, "
-                     f"{views(r)} views ({TYPE_NAME.get(r.get('type'), r.get('type'))}, {r.get('date')} "
+                     f"views {_views_text(views_by_net(r))} ({TYPE_NAME.get(r.get('type'), r.get('type'))}, {r.get('date')} "
                      f"{r.get('time')}) {links}")
 
     lines += retention_lines(rows)
@@ -325,7 +379,8 @@ def build(metrics: dict, today: date, mention: str = "") -> str | None:
     long_videos = [r for r in rows if r.get("type") == "compilation"]
     for r in long_videos:
         yt = _n((r.get("youtube") or {}).get("views"))
-        lines += ["", f"### Vídeo longo\n\n**{r.get('title')}**: {yt} visualizações até agora."]
+        what = f"{yt} visualizações até agora" if yt is not None else "visualizações ainda indisponíveis"
+        lines += ["", f"### Vídeo longo\n\n**{r.get('title')}**: {what}."]
     lines += hooks_text(hook_analysis(metrics, today))
     if settings:
         lines += _adapt_lines(metrics, today, settings)
@@ -342,7 +397,8 @@ def analyze(metrics: dict, today: date, days: int) -> dict:
     rows = _window(metrics, today, days)
     videos = [r for r in rows if watch_seconds(r) is not None]
     overall = _avg_watch(videos) or 0.0
-    total_views = sum(views(r) for r in videos)
+    # volume bruto (definições diferentes por rede): só para saber se já há dados, nunca comparado
+    total_views = _sum(views(r) for r in videos) or 0
     enough = total_views >= MIN_TOTAL_VIEWS and overall > 0
     formats = []
     by_type: dict[str, list[dict]] = {}
@@ -351,10 +407,10 @@ def analyze(metrics: dict, today: date, days: int) -> dict:
     for t, items in by_type.items():
         vids = [r for r in items if watch_seconds(r) is not None]
         watch = _avg_watch(vids)
-        index = round(watch / overall, 2) if watch is not None and overall else 0.0
+        index = round(watch / overall, 2) if watch is not None and overall else None
         fb_avg = [r["facebook"]["avg_watch_s"] for r in vids
-                  if isinstance((r.get("facebook") or {}).get("avg_watch_s"), (int, float))
-                  and _n(r["facebook"].get("views")) > 0]
+                  if _n((r.get("facebook") or {}).get("avg_watch_s")) is not None
+                  and (_n(r["facebook"].get("views")) or 0) > 0]
         if watch is None:
             verdict = "sem vídeo"
         elif not enough or len(vids) < MIN_POSTS_PER_TYPE:
@@ -365,13 +421,10 @@ def analyze(metrics: dict, today: date, days: int) -> dict:
             verdict = "concentrar"
         else:
             verdict = "manter"
-        net_views = {n: round(sum(_n((r.get(n) or {}).get("views")) for r in vids) / len(vids), 1)
-                     for n in NETS if any(isinstance((r.get(n) or {}).get("views"), (int, float)) for r in vids)}
         formats.append({"type": t, "posts": len(items), "watch": watch, "index": index, "verdict": verdict,
-                        "views": round(sum(views(r) for r in vids) / len(vids), 1) if vids else 0.0,
-                        "net_views": net_views,
+                        "net_views": _avg_views_by_net(items),
                         "fb_avg_watch": round(sum(fb_avg) / len(fb_avg), 1) if fb_avg else None,
-                        "comments": round(sum(comments(r) for r in items) / len(items), 2),
+                        "comments": _mean(comments(r) for r in items),
                         "engagement": _avg(items, social_engagement)})
     formats.sort(key=lambda f: (f["watch"] is not None, f["watch"] or 0), reverse=True)
     return {"days": days, "posts": len(rows), "views": total_views, "overall": overall,
@@ -390,19 +443,21 @@ def proposed_slots(slots: list[dict], result: dict) -> list[dict]:
 
 def analysis_text(result: dict, slots: list[dict]) -> str:
     lines = [f"## Análise de formatos (últimos {result['days']} dias)", "",
-             f"{result['posts']} posts com métricas, {result['views']} visualizações. Indicador: **tempo assistido "
-             f"por post** (visualizações × tempo médio, somando Facebook, Instagram e YouTube); média "
-             f"{_fmt_time(result['overall'])}.", "",
+             f"{result['posts']} posts com métricas, {result['views']} visualizações somando as redes (só volume: "
+             "cada rede conta de um jeito). Indicador: **tempo assistido medido por post** (total informado ou "
+             "visualizações × tempo médio da própria rede, somando as redes onde foi medido; sem estimativa entre "
+             f"redes); média {_fmt_time(result['overall'])}.", "",
              "| Formato | Posts | Tempo assistido por post | Vs. média | Views por post (FB / IG / YT) "
              "| Tempo médio no FB | Comentários por post | Veredito |",
              "|---|---|---|---|---|---|---|---|"]
     label = {"cortar": "✂️ cortar", "concentrar": "⭐ concentrar", "manter": "manter",
-             "insuficiente": "poucos dados", "sem vídeo": "imagem (fora da comparação)"}
+             "insuficiente": "poucos dados", "sem vídeo": "sem tempo assistido medido (fora da comparação)"}
     for f in result["formats"]:
         nv = " / ".join(str(f["net_views"].get(n, "—")) for n in NETS)
         fb = "—" if f["fb_avg_watch"] is None else f"{f['fb_avg_watch']} s"
+        idx = "—" if f["index"] is None else f"{f['index']}×"
         lines.append(f"| {TYPE_NAME.get(f['type'], f['type'])} | {f['posts']} | {_fmt_time(f['watch'])} "
-                     f"| {f['index']}× | {nv} | {fb} | {f['comments']} | {label[f['verdict']]} |")
+                     f"| {idx} | {nv} | {fb} | {_fmt(f['comments'])} | {label[f['verdict']]} |")
     measured = {f["type"] for f in result["formats"]}
     for t in dict.fromkeys(s["type"] for s in slots):
         if t not in measured:

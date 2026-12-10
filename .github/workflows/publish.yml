@@ -96,7 +96,14 @@ jobs:
           for attempt in 1 2 3 4 5; do
             git fetch -q origin "$GITHUB_REF_NAME"
             git reset -q --hard "origin/$GITHUB_REF_NAME"
-            if [ -s "$RUNNER_TEMP/metrics.json" ]; then cp "$RUNNER_TEMP/metrics.json" state/metrics.json; fi
+            if [ -s "$RUNNER_TEMP/metrics.json" ]; then
+              cp "$RUNNER_TEMP/metrics.json" state/metrics.json
+              # histórico permanente (state/metrics_history/, só acrescenta; a mesma coleta não duplica
+              # nas novas tentativas). Se falhar, o metrics.json sai assim mesmo e a coleta pode ser
+              # recuperada depois do Git com scripts/rebuild_metrics_history.py.
+              python -m app.metrics_history append state/metrics.json \
+                || echo "::warning::histórico de métricas não gravado nesta coleta"
+            fi
             # grade adaptativa: formato com alcance zero por 2 semanas cede 1 horário (app/adapt.py)
             python -m app.adapt --apply || echo "::warning::ajuste automático da grade falhou"
             git add state config
@@ -107,6 +114,34 @@ jobs:
           done
           echo "::warning::métricas não salvas depois de 5 tentativas"
           exit 1
+
+      # Crescimento das contas (Etapa 4, docs/CRESCIMENTO-CONTAS.md): seguidores do Facebook e do
+      # Instagram e inscritos do YouTube, 1 vez por dia (1ª execução depois das 06:00 de Brasília).
+      # Nas outras execuções do dia o "collect" vê no histórico que já coletou e não chama as APIs.
+      # Independente da publicação e das métricas dos posts: se falhar, só gera aviso.
+      - name: Coletar seguidores e inscritos (1x por dia)
+        continue-on-error: true
+        run: |
+          git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME" || true
+          rm -f "$RUNNER_TEMP/accounts.json"
+          python -m app.account_metrics collect --out "$RUNNER_TEMP/accounts.json" \
+            || { echo "::warning::coleta de seguidores falhou"; exit 0; }
+          if [ ! -s "$RUNNER_TEMP/accounts.json" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard "origin/$GITHUB_REF_NAME"
+            # só acrescenta; a mesma coleta não duplica nas novas tentativas (record_id)
+            python -m app.account_metrics append "$RUNNER_TEMP/accounts.json" \
+              || { echo "::warning::histórico de seguidores não gravado"; exit 0; }
+            git add state/account_metrics_history state/account_metrics.json
+            if git diff --cached --quiet; then echo "Nada para salvar."; exit 0; fi
+            git commit -q -m "seguidores $(date -u +'%F %H:%M')"
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then echo "Salvo."; exit 0; fi
+            sleep $((attempt * 3))
+          done
+          echo "::warning::seguidores não salvos depois de 5 tentativas"
 
       - name: Resumo semanal (segunda-feira; chega por e-mail)
         continue-on-error: true

@@ -8,9 +8,10 @@ semana não viu. Para não parecer repetido, ele volta em outro formato:
   Versículo do dia     → Complete o versículo
   Complete o versículo → Versículo do dia (com reflexão e carrossel)
 
-Engajamento = a mesma conta do resumo semanal (app/report.py): curtidas + 2×comentários
-+ 3×salvamentos e compartilhamentos, somando Instagram, Facebook e YouTube. Em empate,
-ganha o de maior alcance. O mesmo post nunca é reaproveitado duas vezes, e um repost
+Engajamento = a mesma conta do resumo semanal (app/report.py): média de interações por rede
+(curtidas + comentários, média entre as redes que informaram; sem pesos; não é taxa percentual;
+o post em mais redes não ganha só por isso). Post sem dado não concorre. Em empate, ganha o de
+maior alcance no Instagram. O mesmo post nunca é reaproveitado duas vezes, e um repost
 nunca vira repost de novo.
 
 Configuração em config/settings.json:
@@ -78,8 +79,9 @@ def ranked(metrics: dict, today: date, days: int) -> list[tuple[str, int, int]]:
         if row.get("type") not in CONVERT or row.get("repost_of"):
             continue
         score = report.engagement(row)
-        if score > 0:
-            out.append((pid, score, report.reach(row) or 0))
+        if score is not None and score > 0:  # sem dado não é zero, mas também não concorre
+            r = report.reach(row)
+            out.append((pid, score, -1 if r is None else r))
     return sorted(out, key=lambda x: (x[1], x[2], x[0]), reverse=True)
 
 
@@ -97,7 +99,7 @@ def pick(today: date, settings: dict, used: dict, rng: random.Random, log: list[
             continue
         converted = convert(original, rng)
         if not converted:
-            log.append(f"repost: {pid} ({score} de engajamento) não tem outro formato, tentando o próximo")
+            log.append(f"repost: {pid} ({score} interações médias por rede) não tem outro formato, tentando o próximo")
             continue
         kind, item = converted
         return original, kind, item

@@ -718,31 +718,37 @@ async function renderHistory(main) {
     h("p", { class: "muted" }, `${monthName(month)}: ${all.length} post(s) — ${counts}`));
 }
 
-// ---------- métricas (mesma conta do resumo semanal, app/report.py)
-// Indicador principal: TEMPO ASSISTIDO = visualizações × tempo médio, somando as redes.
-// No YouTube sem tempo médio, usa o tempo médio do mesmo vídeo no Facebook (estimativa).
-const num = (v) => (typeof v === "number" ? v : 0);
+// ---------- métricas (mesmas regras do resumo semanal, app/report.py; docs/METRICAS.md)
+// Indicador principal: TEMPO ASSISTIDO medido = total informado ou views × tempo médio da própria rede,
+// somando as redes onde foi medido. Sem estimativa entre redes (o YouTube não usa o tempo do Facebook).
+// Ausência (null, campo que não veio, sem permissão) nunca vira zero: o indicador fica null ("—").
+// Visualizações têm definições diferentes em cada rede: em "Todas as redes" aparecem por rede, sem somar.
+const num = (v) => (typeof v === "number" ? v : null);
+const sumNums = (vals) => { const v = vals.filter((x) => typeof x === "number"); return v.length ? v.reduce((a, b) => a + b, 0) : null; };
+const NET_SHORT_M = { facebook: "FB", instagram: "IG", youtube: "YT" };
 const MET_NETS = ["facebook", "instagram", "youtube"];
 const VIDEO_CHANGE = "2026-10-17"; // mudança dos vídeos (comparação antes × depois); metrics.compare_from muda
 let MET_NET = "all";
 
 const netsOf = (net) => (net === "all" ? MET_NETS : [net]);
-function watchOf(r, net = MET_NET) {
-  const fbAvg = r.facebook?.avg_watch_s;
-  let total = 0, seen = false;
-  for (const n of netsOf(net)) {
-    const d = r[n] || {};
-    if (typeof d.views !== "number") continue;
-    seen = true;
-    if (typeof d.watch_time_s === "number" && d.watch_time_s > 0) total += d.watch_time_s;
-    else if (typeof d.avg_watch_s === "number") total += d.views * d.avg_watch_s;
-    else if (typeof fbAvg === "number") total += d.views * fbAvg;
-  }
-  return seen ? Math.round(total * 10) / 10 : null;
+function netWatch(d) {
+  const total = num(d.watch_time_s), avgS = num(d.avg_watch_s), v = num(d.views);
+  if (total != null && total > 0) return total;
+  if (avgS != null && v != null) return v * avgS;
+  return total; // zero informado, ou null
 }
-const viewsOf = (r, net = MET_NET) => netsOf(net).reduce((a, n) => a + num(r[n]?.views), 0);
-const likesOf = (r, net = MET_NET) => netsOf(net).reduce((a, n) => a + num(r[n]?.likes), 0);
-const commentsOf = (r, net = MET_NET) => netsOf(net).reduce((a, n) => a + num(r[n]?.comments), 0);
+function watchOf(r, net = MET_NET) {
+  const total = sumNums(netsOf(net).map((n) => netWatch(r[n] || {})));
+  return total == null ? null : Math.round(total * 10) / 10;
+}
+// visualizações de UMA rede (null se não informou). Em "all" não soma redes: use viewsText.
+const viewsOf = (r, net = MET_NET) => (net === "all" ? null : num(r[net]?.views));
+const viewsByNet = (r) => Object.fromEntries(MET_NETS.map((n) => [n, num(r[n]?.views)]).filter(([, v]) => v != null));
+const viewsText = (byNet) => MET_NETS.filter((n) => typeof byNet[n] === "number").map((n) => `${NET_SHORT_M[n]} ${br(byNet[n])}`).join(" · ") || "—";
+const avgViewsByNet = (list) => Object.fromEntries(MET_NETS.map((n) => [n, avg(list, (r) => num(r[n]?.views))]).filter(([, v]) => typeof v === "number"));
+const viewsLabel = (r) => (MET_NET === "all" ? viewsText(viewsByNet(r)) : `${br(viewsOf(r) ?? "—")}`);
+const likesOf = (r, net = MET_NET) => sumNums(netsOf(net).map((n) => num(r[n]?.likes)));
+const commentsOf = (r, net = MET_NET) => sumNums(netsOf(net).map((n) => num(r[n]?.comments)));
 const hasNet = (r, net = MET_NET) => net === "all" || !!r[net];
 
 function fmtTime(s) {
@@ -763,11 +769,11 @@ function groupTable(title, rows, keyFn, label) {
   for (const r of rows) (groups[keyFn(r)] ||= []).push(r);
   const ig = MET_NET === "instagram" && rows.some((r) => typeof r.instagram?.reach === "number");
   const head = ["", "Posts", "Tempo assistido/post", "Views/post", MET_NET === "all" ? "Tempo médio FB" : "Tempo médio",
-    ig && "Alcance/post", "Curtidas/post", "Coment./post"].filter(Boolean);
+    ig && "Alcance IG/post", "Curtidas/post", "Coment./post"].filter(Boolean);
   const avgNet = MET_NET === "all" ? "facebook" : MET_NET;
   const body = Object.entries(groups).sort((a, b) => sortVal(avgWatch(b[1])) - sortVal(avgWatch(a[1]))).map(([k, list]) =>
     h("tr", {}, h("td", {}, label(k)), h("td", {}, list.length), h("td", {}, h("b", {}, fmtTime(avgWatch(list)))),
-      h("td", {}, br(avg(list, (r) => viewsOf(r)))),
+      h("td", {}, MET_NET === "all" ? viewsText(avgViewsByNet(list)) : br(avg(list, (r) => viewsOf(r)))),
       h("td", {}, secs(avg(list, (r) => r[avgNet]?.avg_watch_s))),
       ig && h("td", {}, br(avg(list, (r) => r.instagram?.reach))),
       h("td", {}, br(avg(list, (r) => likesOf(r)))), h("td", {}, br(avg(list, (r) => commentsOf(r))))));
@@ -789,10 +795,18 @@ function compareTable(rows) {
   const pct = (a, b) => (typeof a === "number" && typeof b === "number" && a > 0 ? Math.round(((b - a) / a) * 100) : null);
   const delta = (p) => (p == null ? "—" : h("b", { class: p >= 0 ? "ok-t" : "bad-t" }, `${p > 0 ? "+" : ""}${p}%`));
   const line = (label, b, a) => {
-    const wb = avgWatch(b), wa = avgWatch(a), vb = avg(b, (r) => viewsOf(r)), va = avg(a, (r) => viewsOf(r));
+    const wb = avgWatch(b), wa = avgWatch(a);
+    const viewCells = MET_NET === "all"
+      ? (() => { // por rede: cada rede conta visualizações de um jeito
+        const nb = avgViewsByNet(b), na = avgViewsByNet(a);
+        const nets = MET_NETS.filter((n) => typeof nb[n] === "number" || typeof na[n] === "number");
+        return [h("td", { class: "p" }, nets.map((n) => h("div", {}, `${NET_SHORT_M[n]} ${br(nb[n] ?? "—")} → `, h("b", {}, br(na[n] ?? "—"))))),
+          h("td", {}, nets.map((n) => h("div", {}, `${NET_SHORT_M[n]} `, delta(pct(nb[n], na[n])))))];
+      })()
+      : (() => { const vb = avg(b, (r) => viewsOf(r)), va = avg(a, (r) => viewsOf(r));
+        return [h("td", { class: "p" }, `${br(vb)} → `, h("b", {}, br(va))), h("td", {}, delta(pct(vb, va)))]; })();
     return h("tr", {}, h("td", {}, label), h("td", {}, `${b.length} → ${a.length}`),
-      h("td", { class: "p" }, `${fmtTime(wb)} → `, h("b", {}, fmtTime(wa))), h("td", {}, delta(pct(wb, wa))),
-      h("td", { class: "p" }, `${br(vb)} → `, h("b", {}, br(va))), h("td", {}, delta(pct(vb, va))));
+      h("td", { class: "p" }, `${fmtTime(wb)} → `, h("b", {}, fmtTime(wa))), h("td", {}, delta(pct(wb, wa))), ...viewCells);
   };
   const body = types.map((t) => [t, before.filter((r) => r.type === t), after.filter((r) => r.type === t)])
     .filter(([, b, a]) => b.length && a.length)
@@ -812,7 +826,8 @@ function retentionTable(rows) {
   const vids = rows.filter((r) => typeof r.facebook?.avg_watch_s === "number")
     .sort((a, b) => b.facebook.avg_watch_s - a.facebook.avg_watch_s);
   if (!vids.length) return null;
-  const pct = (r) => (r.facebook.views ? `${Math.round((num(r.facebook.complete_views) / r.facebook.views) * 100)}%` : "—");
+  const pct = (r) => (r.facebook.views && typeof r.facebook.complete_views === "number"
+    ? `${Math.round((r.facebook.complete_views / r.facebook.views) * 100)}%` : "—");
   const line = (r) => h("tr", {},
     h("td", {}, h("b", {}, secs(r.facebook.avg_watch_s))),
     h("td", {}, h("div", {}, r.title), h("div", { class: "muted" }, `${typeName(r.type)} · ${r.date?.split("-").reverse().join("/")} ${r.time || ""}`)),
@@ -853,9 +868,11 @@ function dailyChart(rows) {
   for (const r of rows) {
     if (!r.date) continue;
     const d = (byDay[r.date] ||= { w: 0, posts: 0 });
-    d.w += (watchOf(r) || 0) / 60; d.posts += 1;
+    const w = watchOf(r);
+    if (w == null) continue; // sem tempo medido: não entra como zero
+    d.w += w / 60; d.posts += 1;
   }
-  const days = Object.keys(byDay).sort().slice(-30);
+  const days = Object.keys(byDay).filter((d) => byDay[d].posts).sort().slice(-30);
   if (!days.length) return null;
   for (const d of days) byDay[d].w = Math.round(byDay[d].w * 10) / 10;
   const max = niceMax(Math.max(...days.map((d) => byDay[d].w)));
@@ -909,21 +926,98 @@ function hourChart(rows) {
 
 function downloadCsv(rows) {
   const cols = ["id", "date", "time", "type", "title", "hook", "repost_of"];
-  const fields = { facebook: ["views", "avg_watch_s", "watch_time_s", "likes", "comments", "shares"],
+  const fields = { facebook: ["views", "views_source", "views_3s", "avg_watch_s", "watch_time_s", "likes", "comments", "shares"],
     instagram: ["views", "reach", "likes", "comments", "saved", "shares"], youtube: ["views", "avg_watch_s", "likes", "comments"] };
-  const head = [...cols, "tempo_assistido_s", "views_total", ...Object.entries(fields).flatMap(([n, fs]) => fs.map((f) => `${n}_${f}`))];
+  // sem "views_total": visualizações de redes diferentes não são a mesma unidade (ver as colunas por rede)
+  const head = [...cols, "tempo_assistido_s", ...Object.entries(fields).flatMap(([n, fs]) => fs.map((f) => `${n}_${f}`))];
   // Excel em português: separador ";" e vírgula decimal
   const cell = (v) => {
     if (v == null) return "";
     const s = typeof v === "number" ? String(v).replace(".", ",") : String(v);
     return /[;"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   };
-  const lines = [head.join(";"), ...rows.map((r) => [...cols.map((c) => r[c]), watchOf(r, "all"), viewsOf(r, "all"),
+  const lines = [head.join(";"), ...rows.map((r) => [...cols.map((c) => r[c]), watchOf(r, "all"),
     ...Object.entries(fields).flatMap(([n, fs]) => fs.map((f) => r[n]?.[f]))].map(cell).join(";"))];
   const url = URL.createObjectURL(new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" }));
   const a = h("a", { href: url, download: `metricas-${dayOf()}.csv` });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 5000);
+}
+
+// ---------- crescimento das contas (Etapa 4): seguidores e inscritos, uma série por rede, sem soma
+// (lógica de texto em growth.js; histórico em state/account_metrics_history/, resumo em state/account_metrics.json)
+let ACCOUNTS = null;
+function svg(tag, attrs = {}, ...kids) {
+  const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, v);
+  for (const kid of kids.flat()) if (kid) el.append(kid);
+  return el;
+}
+// evolução de uma rede: eixo x proporcional às datas (lacunas aparecem como espaço e linha tracejada);
+// eixo y do menor ao maior valor observado (os rótulos mostram a escala; não começa em zero)
+function growthChart(card) {
+  const pts = card.series;
+  if (pts.length < 2) return h("p", { class: "muted small" }, pts.length ? "Gráfico a partir da 2ª observação." : "");
+  const W = 600, H = 120, L = 4, R = 4, T = 10, B = 10;
+  const t0 = Date.parse(pts[0].date), t1 = Date.parse(pts.at(-1).date);
+  const vs = pts.map((p) => p.value);
+  let lo = Math.min(...vs), hi = Math.max(...vs);
+  if (lo === hi) { lo -= 1; hi += 1; }
+  const x = (d) => L + ((Date.parse(d) - t0) / (t1 - t0)) * (W - L - R);
+  const y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+  const segs = [];
+  for (let i = 1; i < pts.length; i++) {
+    const gap = (Date.parse(pts[i].date) - Date.parse(pts[i - 1].date)) / 864e5 > 1;
+    segs.push(svg("line", { x1: x(pts[i - 1].date), y1: y(pts[i - 1].value), x2: x(pts[i].date), y2: y(pts[i].value),
+      stroke: "var(--series)", "stroke-width": 2, "stroke-dasharray": gap ? "4 4" : null, "vector-effect": "non-scaling-stroke" }));
+  }
+  const box = h("div", { class: "ch-box gr-box" });
+  const tip = chartTip(box);
+  const dots = pts.map((p) => {
+    const c = h("span", { class: pts.length > 20 ? "gr-dot sm" : "gr-dot", tabindex: "0", style: `left:${(x(p.date) / W) * 100}%;top:${(y(p.value) / H) * 100}%`,
+      "aria-label": `${ddmm(p.date)}: ${growthFmt(p.value)}` });
+    const show = () => tip.show(c, [h("b", {}, p.date.split("-").reverse().join("/")),
+      h("div", {}, `${card.label}: ${p.precision === "rounded_down_3_significant_figures" ? "≈ " : ""}${growthFmt(p.value)}`)]);
+    c.addEventListener("pointerenter", show); c.addEventListener("focus", show);
+    c.addEventListener("pointerleave", tip.hide); c.addEventListener("blur", tip.hide);
+    return c;
+  });
+  box.prepend(svg("svg", { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none", class: "gr-svg", role: "img",
+    "aria-label": `${card.name}: ${card.label.toLowerCase()} de ${ddmm(pts[0].date)} a ${ddmm(pts.at(-1).date)}` }, segs), ...dots);
+  return h("div", {}, box, h("div", { class: "ch-axis gr-axis" },
+    h("span", {}, ddmm(pts[0].date)), h("span", {}, `${growthFmt(Math.min(...vs))} – ${growthFmt(Math.max(...vs))}`), h("span", {}, ddmm(pts.at(-1).date))));
+}
+function growthCard(card) {
+  const when = card.updated ? new Date(card.updated).toLocaleString("pt-BR", { timeZone: TZ(), dateStyle: "short", timeStyle: "short" }) : "";
+  const head = h("div", { class: "gr-head" }, h("b", {}, card.name), h("span", { class: "muted" }, card.label));
+  if (card.state !== "ok") {
+    return h("div", { class: "gr-card" }, head, h("div", { class: "gr-n muted" }, "—"),
+      h("p", { class: "muted small" }, card.message), card.detail ? h("p", { class: "muted small" }, card.detail) : null,
+      when ? h("p", { class: "muted small" }, `Tentativa: ${when}`) : null);
+  }
+  const line = (lbl, c) => h("div", { class: "gr-ch" }, h("span", { class: "muted" }, lbl),
+    h("b", { class: c.delta < 0 ? "neg" : "" }, c.text), c.note ? h("small", { class: "muted" }, c.note) : null);
+  return h("div", { class: "gr-card" }, head, h("div", { class: "gr-n" }, card.value),
+    line("7 dias", card.c7), line("30 dias", card.c30),
+    h("p", { class: "muted small" }, `Atualizado: ${when}`),
+    card.warning ? h("p", { class: "alert warn small" }, card.warning) : null,
+    card.hidden ? h("p", { class: "muted small" }, card.hidden) : null,
+    card.stale ? h("p", { class: "muted small" }, card.stale) : null,
+    growthChart(card));
+}
+async function accountsSection() {
+  const box = h("div", { class: "card" }, h("div", { class: "sec" }, h("h3", {}, "Crescimento das contas"), h("p", { class: "muted" }, "Carregando…")));
+  (async () => {
+    let view;
+    try { ACCOUNTS = (await api("/api/accounts")).summary; view = growthView(ACCOUNTS); }
+    catch (e) { box.firstChild.replaceChildren(h("h3", {}, "Crescimento das contas"), h("div", { class: "alert bad" }, e.message)); return; }
+    box.firstChild.replaceChildren(h("h3", {}, "Crescimento das contas"),
+      view.empty ? h("p", { class: "empty" }, "Aguardando primeiras observações.") : h("div", { class: "gr-grid" }, view.cards.map(growthCard)),
+      h("p", { class: "muted small" }, "Coleta diária (1ª execução depois das 06:00). Cada rede é medida à parte: os números não são somados. "
+        + "Variação = diferença líquida entre duas contagens (não é quantas pessoas entraram ou saíram)."
+        + (view.since ? ` Histórico desde ${ddmm(view.since)}/${view.since.slice(0, 4)}.` : "")));
+  })();
+  return box;
 }
 
 let METRICS = null;
@@ -934,6 +1028,7 @@ async function renderMetrics(main) {
   } }, "↻ Atualizar métricas");
   const csv = h("button", { class: "btn small", onclick: () => downloadCsv(Object.entries(METRICS?.posts || {}).map(([id, r]) => ({ id, ...r }))) }, "⬇ Baixar CSV");
   main.append(h("div", { class: "row", style: "margin-bottom:12px" }, refresh, csv));
+  main.append(await accountsSection());
   let data;
   try { data = METRICS = await api("/api/metrics"); } catch (e) { main.append(h("div", { class: "alert bad" }, e.message)); return; }
   if (TAB !== "metricas") return;
@@ -949,15 +1044,18 @@ async function renderMetrics(main) {
   const rows = all.filter((r) => hasNet(r));
   const when = data.updated_at ? new Date(data.updated_at).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" }) : "";
   const total = rows.reduce((a, r) => a + (watchOf(r) || 0), 0);
-  main.append(h("p", { class: "muted" }, `${rows.length} posts dos últimos 60 dias · ${fmtTime(total)} assistidos · ${rows.reduce((a, r) => a + viewsOf(r), 0)} views · atualizado em ${when}. `,
-    "Indicador: tempo assistido (views × tempo médio), a mesma conta do resumo semanal. No YouTube sem tempo médio, usa o do Facebook."));
+  const totalViews = MET_NET === "all"
+    ? viewsText(Object.fromEntries(MET_NETS.map((n) => [n, sumNums(rows.map((r) => num(r[n]?.views)))]).filter(([, v]) => v != null)))
+    : br(sumNums(rows.map((r) => viewsOf(r))) ?? "—");
+  main.append(h("p", { class: "muted" }, `${rows.length} posts dos últimos 60 dias · ${fmtTime(total)} assistidos · views ${totalViews} · atualizado em ${when}. `,
+    "Indicador: tempo assistido medido (views × tempo médio da própria rede), a mesma conta do resumo semanal. Sem estimativa entre redes; número que a rede não informou aparece como —, não como 0."));
   for (const n of data.notes || []) main.append(h("div", { class: "alert warn" }, n));
   if (!rows.length) { main.append(h("div", { class: "empty" }, "Nenhum post com números desta rede ainda.")); return; }
   main.append(dailyChart(rows) || "", hourChart(rows) || "", compareTable(rows));
-  const top = rows.filter((r) => watchOf(r) != null).sort((a, b) => watchOf(b) - watchOf(a) || viewsOf(b) - viewsOf(a)).slice(0, 10);
+  const top = rows.filter((r) => watchOf(r) != null).sort((a, b) => watchOf(b) - watchOf(a)).slice(0, 10);
   main.append(h("div", { class: "card" }, h("div", { class: "sec" }, h("h3", {}, "Top 10 por tempo assistido"),
     top.length ? h("table", {}, h("tbody", {}, top.map((r) => h("tr", {},
-      h("td", { class: "p" }, h("b", {}, fmtTime(watchOf(r))), h("div", { class: "muted" }, `${viewsOf(r)} views`)),
+      h("td", { class: "p" }, h("b", {}, fmtTime(watchOf(r))), h("div", { class: "muted" }, `views ${viewsLabel(r)}`)),
       h("td", {}, h("div", {}, r.title), h("div", { class: "muted" }, `${typeName(r.type)} · ${r.date?.split("-").reverse().join("/")} ${r.time}`)),
       h("td", { class: "p" }, Object.entries(r.links || {}).map(([k, u]) => h("a", { href: u, target: "_blank", rel: "noopener", style: "margin-right:6px" }, NET_SHORT[k] || k.slice(0, 2).toUpperCase())))))))
       : h("p", { class: "muted" }, "Sem vídeos com visualizações ainda."))));
