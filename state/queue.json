@@ -1,3 +1,990 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-10-10-truefalse",
+   "date": "2026-12-10",
+   "slot": 10,
+   "time": "21:30",
+   "publish_at": "2026-12-10T21:20",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-10T08:25:49+00:00",
+   "source": "bank",
+   "bank_id": "q088",
+   "model": null,
+   "content": {
+    "ref": "Atos 18:2-3",
+    "ref_label": "Atos 18:2-3",
+    "question": "Qual era o ofício de Paulo, Áquila e Priscila?",
+    "shown": "Pescadores",
+    "is_true": false,
+    "correct": "Fabricantes de tendas",
+    "evidence": "eram fabricantes de tendas",
+    "passage": "Ele encontrou um certo judeu chamado Áquila, natural do Ponto, que havia chegado recentemente da Itália com sua esposa Priscila, porque Cláudio havia ordenado que todos os judeus partissem de Roma. Ele foi até eles, e, como tinha o mesmo ofício, ficou morando e trabalhando com eles, pois eram fabricantes de tendas.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQual era o ofício de Paulo, Áquila e Priscila?\nResposta: Pescadores\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #palavradedeus #cristao #deus #conhecimentobiblico #perguntasbiblicas #desafiobiblico #evangelico #jesus #fe #gospel",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQual era o ofício de Paulo, Áquila e Priscila?\nResposta: Pescadores\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #palavradedeus",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #cristao #jesus",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #fe #biblia #jesus",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nQual era o ofício de Paulo, Áquila e Priscila?\nResposta: Pescadores\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Qual era o ofício de Paulo, Áquila e Priscila? #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQual era o ofício de Paulo, Áquila e Priscila?\nResposta: Pescadores\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #evangelico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "atos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.65,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-10-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-9-quiz",
+   "date": "2026-12-10",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-10T20:08",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-10T08:25:24+00:00",
+   "source": "bank",
+   "bank_id": "q966",
+   "model": null,
+   "content": {
+    "ref": "Gênesis 24:65",
+    "ref_label": "Gênesis 24:65",
+    "question": "Com o que Rebeca se cobriu ao saber que o homem no campo era Isaque?",
+    "options": [
+     "Véu",
+     "Manto",
+     "Lençol",
+     "Xale"
+    ],
+    "answer": 0,
+    "evidence": "Ela pegou o seu véu e se cobriu",
+    "passage": "Ela disse ao servo: “Quem é o homem que vem caminhando pelo campo ao nosso encontro?” O servo disse: “É o meu senhor.” Ela pegou o seu véu e se cobriu.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nCom o que Rebeca se cobriu ao saber que o homem no campo era Isaque?\n\nA) Véu\nB) Manto\nC) Lençol\nD) Xale\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #palavradedeus #jesus #desafio #fe #evangelico #cristao #deus #conhecimentobiblico #perguntasbiblicas",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nCom o que Rebeca se cobriu ao saber que o homem no campo era Isaque?\n\nA) Véu\nB) Manto\nC) Lençol\nD) Xale\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #conhecimentobiblico",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #evangelico #deus #perguntasbiblicas",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #desafio #palavradedeus",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nCom o que Rebeca se cobriu ao saber que o homem no campo era Isaque?\n\nA) Véu\nB) Manto\nC) Lençol\nD) Xale\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Com o que Rebeca se cobriu ao saber que o homem no campo era Isaque? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nCom o que Rebeca se cobriu ao saber que o homem no campo era Isaque?\n\nA) Véu\nB) Manto\nC) Lençol\nD) Xale\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #conhecimentobiblico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "gênesis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.51,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-9-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-8-truefalse",
+   "date": "2026-12-10",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-10T18:40",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-10T08:24:57+00:00",
+   "source": "bank",
+   "bank_id": "q662",
+   "model": null,
+   "content": {
+    "ref": "Zacarias 1:8",
+    "ref_label": "Zacarias 1:8",
+    "question": "De que cor era o cavalo do homem que Zacarias viu entre as murtas?",
+    "shown": "Preto",
+    "is_true": false,
+    "correct": "Vermelho",
+    "evidence": "montado em um cavalo vermelho",
+    "passage": "“Tive uma visão de noite, e eis que um homem montado em um cavalo vermelho, e ele estava parado entre as murtas que havia num vale; e atrás dele havia cavalos vermelhos, marrons e brancos.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nDe que cor era o cavalo do homem que Zacarias viu entre as murtas?\nResposta: Preto\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #cristao #evangelico #gospel #biblia #conhecimentobiblico #palavradedeus #perguntasbiblicas #jesus #deus #fe",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nDe que cor era o cavalo do homem que Zacarias viu entre as murtas?\nResposta: Preto\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #deus",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #jesus #conhecimentobiblico #deus",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #biblia #conhecimentobiblico #cristao",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nDe que cor era o cavalo do homem que Zacarias viu entre as murtas?\nResposta: Preto\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nDe que cor era o cavalo do homem que Zacarias viu entre as murtas?\nResposta: Preto\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #deus",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "zacarias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.33,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-7-quiz",
+   "date": "2026-12-10",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-10T17:01",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-10T08:24:31+00:00",
+   "source": "bank",
+   "bank_id": "q734",
+   "model": null,
+   "content": {
+    "ref": "2 Samuel 18:14",
+    "ref_label": "2 Samuel 18:14",
+    "question": "Quantos dardos Joabe cravou no coração de Absalão?",
+    "options": [
+     "Um dardo",
+     "Dois dardos",
+     "Três dardos",
+     "Sete dardos"
+    ],
+    "answer": 2,
+    "evidence": "pegou três dardos em sua mão",
+    "passage": "Então Joabe disse: “Não vou ficar esperando assim com você.” Ele pegou três dardos em sua mão e os cravou no coração de Absalão enquanto ele ainda estava vivo no meio do carvalho.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQuantos dardos Joabe cravou no coração de Absalão?\n\nA) Um dardo\nB) Dois dardos\nC) Três dardos\nD) Sete dardos\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #biblia #conhecimentobiblico #jesus #desafio #perguntasbiblicas #teste #fe #evangelico #palavradedeus",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQuantos dardos Joabe cravou no coração de Absalão?\n\nA) Um dardo\nB) Dois dardos\nC) Três dardos\nD) Sete dardos\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #evangelico #gospel",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #cristao #jesus #teste",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #desafio #perguntasbiblicas",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nQuantos dardos Joabe cravou no coração de Absalão?\n\nA) Um dardo\nB) Dois dardos\nC) Três dardos\nD) Sete dardos\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Quantos dardos Joabe cravou no coração de Absalão? #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQuantos dardos Joabe cravou no coração de Absalão?\n\nA) Um dardo\nB) Dois dardos\nC) Três dardos\nD) Sete dardos\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #teste",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 samuel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.74,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-7-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-6-truefalse",
+   "date": "2026-12-10",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-10T15:08",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-10T08:24:03+00:00",
+   "source": "bank",
+   "bank_id": "q1062",
+   "model": null,
+   "content": {
+    "ref": "Daniel 6:28",
+    "ref_label": "Daniel 6:28",
+    "question": "Além do reinado de Dario, no reinado de quem Daniel prosperou?",
+    "shown": "Belsazar",
+    "is_true": false,
+    "correct": "Ciro, o persa",
+    "evidence": "no reinado de Ciro, o persa",
+    "passage": "Assim, este Daniel prosperou no reinado de Dario e no reinado de Ciro, o persa.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nAlém do reinado de Dario, no reinado de quem Daniel prosperou?\nResposta: Belsazar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #evangelico #gospel #fe #cristao #perguntasbiblicas #deus #jesus #biblia #palavradedeus #conhecimentobiblico",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nAlém do reinado de Dario, no reinado de quem Daniel prosperou?\nResposta: Belsazar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #gospel #deus",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #deus #palavradedeus #conhecimentobiblico",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #conhecimentobiblico #biblia",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nAlém do reinado de Dario, no reinado de quem Daniel prosperou?\nResposta: Belsazar\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nAlém do reinado de Dario, no reinado de quem Daniel prosperou?\nResposta: Belsazar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #conhecimentobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "daniel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.28,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-5-quiz",
+   "date": "2026-12-10",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-10T13:21",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-10T08:23:37+00:00",
+   "source": "bank",
+   "bank_id": "q026",
+   "model": null,
+   "content": {
+    "ref": "Atos 9:3",
+    "ref_label": "Atos 9:3",
+    "question": "Saulo estava se aproximando de qual cidade quando uma luz do céu brilhou ao seu redor?",
+    "options": [
+     "Antioquia",
+     "Damasco",
+     "Roma",
+     "Corinto"
+    ],
+    "answer": 1,
+    "evidence": "se aproximava de Damasco",
+    "passage": "Em sua viagem, quando se aproximava de Damasco, de repente uma luz do céu brilhou ao seu redor.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nSaulo estava se aproximando de qual cidade quando uma luz do céu brilhou ao seu redor?\n\nA) Antioquia\nB) Damasco\nC) Roma\nD) Corinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #gospel #teste #conhecimentobiblico #palavradedeus #desafio #jesus #perguntasbiblicas #deus #evangelico",
+    "facebook": "Desafio bíblico do dia 🤔\n\nSaulo estava se aproximando de qual cidade quando uma luz do céu brilhou ao seu redor?\n\nA) Antioquia\nB) Damasco\nC) Roma\nD) Corinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #cristao",
+    "tiktok": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #jesus #deus",
+    "kwai": "Desafio bíblico do dia 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #palavradedeus #evangelico",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nSaulo estava se aproximando de qual cidade quando uma luz do céu brilhou ao seu redor?\n\nA) Antioquia\nB) Damasco\nC) Roma\nD) Corinto\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico (nível fácil): você acerta essa? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nSaulo estava se aproximando de qual cidade quando uma luz do céu brilhou ao seu redor?\n\nA) Antioquia\nB) Damasco\nC) Roma\nD) Corinto\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #deus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "atos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-5-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-4-quiz",
+   "date": "2026-12-10",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-10T11:58",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-10T08:23:06+00:00",
+   "source": "bank",
+   "bank_id": "q1178",
+   "model": null,
+   "content": {
+    "ref": "Romanos 16:23",
+    "ref_label": "Romanos 16:23",
+    "question": "Qual era a função de Erasto, que manda saudações aos romanos?",
+    "options": [
+     "Chefe da sinagoga",
+     "Juiz da cidade",
+     "Médico",
+     "Tesoureiro da cidade"
+    ],
+    "answer": 3,
+    "evidence": "Erasto, o tesoureiro da cidade",
+    "passage": "Gaio, que me hospeda e também recebe toda a igreja, saúda vocês. Erasto, o tesoureiro da cidade, saúda vocês, assim como Quarto, o irmão.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #desafio #deus #fe #gospel #evangelico #palavradedeus #biblia #teste #perguntasbiblicas",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #evangelico #fe",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #gospel #fe",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #biblia #teste",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual era a função de Erasto, que manda saudações aos romanos? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual era a função de Erasto, que manda saudações aos romanos?\n\nA) Chefe da sinagoga\nB) Juiz da cidade\nC) Médico\nD) Tesoureiro da cidade\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #teste",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "romanos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-4-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-3-truefalse",
+   "date": "2026-12-10",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-10T10:02",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-10T08:22:35+00:00",
+   "source": "bank",
+   "bank_id": "q1251",
+   "model": null,
+   "content": {
+    "ref": "Lucas 2:10",
+    "ref_label": "Lucas 2:10",
+    "question": "O que o anjo disse aos pastores para não terem?",
+    "shown": "Medo",
+    "is_true": true,
+    "correct": "Medo",
+    "evidence": "Não tenham medo",
+    "passage": "O anjo lhes disse: “Não tenham medo, pois eis que lhes trago uma boa notícia de grande alegria, que será para todo o povo.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nO que o anjo disse aos pastores para não terem?\nResposta: Medo\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#natal #verdadeirooufalso #quizbiblico #gospel #palavradedeus #desafiobiblico #deus #biblia #perguntasbiblicas #fe #cristao #evangelico",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nO que o anjo disse aos pastores para não terem?\nResposta: Medo\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#natal #verdadeirooufalso #quizbiblico #biblia",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#natal #verdadeirooufalso #quizbiblico #palavradedeus #biblia",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#natal #verdadeirooufalso #quizbiblico #perguntasbiblicas #fe",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nO que o anjo disse aos pastores para não terem?\nResposta: Medo\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? O que o anjo disse aos pastores para não terem? #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nO que o anjo disse aos pastores para não terem?\nResposta: Medo\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #natal #verdadeirooufalso #quizbiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "natal",
+      "lucas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-2-quiz",
+   "date": "2026-12-10",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-10T07:59",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-10T08:22:12+00:00",
+   "source": "bank",
+   "bank_id": "q340",
+   "model": null,
+   "content": {
+    "ref": "Êxodo 40:34",
+    "ref_label": "Êxodo 40:34",
+    "question": "O que cobriu a Tenda do Encontro quando a glória do SENHOR encheu o tabernáculo?",
+    "options": [
+     "Fumaça",
+     "Fogo",
+     "Uma nuvem",
+     "Escuridão"
+    ],
+    "answer": 2,
+    "evidence": "a nuvem cobriu a Tenda do Encontro",
+    "passage": "Então a nuvem cobriu a Tenda do Encontro, e a glória do SENHOR encheu o tabernáculo.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nO que cobriu a Tenda do Encontro quando a glória do SENHOR encheu o tabernáculo?\n\nA) Fumaça\nB) Fogo\nC) Uma nuvem\nD) Escuridão\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #cristao #perguntasbiblicas #jesus #palavradedeus #deus #conhecimentobiblico #teste #fe #evangelico",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nO que cobriu a Tenda do Encontro quando a glória do SENHOR encheu o tabernáculo?\n\nA) Fumaça\nB) Fogo\nC) Uma nuvem\nD) Escuridão\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #perguntasbiblicas",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #cristao #perguntasbiblicas",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #gospel #evangelico",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nO que cobriu a Tenda do Encontro quando a glória do SENHOR encheu o tabernáculo?\n\nA) Fumaça\nB) Fogo\nC) Uma nuvem\nD) Escuridão\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico (nível médio): você acerta essa? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nO que cobriu a Tenda do Encontro quando a glória do SENHOR encheu o tabernáculo?\n\nA) Fumaça\nB) Fogo\nC) Uma nuvem\nD) Escuridão\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #fe",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "êxodo"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.51,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-2-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-10-1-verse",
+   "date": "2026-12-10",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-10T06:29",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-10T08:21:41+00:00",
+   "source": "bank",
+   "bank_id": "v512",
+   "model": null,
+   "content": {
+    "ref": "Isaías 51:12",
+    "ref_label": "Isaías 51:12",
+    "verse_text": "Eu, eu mesmo, sou aquele que consola você. Quem é você, para que tenha medo do homem que morrerá, e do filho do homem, que será feito como a relva?",
+    "on_screen": "É Deus mesmo quem consola você.",
+    "reflection": "Deus fala ao seu povo aflito e lembra que Ele é maior do que qualquer ameaça humana. Não se deixe dominar pelo medo das pessoas; receba hoje o consolo do Senhor.",
+    "theme": "consolo",
+    "mood": "reflexao",
+    "tags": [
+     "consolo",
+     "medo"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de consolo: Isaías 51:12\n“Eu, eu mesmo, sou aquele que consola você. Quem é você, para que tenha medo do homem que morrerá, e do filho do homem, que será feito como a relva?” (Isaías 51:12)\n\nMesmo quando as ameaças parecem enormes, o Senhor nos lembra que Ele é quem nos consola. Não deixe que o medo das opiniões ou das ações humanas roube sua paz. Entregue seu coração ao consolo divino e sinta a segurança que só Ele pode dar. Salve este lembrete e compartilhe com quem precisa de coragem hoje 🙏✨\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeconsolo #consolo #medo #versiculododia #versiculo #biblia #cristao #deus #devocional #palavradedeus #gospel #esperanca",
+    "facebook": "Versículo de consolo: Isaías 51:12\n“Eu, eu mesmo, sou aquele que consola você. Quem é você, para que tenha medo do homem que morrerá, e do filho do homem, que será feito como a relva?” (Isaías 51:12)\n\nMesmo quando as ameaças parecem enormes, o Senhor nos lembra que Ele é quem nos consola. Não deixe que o medo das opiniões ou das ações humanas roube sua paz. Entregue seu coração ao consolo divino e sinta a segurança que só Ele pode dar. Salve este lembrete e compartilhe com quem precisa de coragem hoje 🙏✨\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeconsolo #consolo #medo #versiculododia",
+    "tiktok": "Versículo de consolo\nDeus te consola; não tema o homem. Compartilhe essa paz 🙏\n#versiculodeconsolo #consolo #medo #versiculododia #versiculo",
+    "kwai": "Versículo de consolo\nDeus te consola; não tema o homem. Compartilhe essa paz 🙏\n#versiculodeconsolo #consolo #medo #versiculododia #versiculo",
+    "whatsapp": "“Eu, eu mesmo, sou aquele que consola você. Quem é você, para que tenha medo do homem que morrerá, e do filho do homem, que será feito como a relva?” (Isaías 51:12)\n\nMesmo quando as ameaças parecem enormes, o Senhor nos lembra que Ele é quem nos consola. Não deixe que o medo das opiniões ou das ações humanas roube sua paz. Entregue seu coração ao consolo divino e sinta a segurança que só Ele pode dar. Salve este lembrete e compartilhe com quem precisa de coragem hoje 🙏✨\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de consolo: Isaías 51:12 🙏 #shorts",
+     "description": "Versículo de consolo: Isaías 51:12\n“Eu, eu mesmo, sou aquele que consola você. Quem é você, para que tenha medo do homem que morrerá, e do filho do homem, que será feito como a relva?” (Isaías 51:12)\n\nMesmo quando as ameaças parecem enormes, o Senhor nos lembra que Ele é quem nos consola. Não deixe que o medo das opiniões ou das ações humanas roube sua paz. Entregue seu coração ao consolo divino e sinta a segurança que só Ele pode dar. Salve este lembrete e compartilhe com quem precisa de coragem hoje 🙏✨\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculodeconsolo #consolo #medo",
+     "tags": [
+      "versículo de consolo",
+      "versículos de consolo",
+      "consolo",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "medo",
+      "isaías"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-reflexao-2",
+    "title": "Lugar de Descanso",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Ressuscita-me",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Porque Ele Vive (hino)",
+     "artist": "Harpa Cristã / vários intérpretes"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 21.28,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-10/2026-12-10-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "verse: Groq tentativa 1 descartada: conteúdo repetido",
+    "verse: Groq tentativa 2 descartada: conteúdo repetido"
+   ],
+   "error": null
+  }
+ ]
 }
