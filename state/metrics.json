@@ -1,9 +1,26 @@
 {
- "updated_at": "2026-12-09T23:16:15+00:00",
+ "updated_at": "2026-12-10T00:46:14+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-09-10-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-09",
+   "time": "21:30",
+   "title": "O que os doentes esperavam que os cobrisse quando Pedro passasse?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1480344187618651"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0
+   }
+  },
   "2026-12-09-9-quiz": {
    "type": "quiz",
    "date": "2026-12-09",
@@ -18,23 +35,23 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 19,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "avg_watch_s": 5.0,
+    "watch_time_s": 54.5
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 2,
+    "avg_watch_s": 0.8,
+    "watch_time_s": 0.8
    },
    "youtube": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
    }
@@ -52,13 +69,13 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 1,
-    "avg_watch_s": 0.9,
-    "watch_time_s": 0.9
+    "views": 3,
+    "avg_watch_s": 9.1,
+    "watch_time_s": 18.2
    },
    "youtube": {
-    "views": 0,
-    "likes": 0,
+    "views": 115,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -72,11 +89,11 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/928672740255801"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
+    "views": 87,
+    "avg_watch_s": 2.4,
+    "watch_time_s": 12.0
    }
   },
   "2026-12-09-6-truefalse": {
@@ -93,13 +110,13 @@
    "instagram": {
     "likes": 2,
     "comments": 0,
-    "reach": 30,
+    "reach": 59,
     "saved": 0,
     "shares": 0,
-    "views": 52,
+    "views": 79,
     "total_interactions": 2,
-    "avg_watch_s": 3.7,
-    "watch_time_s": 112.4
+    "avg_watch_s": 4.1,
+    "watch_time_s": 240.8
    },
    "facebook": {
     "likes": 1,
@@ -109,7 +126,7 @@
     "watch_time_s": 1383.1
    },
    "youtube": {
-    "views": 139,
+    "views": 160,
     "likes": 2,
     "comments": 0
    }
@@ -143,15 +160,15 @@
     "facebook": "https://www.facebook.com/1405324152662027/videos/1471715664493882"
    },
    "instagram": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "reach": 6,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
-    "views": 8,
-    "total_interactions": 0,
-    "avg_watch_s": 4.2,
-    "watch_time_s": 25.2
+    "views": 17,
+    "total_interactions": 1,
+    "avg_watch_s": 4.3,
+    "watch_time_s": 51.2
    },
    "facebook": {
     "likes": 1,
@@ -161,7 +178,7 @@
     "watch_time_s": 954.1
    },
    "youtube": {
-    "views": 54,
+    "views": 55,
     "likes": 0,
     "comments": 0
    }
@@ -196,12 +213,12 @@
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 299,
+    "views": 300,
     "avg_watch_s": 5.0,
-    "watch_time_s": 1135.0
+    "watch_time_s": 1141.4
    },
    "youtube": {
-    "views": 47,
+    "views": 49,
     "likes": 2,
     "comments": 0
    }
@@ -256,12 +273,12 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 12,
+    "views": 15,
     "avg_watch_s": 10.3,
-    "watch_time_s": 82.1
+    "watch_time_s": 103.2
    },
    "youtube": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0
    }
@@ -337,7 +354,7 @@
    },
    "youtube": {
     "views": 100,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
    }
   },
@@ -483,9 +500,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 11,
+    "views": 12,
     "avg_watch_s": 3.8,
-    "watch_time_s": 37.7
+    "watch_time_s": 41.8
    },
    "youtube": {
     "views": 89,
@@ -558,9 +575,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 19,
-    "avg_watch_s": 7.1,
-    "watch_time_s": 85.6
+    "views": 21,
+    "avg_watch_s": 7.8,
+    "watch_time_s": 102.0
    },
    "youtube": {
     "views": 130,
@@ -650,7 +667,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 320,
+    "views": 321,
     "avg_watch_s": 4.6,
     "watch_time_s": 1087.8
    },
@@ -837,9 +854,9 @@
    "facebook": {
     "likes": 5,
     "comments": 2,
-    "views": 337,
+    "views": 338,
     "avg_watch_s": 7.0,
-    "watch_time_s": 1693.4
+    "watch_time_s": 1699.2
    },
    "youtube": {
     "views": 137,
@@ -1572,7 +1589,7 @@
     "watch_time_s": 900.6
    },
    "youtube": {
-    "views": 55,
+    "views": 56,
     "likes": 1,
     "comments": 0
    }
@@ -1672,9 +1689,9 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 249,
+    "views": 252,
     "avg_watch_s": 4.7,
-    "watch_time_s": 908.2
+    "watch_time_s": 923.6
    }
   },
   "2026-12-02-6-truefalse": {
@@ -1929,9 +1946,9 @@
    "facebook": {
     "likes": 0,
     "comments": 1,
-    "views": 354,
+    "views": 357,
     "avg_watch_s": 5.6,
-    "watch_time_s": 1472.2
+    "watch_time_s": 1492.3
    },
    "youtube": {
     "views": 109,
@@ -2846,9 +2863,9 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 295,
+    "views": 298,
     "avg_watch_s": 4.3,
-    "watch_time_s": 982.7
+    "watch_time_s": 1001.1
    },
    "youtube": {
     "views": 102,
@@ -4955,7 +4972,7 @@
     "watch_time_s": 1036.7
    },
    "youtube": {
-    "views": 187,
+    "views": 188,
     "likes": 1,
     "comments": 0
    }
@@ -6303,9 +6320,9 @@
    "facebook": {
     "likes": 9,
     "comments": 0,
-    "views": 1488,
+    "views": 1489,
     "avg_watch_s": 5.0,
-    "watch_time_s": 5547.1
+    "watch_time_s": 5550.5
    }
   },
   "2026-11-12-2-quiz": {
@@ -13993,347 +14010,6 @@
     "likes": 0,
     "comments": 0,
     "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   }
-  },
-  "2026-10-10-7-curiosity-v3": {
-   "type": "curiosity",
-   "date": "2026-10-10",
-   "time": "21:00",
-   "title": "As 300 raposas",
-   "hook": "Curiosidade bíblica que pouca gente conhece",
-   "links": {
-    "instagram": "https://www.instagram.com/p/DeVUm-Wl8lU/",
-    "facebook": "https://www.facebook.com/1405324152662027_122094863643513774"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   }
-  },
-  "2026-10-10-6-quiz": {
-   "type": "quiz",
-   "date": "2026-10-10",
-   "time": "19:00",
-   "title": "Qual discípulo disse \"Senhor meu e Deus meu!\" ao ver Jesus ressuscitado?",
-   "hook": "Teste rápido: você acerta de primeira?",
-   "links": {
-    "youtube": "https://youtube.com/shorts/sygM96c4IKo",
-    "instagram": "https://www.instagram.com/reel/DeTVYDNAcut/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1862028031631135"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 10.2
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "views": 11,
-    "avg_watch_s": 5.0,
-    "watch_time_s": 49.9
-   },
-   "youtube": {
-    "views": 19,
-    "likes": 1,
-    "comments": 0
-   }
-  },
-  "2026-10-10-6-quiz-v3": {
-   "type": "quiz",
-   "date": "2026-10-10",
-   "time": "19:00",
-   "title": "Além de ouro, prata e marfim, que animais a frota de Salomão trazia?",
-   "hook": "Teste rápido: você acerta de primeira?",
-   "links": {
-    "youtube": "https://youtube.com/shorts/x1YgxHhlX7M",
-    "instagram": "https://www.instagram.com/reel/DeVG3ybFbvA/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1439415338292689"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
-   },
-   "facebook": {
-    "likes": 5,
-    "comments": 0,
-    "views": 1346,
-    "avg_watch_s": 2.5,
-    "watch_time_s": 3176.3
-   },
-   "youtube": {
-    "views": 65,
-    "likes": 3,
-    "comments": 0
-   }
-  },
-  "2026-10-10-5-quiz-v3": {
-   "type": "quiz",
-   "date": "2026-10-10",
-   "time": "17:00",
-   "title": "Quantos anos Calebe tinha quando foi enviado para espiar a terra?",
-   "hook": "Desafio bíblico do dia",
-   "links": {
-    "youtube": "https://youtube.com/shorts/TcvmENGSeY8",
-    "instagram": "https://www.instagram.com/reel/DeU5LYhFLel/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1506815218135244"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 5,
-    "saved": 0,
-    "shares": 0,
-    "views": 6,
-    "total_interactions": 0,
-    "avg_watch_s": 3.5,
-    "watch_time_s": 24.2
-   },
-   "facebook": {
-    "likes": 2,
-    "comments": 0,
-    "views": 330,
-    "avg_watch_s": 2.3,
-    "watch_time_s": 700.5
-   },
-   "youtube": {
-    "views": 125,
-    "likes": 3,
-    "comments": 0
-   }
-  },
-  "2026-10-10-4-quiz-v3": {
-   "type": "quiz",
-   "date": "2026-10-10",
-   "time": "14:00",
-   "title": "Quantos anos viveu Matusalém, o homem mais velho da Bíblia?",
-   "hook": "Pergunta bíblica que poucos acertam",
-   "links": {
-    "youtube": "https://youtube.com/shorts/Gs-B_vyaS5M",
-    "instagram": "https://www.instagram.com/reel/DeUkj5tkl1s/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1107666941810888"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
-   },
-   "facebook": {
-    "likes": 2,
-    "comments": 0,
-    "views": 233,
-    "avg_watch_s": 1.9,
-    "watch_time_s": 400.7
-   },
-   "youtube": {
-    "views": 87,
-    "likes": 2,
-    "comments": 0
-   }
-  },
-  "2026-10-10-3-curiosity-v2": {
-   "type": "curiosity",
-   "date": "2026-10-10",
-   "time": "12:00",
-   "title": "Aba, Pai",
-   "hook": "Curiosidade bíblica que pouca gente conhece",
-   "links": {
-    "instagram": "https://www.instagram.com/p/DeUF3ShmDyL/",
-    "facebook": "https://www.facebook.com/1405324152662027_122094628065513774"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   }
-  },
-  "2026-10-10-3-curiosity-v3": {
-   "type": "curiosity",
-   "date": "2026-10-10",
-   "time": "12:00",
-   "title": "Leão numa cova, em dia de neve",
-   "hook": "Curiosidade bíblica que pouca gente conhece",
-   "links": {
-    "instagram": "https://www.instagram.com/p/DeUZIBcl61S/",
-    "facebook": "https://www.facebook.com/1405324152662027_122094691509513774"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   }
-  },
-  "2026-10-10-2-quiz": {
-   "type": "quiz",
-   "date": "2026-10-10",
-   "time": "09:00",
-   "title": "A quem Jesus disse: \"vem para fora!\"?",
-   "hook": "Desafio bíblico do dia",
-   "links": {
-    "youtube": "https://youtube.com/shorts/0KYCn4BERM8",
-    "instagram": "https://www.instagram.com/reel/DeT8SergR2C/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/3757767331048069"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 2,
-    "total_interactions": 0,
-    "avg_watch_s": 1.8,
-    "watch_time_s": 3.7
-   },
-   "facebook": {
-    "likes": 2,
-    "comments": 1,
-    "views": 362,
-    "avg_watch_s": 2.5,
-    "watch_time_s": 838.8
-   },
-   "youtube": {
-    "views": 43,
-    "likes": 3,
-    "comments": 0
-   }
-  },
-  "2026-10-10-2-quiz-v2": {
-   "type": "quiz",
-   "date": "2026-10-10",
-   "time": "09:00",
-   "title": "Por quantas moedas de prata Judas entregou Jesus?",
-   "hook": "Pergunta bíblica que poucos acertam",
-   "links": {
-    "youtube": "https://youtube.com/shorts/0IsGIgs76SE",
-    "instagram": "https://www.instagram.com/reel/DeUCRbtDtKG/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1122568937415887"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 1,
-    "views": 278,
-    "avg_watch_s": 2.5,
-    "watch_time_s": 626.2
-   },
-   "youtube": {
-    "views": 33,
-    "likes": 2,
-    "comments": 0
-   }
-  },
-  "2026-10-10-2-quiz-v3": {
-   "type": "quiz",
-   "date": "2026-10-10",
-   "time": "09:00",
-   "title": "Qual nome o espírito imundo do homem de Gadara disse ter?",
-   "hook": "Você conhece mesmo a Bíblia? Prove!",
-   "links": {
-    "youtube": "https://youtube.com/shorts/HPgKH6DUeio",
-    "instagram": "https://www.instagram.com/reel/DeUZTJSlGlN/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1899942457651762"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0
-   },
-   "facebook": {
-    "likes": 3,
-    "comments": 1,
-    "views": 595,
-    "avg_watch_s": 2.3,
-    "watch_time_s": 1288.1
-   },
-   "youtube": {
-    "views": 80,
-    "likes": 7,
-    "comments": 0
-   }
-  },
-  "2026-10-10-1-verse": {
-   "type": "verse",
-   "date": "2026-10-10",
-   "time": "07:00",
-   "title": "2 Timóteo 1:7",
-   "hook": "Legenda da IA",
-   "links": {
-    "instagram": "https://www.instagram.com/p/DeT093wGDsP/",
-    "facebook": "https://www.facebook.com/1405324152662027_122094571149513774"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
