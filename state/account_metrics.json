@@ -1,0 +1,125 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-12-10T09:04:37+00:00",
+ "observations": 4,
+ "platforms": {
+  "facebook": {
+   "metric": "followers_count",
+   "label": "Seguidores",
+   "definition": "Seguidores da Página (campo followers_count do nó Page: 'Number of page followers'). Não é fan_count (curtidas da Página) nem novos seguidores do período.",
+   "endpoint": "GET /{page-id}?fields=followers_count",
+   "account_id": "1405324152662027",
+   "latest": {
+    "date": "2026-12-10",
+    "value": 121,
+    "precision": "exact",
+    "collected_at": "2026-12-10T09:04:36+00:00"
+   },
+   "last_attempt": {
+    "observation_date": "2026-12-10",
+    "collected_at": "2026-12-10T09:04:36+00:00",
+    "status": "available",
+    "status_detail": null
+   },
+   "hidden_publicly": null,
+   "change_7d": {
+    "status": "insufficient_history",
+    "window_days": 7,
+    "history_days": 0
+   },
+   "change_30d": {
+    "status": "insufficient_history",
+    "window_days": 30,
+    "history_days": 0
+   },
+   "series": [
+    {
+     "date": "2026-12-10",
+     "value": 121,
+     "precision": "exact",
+     "collected_at": "2026-12-10T09:04:36+00:00"
+    }
+   ],
+   "deltas": []
+  },
+  "instagram": {
+   "metric": "followers_count",
+   "label": "Seguidores",
+   "definition": "Total de contas que seguem o perfil profissional (campo followers_count do IG User). É o total atual, não os seguidores ganhos no período.",
+   "endpoint": "GET /{ig-user-id}?fields=followers_count",
+   "account_id": "17841421840349028",
+   "latest": {
+    "date": "2026-12-10",
+    "value": 5,
+    "precision": "exact",
+    "collected_at": "2026-12-10T09:04:36+00:00"
+   },
+   "last_attempt": {
+    "observation_date": "2026-12-10",
+    "collected_at": "2026-12-10T09:04:36+00:00",
+    "status": "available",
+    "status_detail": null
+   },
+   "hidden_publicly": null,
+   "change_7d": {
+    "status": "insufficient_history",
+    "window_days": 7,
+    "history_days": 0
+   },
+   "change_30d": {
+    "status": "insufficient_history",
+    "window_days": 30,
+    "history_days": 0
+   },
+   "series": [
+    {
+     "date": "2026-12-10",
+     "value": 5,
+     "precision": "exact",
+     "collected_at": "2026-12-10T09:04:36+00:00"
+    }
+   ],
+   "deltas": []
+  },
+  "youtube": {
+   "metric": "subscriber_count",
+   "label": "Inscritos",
+   "definition": "Inscritos do canal (statistics.subscriberCount). A partir de 1.000 a API arredonda para baixo a 3 algarismos significativos (ex.: 123.456 → 123.000).",
+   "endpoint": "GET /youtube/v3/channels?part=statistics&mine=true",
+   "account_id": "UCbYVzqJiNEzcLSFxa4a47iQ",
+   "latest": {
+    "date": "2026-12-10",
+    "value": 18,
+    "precision": "exact",
+    "collected_at": "2026-12-10T09:04:36+00:00"
+   },
+   "last_attempt": {
+    "observation_date": "2026-12-10",
+    "collected_at": "2026-12-10T09:04:36+00:00",
+    "status": "available",
+    "status_detail": null
+   },
+   "hidden_publicly": false,
+   "change_7d": {
+    "status": "insufficient_history",
+    "window_days": 7,
+    "history_days": 0
+   },
+   "change_30d": {
+    "status": "insufficient_history",
+    "window_days": 30,
+    "history_days": 0
+   },
+   "series": [
+    {
+     "date": "2026-12-10",
+     "value": 18,
+     "precision": "exact",
+     "collected_at": "2026-12-10T09:04:36+00:00"
+    }
+   ],
+   "deltas": []
+  }
+ },
+ "history_since": "2026-12-10"
+}
