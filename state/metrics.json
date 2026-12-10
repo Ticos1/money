@@ -1,10 +1,72 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-10T09:35:28+00:00",
+ "updated_at": "2026-12-10T11:06:41+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-10-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-10",
+   "time": "08:00",
+   "title": "O que cobriu a Tenda do Encontro quando a glória do SENHOR encheu o tabernáculo?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "youtube": "https://youtube.com/shorts/Ssz5bvga62c",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1774501223622274"
+   },
+   "scheduled_at": "2026-12-10T10:59:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-10T11:00:52+00:00",
+    "youtube": "2026-12-10T11:00:48+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
   "2026-12-10-1-verse": {
    "type": "verse",
    "date": "2026-12-10",
@@ -83,13 +145,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 44,
+    "reach": 45,
     "saved": 0,
     "shares": 0,
-    "views": 56,
+    "views": 57,
     "total_interactions": 0,
-    "avg_watch_s": 4.5,
-    "watch_time_s": 198.4,
+    "avg_watch_s": 4.4,
+    "watch_time_s": 199.1,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -342,7 +404,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 159,
+    "views": 160,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -353,8 +415,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 4957,
      "post_video_view_time": 609719,
-     "blue_reels_play_count": 123,
-     "fb_reels_total_plays": 159,
+     "blue_reels_play_count": 124,
+     "fb_reels_total_plays": 160,
      "fb_reels_replay_count": 36,
      "post_video_followers": 0
     },
@@ -393,32 +455,32 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 49,
+    "reach": 51,
     "saved": 0,
     "shares": 0,
-    "views": 65,
+    "views": 67,
     "total_interactions": 1,
-    "avg_watch_s": 5.4,
-    "watch_time_s": 265.6,
+    "avg_watch_s": 5.3,
+    "watch_time_s": 272.2,
     "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 264,
+    "views": 268,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.0,
+    "avg_watch_s": 5.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 954.9,
+    "watch_time_s": 985.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4999,
-     "post_video_view_time": 954915,
-     "blue_reels_play_count": 191,
-     "fb_reels_total_plays": 264,
-     "fb_reels_replay_count": 73,
+     "post_video_avg_time_watched": 5132,
+     "post_video_view_time": 985426,
+     "blue_reels_play_count": 192,
+     "fb_reels_total_plays": 268,
+     "fb_reels_replay_count": 76,
      "post_video_followers": 0
     },
     "shares": null,
