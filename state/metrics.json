@@ -1,10 +1,72 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-10T20:12:12+00:00",
+ "updated_at": "2026-12-10T21:47:47+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-10-8-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "title": "De que cor era o cavalo do homem que Zacarias viu entre as murtas?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "links": {
+    "youtube": "https://youtube.com/shorts/FDpvb2TEkJA",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1474504904803967"
+   },
+   "scheduled_at": "2026-12-10T21:40:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-10T21:40:55+00:00",
+    "youtube": "2026-12-10T21:40:49+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
   "2026-12-10-7-quiz": {
    "type": "quiz",
    "date": "2026-12-10",
@@ -75,29 +137,29 @@
     "reach": 0,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 1,
     "total_interactions": 0,
     "avg_watch_s": 0.0,
     "watch_time_s": 0.0,
     "views_definition": "ig_views"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 45,
+    "views": 167,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 6.4,
+    "avg_watch_s": 4.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 146.3,
+    "watch_time_s": 544.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6360,
-     "post_video_view_time": 146282,
-     "blue_reels_play_count": 29,
-     "fb_reels_total_plays": 45,
-     "fb_reels_replay_count": 16,
+     "post_video_avg_time_watched": 4223,
+     "post_video_view_time": 544877,
+     "blue_reels_play_count": 133,
+     "fb_reels_total_plays": 167,
+     "fb_reels_replay_count": 34,
      "post_video_followers": 0
     },
     "shares": null,
@@ -112,7 +174,7 @@
     }
    },
    "youtube": {
-    "views": 20,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -145,19 +207,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 56,
+    "views": 57,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.3,
+    "avg_watch_s": 4.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 197.1,
+    "watch_time_s": 198.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4284,
-     "post_video_view_time": 197105,
-     "blue_reels_play_count": 46,
-     "fb_reels_total_plays": 56,
+     "post_video_avg_time_watched": 4216,
+     "post_video_view_time": 198169,
+     "blue_reels_play_count": 47,
+     "fb_reels_total_plays": 57,
      "fb_reels_replay_count": 10,
      "post_video_followers": 0
     },
@@ -196,13 +258,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 20,
+    "reach": 25,
     "saved": 1,
     "shares": 0,
-    "views": 24,
+    "views": 28,
     "total_interactions": 2,
-    "avg_watch_s": 3.2,
-    "watch_time_s": 64.7,
+    "avg_watch_s": 3.1,
+    "watch_time_s": 77.2,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -440,13 +502,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 58,
+    "reach": 61,
     "saved": 0,
     "shares": 0,
-    "views": 73,
+    "views": 77,
     "total_interactions": 0,
-    "avg_watch_s": 4.6,
-    "watch_time_s": 265.2,
+    "avg_watch_s": 4.8,
+    "watch_time_s": 292.0,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -762,19 +824,19 @@
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 277,
+    "views": 279,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.3,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1039.1,
+    "watch_time_s": 1040.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5301,
-     "post_video_view_time": 1039141,
-     "blue_reels_play_count": 196,
-     "fb_reels_total_plays": 277,
+     "post_video_avg_time_watched": 5283,
+     "post_video_view_time": 1040755,
+     "blue_reels_play_count": 198,
+     "fb_reels_total_plays": 279,
      "fb_reels_replay_count": 81,
      "post_video_followers": 0
     },
@@ -1192,20 +1254,20 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 261,
+    "views": 264,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 989.9,
+    "watch_time_s": 1008.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4781,
-     "post_video_view_time": 989867,
-     "blue_reels_play_count": 207,
-     "fb_reels_total_plays": 261,
-     "fb_reels_replay_count": 54,
+     "post_video_avg_time_watched": 4850,
+     "post_video_view_time": 1008911,
+     "blue_reels_play_count": 208,
+     "fb_reels_total_plays": 264,
+     "fb_reels_replay_count": 56,
      "post_video_followers": 0
     },
     "shares": null,
@@ -1220,7 +1282,7 @@
     }
    },
    "youtube": {
-    "views": 102,
+    "views": 103,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -22933,19 +22995,19 @@
    "facebook": {
     "likes": 13,
     "comments": 1,
-    "views": 1289,
+    "views": 1290,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 6144.9,
+    "watch_time_s": 6146.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6188,
-     "post_video_view_time": 6144852,
-     "blue_reels_play_count": 993,
-     "fb_reels_total_plays": 1289,
+     "post_video_avg_time_watched": 6184,
+     "post_video_view_time": 6146908,
+     "blue_reels_play_count": 994,
+     "fb_reels_total_plays": 1290,
      "fb_reels_replay_count": 296,
      "post_video_followers": 2
     },
@@ -24954,19 +25016,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 306,
+    "views": 307,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 944.4,
+    "watch_time_s": 949.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3459,
-     "post_video_view_time": 944449,
-     "blue_reels_play_count": 274,
-     "fb_reels_total_plays": 306,
+     "post_video_avg_time_watched": 3452,
+     "post_video_view_time": 949461,
+     "blue_reels_play_count": 275,
+     "fb_reels_total_plays": 307,
      "fb_reels_replay_count": 32,
      "post_video_followers": 0
     },
