@@ -1,22 +1,24 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-11T20:15:39+00:00",
+ "updated_at": "2026-12-11T21:30:24+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-11-7-quiz": {
-   "type": "quiz",
+  "2026-12-11-8-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-11",
-   "time": "17:00",
-   "title": "Por quantos dias Ezequiel comeria do pão deitado sobre o seu lado?",
-   "hook": "Teste rápido: você acerta de primeira?",
+   "time": "18:30",
+   "title": "A qual cidade de Samaria Jesus chegou, perto do terreno que Jacó deu a José?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1171546668911518"
+    "youtube": "https://youtube.com/shorts/dQQtEOa8hpY",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1527456336113699"
    },
-   "scheduled_at": "2026-12-11T20:06:00+00:00",
+   "scheduled_at": "2026-12-11T21:21:00+00:00",
    "published_at": {
-    "facebook": "2026-12-11T20:10:35+00:00"
+    "facebook": "2026-12-11T21:25:38+00:00",
+    "youtube": "2026-12-11T21:25:34+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -35,6 +37,66 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-11-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "title": "Por quantos dias Ezequiel comeria do pão deitado sobre o seu lado?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1171546668911518"
+   },
+   "scheduled_at": "2026-12-11T20:06:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-11T20:10:35+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 0,
+    "views": 282,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.6,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 1055.4,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4649,
+     "post_video_view_time": 1055414,
+     "blue_reels_play_count": 233,
+     "fb_reels_total_plays": 282,
+     "fb_reels_replay_count": 49,
      "post_video_followers": 0
     },
     "shares": null,
@@ -72,32 +134,32 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 2,
+    "views": 3,
     "total_interactions": 0,
-    "avg_watch_s": 15.9,
-    "watch_time_s": 15.9,
+    "avg_watch_s": 10.6,
+    "watch_time_s": 21.2,
     "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 278,
+    "views": 284,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.2,
+    "avg_watch_s": 4.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 945.4,
+    "watch_time_s": 1020.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4220,
-     "post_video_view_time": 945409,
-     "blue_reels_play_count": 228,
-     "fb_reels_total_plays": 278,
-     "fb_reels_replay_count": 50,
+     "post_video_avg_time_watched": 4419,
+     "post_video_view_time": 1020911,
+     "blue_reels_play_count": 231,
+     "fb_reels_total_plays": 284,
+     "fb_reels_replay_count": 53,
      "post_video_followers": 0
     },
     "shares": null,
@@ -145,19 +207,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 279,
+    "views": 280,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1068.8,
+    "watch_time_s": 1069.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4902,
-     "post_video_view_time": 1068816,
-     "blue_reels_play_count": 218,
-     "fb_reels_total_plays": 279,
+     "post_video_avg_time_watched": 4882,
+     "post_video_view_time": 1069337,
+     "blue_reels_play_count": 219,
+     "fb_reels_total_plays": 280,
      "fb_reels_replay_count": 61,
      "post_video_followers": 0
     },
@@ -196,32 +258,32 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 3,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
-    "views": 4,
+    "views": 5,
     "total_interactions": 0,
-    "avg_watch_s": 2.4,
-    "watch_time_s": 7.3,
+    "avg_watch_s": 3.0,
+    "watch_time_s": 14.8,
     "views_definition": "ig_views"
    },
    "facebook": {
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
-    "views": 244,
+    "views": 246,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.8,
+    "avg_watch_s": 5.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1050.2,
+    "watch_time_s": 1065.7,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5802,
-     "post_video_view_time": 1050207,
-     "blue_reels_play_count": 181,
-     "fb_reels_total_plays": 244,
-     "fb_reels_replay_count": 63,
+     "post_video_avg_time_watched": 5855,
+     "post_video_view_time": 1065665,
+     "blue_reels_play_count": 182,
+     "fb_reels_total_plays": 246,
+     "fb_reels_replay_count": 64,
      "post_video_followers": 0
     },
     "shares": null,
@@ -269,19 +331,19 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 183,
+    "views": 185,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 7.0,
+    "avg_watch_s": 6.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 850.4,
+    "watch_time_s": 885.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6970,
-     "post_video_view_time": 850432,
-     "blue_reels_play_count": 126,
-     "fb_reels_total_plays": 183,
+     "post_video_avg_time_watched": 6917,
+     "post_video_view_time": 885445,
+     "blue_reels_play_count": 128,
+     "fb_reels_total_plays": 185,
      "fb_reels_replay_count": 57,
      "post_video_followers": 0
     },
@@ -318,20 +380,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 311,
+    "views": 316,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.1,
+    "avg_watch_s": 5.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1127.5,
+    "watch_time_s": 1174.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5101,
-     "post_video_view_time": 1127464,
-     "blue_reels_play_count": 222,
-     "fb_reels_total_plays": 311,
-     "fb_reels_replay_count": 89,
+     "post_video_avg_time_watched": 5241,
+     "post_video_view_time": 1174057,
+     "blue_reels_play_count": 225,
+     "fb_reels_total_plays": 316,
+     "fb_reels_replay_count": 91,
      "post_video_followers": 0
     },
     "shares": null,
@@ -699,20 +761,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 62,
+    "views": 64,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.2,
+    "avg_watch_s": 4.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 220.6,
+    "watch_time_s": 238.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4242,
-     "post_video_view_time": 220620,
-     "blue_reels_play_count": 52,
-     "fb_reels_total_plays": 62,
-     "fb_reels_replay_count": 10,
+     "post_video_avg_time_watched": 4492,
+     "post_video_view_time": 238076,
+     "blue_reels_play_count": 53,
+     "fb_reels_total_plays": 64,
+     "fb_reels_replay_count": 11,
      "post_video_followers": 0
     },
     "shares": null,
