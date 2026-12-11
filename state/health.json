@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-11T09:35:23+00:00",
+ "updated_at": "2026-12-11T11:05:59+00:00",
  "date": "2026-12-11",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-11-2-quiz",
+   "date": "2026-12-11",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-11T07:59",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-11T11:00:35+00:00",
+    "instagram": null,
+    "facebook": "2026-12-11T11:00:40+00:00",
+    "stories": "2026-12-11T11:01:53+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/aciEtZDZ-WE",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1692200965771638",
+    "stories": "story 18029750504941505"
+   },
+   "title": "Qual nome do rei que enviou ouro a Salomão?"
+  },
   {
    "id": "2026-12-11-1-verse",
    "date": "2026-12-11",
