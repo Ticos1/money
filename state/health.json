@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T00:29:29+00:00",
- "date": "2026-12-10",
+ "updated_at": "2026-12-11T05:53:54+00:00",
+ "date": "2026-12-11",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 3,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -37,7 +37,7 @@
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 777,
+   "fresh": 782,
    "days_left": 86,
    "warn": false
   },
@@ -49,255 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-10-10-truefalse",
-   "date": "2026-12-10",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-10T21:20",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-11T00:20:44+00:00",
-    "stories": "2026-12-11T00:21:19+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29774315765531192",
-    "stories": "story 18460833886125903"
-   },
-   "title": "Qual era o ofício de Paulo, Áquila e Priscila?"
-  },
-  {
-   "id": "2026-12-10-9-quiz",
-   "date": "2026-12-10",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-10T20:08",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-10T23:10:41+00:00",
-    "instagram": "2026-12-10T23:11:16+00:00",
-    "facebook": "2026-12-10T23:11:19+00:00",
-    "stories": "2026-12-10T23:11:52+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/ljmZkx0A7Hc",
-    "instagram": "https://www.instagram.com/reel/DgyTYzlBEQ2/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1912955166738307",
-    "stories": "story 18653246914045776"
-   },
-   "title": "Com o que Rebeca se cobriu ao saber que o homem no campo era Isaque?"
-  },
-  {
-   "id": "2026-12-10-8-truefalse",
-   "date": "2026-12-10",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-10T18:40",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-10T21:40:49+00:00",
-    "instagram": null,
-    "facebook": "2026-12-10T21:40:55+00:00",
-    "stories": "2026-12-10T21:41:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/FDpvb2TEkJA",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1474504904803967",
-    "stories": "story 18204213646390876"
-   },
-   "title": "De que cor era o cavalo do homem que Zacarias viu entre as murtas?"
-  },
-  {
-   "id": "2026-12-10-7-quiz",
-   "date": "2026-12-10",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-10T17:01",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-10T20:05:49+00:00",
-    "stories": "2026-12-10T20:06:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1183549417697284",
-    "stories": "story 18114853288929123"
-   },
-   "title": "Quantos dardos Joabe cravou no coração de Absalão?"
-  },
-  {
-   "id": "2026-12-10-6-truefalse",
-   "date": "2026-12-10",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-10T15:08",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-10T18:10:44+00:00",
-    "instagram": "2026-12-10T18:11:35+00:00",
-    "facebook": "2026-12-10T18:11:41+00:00",
-    "stories": "2026-12-10T18:12:40+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/EOol6XwTobI",
-    "instagram": "https://www.instagram.com/reel/DgxxF56Sv5z/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1475179390698177",
-    "stories": "story 18010101398807018"
-   },
-   "title": "Além do reinado de Dario, no reinado de quem Daniel prosperou?"
-  },
-  {
-   "id": "2026-12-10-5-quiz",
-   "date": "2026-12-10",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-10T13:21",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-10T16:25:51+00:00",
-    "stories": "2026-12-10T16:26:32+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1200774685704207",
-    "stories": "story 17902658991396705"
-   },
-   "title": "Saulo estava se aproximando de qual cidade quando uma luz do céu brilhou ao seu redor?"
-  },
-  {
-   "id": "2026-12-10-4-quiz",
-   "date": "2026-12-10",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-10T11:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-10T15:00:54+00:00",
-    "instagram": "2026-12-10T15:01:25+00:00",
-    "facebook": "2026-12-10T15:01:30+00:00",
-    "stories": "2026-12-10T15:02:01+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/wxAg5XX15s0",
-    "instagram": "https://www.instagram.com/reel/DgxbVY4p7vp/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1482226693999743",
-    "stories": "story 17906531820606961"
-   },
-   "title": "Qual era a função de Erasto, que manda saudações aos romanos?"
-  },
-  {
-   "id": "2026-12-10-3-truefalse",
-   "date": "2026-12-10",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-10T10:02",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-10T13:05:52+00:00",
-    "stories": "2026-12-10T13:06:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1719758366233152",
-    "stories": "story 18121642568332975"
-   },
-   "title": "O que o anjo disse aos pastores para não terem?"
-  },
-  {
-   "id": "2026-12-10-2-quiz",
-   "date": "2026-12-10",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-10T07:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-10T11:00:48+00:00",
-    "instagram": null,
-    "facebook": "2026-12-10T11:00:52+00:00",
-    "stories": "2026-12-10T11:01:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/Ssz5bvga62c",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1774501223622274",
-    "stories": "story 17951497923359540"
-   },
-   "title": "O que cobriu a Tenda do Encontro quando a glória do SENHOR encheu o tabernáculo?"
-  },
-  {
-   "id": "2026-12-10-1-verse",
-   "date": "2026-12-10",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-10T06:29",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-10T09:30:15+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18293558881288384"
-   },
-   "title": "Isaías 51:12"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-13": {
    "key": "biblia",
