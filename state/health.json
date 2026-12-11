@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-11T16:36:20+00:00",
+ "updated_at": "2026-12-11T17:57:43+00:00",
  "date": "2026-12-11",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-11-6-truefalse",
+   "date": "2026-12-11",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-11T14:50",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-11T17:50:31+00:00",
+    "instagram": "2026-12-11T17:51:08+00:00",
+    "facebook": "2026-12-11T17:51:12+00:00",
+    "stories": "2026-12-11T17:51:44+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/DQByrjpgOWs",
+    "instagram": "https://www.instagram.com/reel/Dg0TiwjRjMf/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1473171388314508",
+    "stories": "story 17919946602503329"
+   },
+   "title": "Como Israel chamou o alimento que parecia semente de coentro e tinha sabor de biscoitos com mel?"
+  },
   {
    "id": "2026-12-11-5-quiz",
    "date": "2026-12-11",
