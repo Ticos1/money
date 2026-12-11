@@ -1,38 +1,22 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-10T23:15:48+00:00",
+ "updated_at": "2026-12-11T00:29:25+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-10-9-quiz": {
-   "type": "quiz",
+  "2026-12-10-10-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-10",
-   "time": "20:00",
-   "title": "Com o que Rebeca se cobriu ao saber que o homem no campo era Isaque?",
-   "hook": "Teste rápido: você acerta de primeira?",
+   "time": "21:30",
+   "title": "Qual era o ofício de Paulo, Áquila e Priscila?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
    "links": {
-    "youtube": "https://youtube.com/shorts/ljmZkx0A7Hc",
-    "instagram": "https://www.instagram.com/reel/DgyTYzlBEQ2/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1912955166738307"
+    "facebook": "https://www.facebook.com/1405324152662027/videos/29774315765531192"
    },
-   "scheduled_at": "2026-12-10T23:08:00+00:00",
+   "scheduled_at": "2026-12-11T00:20:00+00:00",
    "published_at": {
-    "instagram": "2026-12-10T23:11:16+00:00",
-    "facebook": "2026-12-10T23:11:19+00:00",
-    "youtube": "2026-12-10T23:10:41+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
-    "views_definition": "ig_views"
+    "facebook": "2026-12-11T00:20:44+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -64,8 +48,71 @@
      "complete_views": "missing"
     }
    },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
+  "2026-12-10-9-quiz": {
+   "type": "quiz",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "title": "Com o que Rebeca se cobriu ao saber que o homem no campo era Isaque?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "youtube": "https://youtube.com/shorts/ljmZkx0A7Hc",
+    "instagram": "https://www.instagram.com/reel/DgyTYzlBEQ2/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1912955166738307"
+   },
+   "scheduled_at": "2026-12-10T23:08:00+00:00",
+   "published_at": {
+    "instagram": "2026-12-10T23:11:16+00:00",
+    "facebook": "2026-12-10T23:11:19+00:00",
+    "youtube": "2026-12-10T23:10:41+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 1,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 3,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.8,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 2.3,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 782,
+     "post_video_view_time": 2346,
+     "blue_reels_play_count": 3,
+     "fb_reels_total_plays": 3,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
    "youtube": {
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -100,19 +147,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 2,
+    "views": 3,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.8,
+    "avg_watch_s": 3.3,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 9.6,
+    "watch_time_s": 9.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4791,
-     "post_video_view_time": 9582,
-     "blue_reels_play_count": 2,
-     "fb_reels_total_plays": 2,
+     "post_video_avg_time_watched": 3261,
+     "post_video_view_time": 9783,
+     "blue_reels_play_count": 3,
+     "fb_reels_total_plays": 3,
      "fb_reels_replay_count": 0,
      "post_video_followers": 0
     },
@@ -128,7 +175,7 @@
     }
    },
    "youtube": {
-    "views": 15,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -211,31 +258,31 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 3,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
-    "views": 6,
+    "views": 11,
     "total_interactions": 0,
-    "avg_watch_s": 3.1,
-    "watch_time_s": 12.3,
+    "avg_watch_s": 2.4,
+    "watch_time_s": 21.8,
     "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 172,
+    "views": 173,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 606.4,
+    "watch_time_s": 607.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4491,
-     "post_video_view_time": 606351,
-     "blue_reels_play_count": 135,
-     "fb_reels_total_plays": 172,
+     "post_video_avg_time_watched": 4465,
+     "post_video_view_time": 607253,
+     "blue_reels_play_count": 136,
+     "fb_reels_total_plays": 173,
      "fb_reels_replay_count": 37,
      "post_video_followers": 0
     },
@@ -251,7 +298,7 @@
     }
    },
    "youtube": {
-    "views": 156,
+    "views": 223,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -284,19 +331,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 58,
+    "views": 59,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.3,
+    "avg_watch_s": 4.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 208.0,
+    "watch_time_s": 214.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4333,
-     "post_video_view_time": 207988,
-     "blue_reels_play_count": 48,
-     "fb_reels_total_plays": 58,
+     "post_video_avg_time_watched": 4367,
+     "post_video_view_time": 213987,
+     "blue_reels_play_count": 49,
+     "fb_reels_total_plays": 59,
      "fb_reels_replay_count": 10,
      "post_video_followers": 0
     },
@@ -335,13 +382,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 27,
+    "reach": 28,
     "saved": 1,
     "shares": 0,
     "views": 31,
     "total_interactions": 2,
     "avg_watch_s": 3.0,
-    "watch_time_s": 82.3,
+    "watch_time_s": 83.3,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -485,7 +532,7 @@
     }
    },
    "youtube": {
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -579,13 +626,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 63,
+    "reach": 64,
     "saved": 0,
     "shares": 0,
     "views": 80,
     "total_interactions": 0,
     "avg_watch_s": 4.7,
-    "watch_time_s": 293.6,
+    "watch_time_s": 303.0,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -682,7 +729,7 @@
     }
    },
    "youtube": {
-    "views": 184,
+    "views": 185,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -901,19 +948,19 @@
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 281,
+    "views": 282,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1050.1,
+    "watch_time_s": 1052.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5250,
-     "post_video_view_time": 1050115,
-     "blue_reels_play_count": 200,
-     "fb_reels_total_plays": 281,
+     "post_video_avg_time_watched": 5233,
+     "post_video_view_time": 1051992,
+     "blue_reels_play_count": 201,
+     "fb_reels_total_plays": 282,
      "fb_reels_replay_count": 81,
      "post_video_followers": 0
     },
@@ -29134,7 +29181,7 @@
     "youtube": "2026-10-17T21:30:24+00:00"
    },
    "youtube": {
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -33128,446 +33175,6 @@
    "published_at": {
     "instagram": "2026-10-12T09:35:50+00:00",
     "facebook": "2026-10-12T09:35:54+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "watch_time_s": null,
-    "views": null,
-    "field_status": {
-     "avg_watch_s": "not_applicable",
-     "watch_time_s": "not_applicable",
-     "views": "not_collected"
-    }
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "shares": null,
-    "field_status": {
-     "shares": "missing"
-    }
-   },
-   "metrics_status": {
-    "instagram": "available",
-    "facebook": "available"
-   }
-  },
-  "2026-10-11-7-curiosity": {
-   "type": "curiosity",
-   "date": "2026-10-11",
-   "time": "21:00",
-   "title": "Você sabia? A sarça que não se consumia",
-   "hook": "Legenda da IA",
-   "links": {
-    "instagram": "https://www.instagram.com/p/DeX5ZfeGDyB/",
-    "facebook": "https://www.facebook.com/1405324152662027_122095468971513774"
-   },
-   "scheduled_at": "2026-10-12T00:00:00+00:00",
-   "published_at": {
-    "instagram": "2026-10-12T00:00:56+00:00",
-    "facebook": "2026-10-12T00:01:00+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "watch_time_s": null,
-    "views": null,
-    "field_status": {
-     "avg_watch_s": "not_applicable",
-     "watch_time_s": "not_applicable",
-     "views": "not_collected"
-    }
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "shares": null,
-    "field_status": {
-     "shares": "missing"
-    }
-   },
-   "metrics_status": {
-    "instagram": "available",
-    "facebook": "available"
-   }
-  },
-  "2026-10-11-6-quiz": {
-   "type": "quiz",
-   "date": "2026-10-11",
-   "time": "19:00",
-   "title": "Que profeta o Senhor enviou a Davi para contar a história de dois homens, um rico e um pobre?",
-   "hook": "Desafio bíblico do dia",
-   "links": {
-    "youtube": "https://youtube.com/shorts/g4OL6XLVz0w",
-    "instagram": "https://www.instagram.com/reel/DeXrrAHiIaa/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1289715096593628"
-   },
-   "scheduled_at": "2026-10-11T22:00:00+00:00",
-   "published_at": {
-    "instagram": "2026-10-11T22:01:14+00:00",
-    "facebook": "2026-10-11T22:01:19+00:00",
-    "youtube": "2026-10-11T22:00:35+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
-    "views_definition": "ig_views"
-   },
-   "facebook": {
-    "likes": 1,
-    "comments": 0,
-    "views": 1074,
-    "views_source": "fb_reels_total_plays",
-    "views_definition": "fb_reels_total_plays",
-    "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 2.4,
-    "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 2442.8,
-    "watch_time_s_source": "post_video_view_time",
-    "raw_video_insights": {
-     "post_video_avg_time_watched": 2423,
-     "post_video_view_time": 2442798,
-     "blue_reels_play_count": 1008,
-     "fb_reels_total_plays": 1074,
-     "fb_reels_replay_count": 66,
-     "post_video_followers": 1
-    },
-    "shares": null,
-    "views_3s": null,
-    "viewers": null,
-    "complete_views": null,
-    "field_status": {
-     "shares": "not_collected",
-     "views_3s": "missing",
-     "viewers": "missing",
-     "complete_views": "missing"
-    }
-   },
-   "youtube": {
-    "views": 30,
-    "likes": 3,
-    "comments": 0,
-    "views_definition": "yt_view_count",
-    "avg_watch_s": null,
-    "watch_time_s": null,
-    "field_status": {
-     "avg_watch_s": "permission_denied",
-     "watch_time_s": "permission_denied"
-    }
-   },
-   "metrics_status": {
-    "instagram": "available",
-    "facebook": "available",
-    "youtube": "available"
-   }
-  },
-  "2026-10-11-5-quiz": {
-   "type": "quiz",
-   "date": "2026-10-11",
-   "time": "17:00",
-   "title": "Com o tamanho de qual semente a fé poderia mover um monte?",
-   "hook": "Legenda da IA",
-   "links": {
-    "youtube": "https://youtube.com/shorts/IetigKQgqyI",
-    "instagram": "https://www.instagram.com/reel/DeXd8cKlb9j/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/28702021839418032"
-   },
-   "scheduled_at": "2026-10-11T20:00:00+00:00",
-   "published_at": {
-    "instagram": "2026-10-11T20:01:12+00:00",
-    "facebook": "2026-10-11T20:01:16+00:00",
-    "youtube": "2026-10-11T20:00:39+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
-    "views_definition": "ig_views"
-   },
-   "facebook": {
-    "likes": 2,
-    "comments": 1,
-    "views": 783,
-    "views_source": "fb_reels_total_plays",
-    "views_definition": "fb_reels_total_plays",
-    "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 2.8,
-    "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1959.2,
-    "watch_time_s_source": "post_video_view_time",
-    "raw_video_insights": {
-     "post_video_avg_time_watched": 2751,
-     "post_video_view_time": 1959199,
-     "blue_reels_play_count": 712,
-     "fb_reels_total_plays": 783,
-     "fb_reels_replay_count": 71,
-     "post_video_followers": 1
-    },
-    "shares": null,
-    "views_3s": null,
-    "viewers": null,
-    "complete_views": null,
-    "field_status": {
-     "shares": "not_collected",
-     "views_3s": "missing",
-     "viewers": "missing",
-     "complete_views": "missing"
-    }
-   },
-   "youtube": {
-    "views": 12,
-    "likes": 1,
-    "comments": 0,
-    "views_definition": "yt_view_count",
-    "avg_watch_s": null,
-    "watch_time_s": null,
-    "field_status": {
-     "avg_watch_s": "permission_denied",
-     "watch_time_s": "permission_denied"
-    }
-   },
-   "metrics_status": {
-    "instagram": "available",
-    "facebook": "available",
-    "youtube": "available"
-   }
-  },
-  "2026-10-11-4-quiz": {
-   "type": "quiz",
-   "date": "2026-10-11",
-   "time": "14:00",
-   "title": "O que os discípulos lançaram sobre o jumentinho antes de Jesus montar?",
-   "hook": "Legenda da IA",
-   "links": {
-    "youtube": "https://youtube.com/shorts/4qhBZwSjJiY",
-    "instagram": "https://www.instagram.com/reel/DeXJcOmCKo3/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2082529642626845"
-   },
-   "scheduled_at": "2026-10-11T17:00:00+00:00",
-   "published_at": {
-    "instagram": "2026-10-11T17:02:09+00:00",
-    "facebook": "2026-10-11T17:02:13+00:00",
-    "youtube": "2026-10-11T17:00:54+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
-    "views_definition": "ig_views"
-   },
-   "facebook": {
-    "likes": 4,
-    "comments": 0,
-    "views": 917,
-    "views_source": "fb_reels_total_plays",
-    "views_definition": "fb_reels_total_plays",
-    "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.2,
-    "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 2643.2,
-    "watch_time_s_source": "post_video_view_time",
-    "raw_video_insights": {
-     "post_video_avg_time_watched": 3173,
-     "post_video_view_time": 2643208,
-     "blue_reels_play_count": 833,
-     "fb_reels_total_plays": 917,
-     "fb_reels_replay_count": 84,
-     "post_video_followers": 0
-    },
-    "shares": null,
-    "views_3s": null,
-    "viewers": null,
-    "complete_views": null,
-    "field_status": {
-     "shares": "not_collected",
-     "views_3s": "missing",
-     "viewers": "missing",
-     "complete_views": "missing"
-    }
-   },
-   "youtube": {
-    "views": 10,
-    "likes": 0,
-    "comments": 0,
-    "views_definition": "yt_view_count",
-    "avg_watch_s": null,
-    "watch_time_s": null,
-    "field_status": {
-     "avg_watch_s": "permission_denied",
-     "watch_time_s": "permission_denied"
-    }
-   },
-   "metrics_status": {
-    "instagram": "available",
-    "facebook": "available",
-    "youtube": "available"
-   }
-  },
-  "2026-10-11-3-curiosity": {
-   "type": "curiosity",
-   "date": "2026-10-11",
-   "time": "12:00",
-   "title": "Negócio fechado com sandália",
-   "hook": "Legenda da IA",
-   "links": {
-    "instagram": "https://www.instagram.com/p/DeW7mytlEjo/",
-    "facebook": "https://www.facebook.com/1405324152662027_122095218579513774"
-   },
-   "scheduled_at": "2026-10-11T15:00:00+00:00",
-   "published_at": {
-    "instagram": "2026-10-11T15:00:55+00:00",
-    "facebook": "2026-10-11T15:00:58+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "watch_time_s": null,
-    "views": null,
-    "field_status": {
-     "avg_watch_s": "not_applicable",
-     "watch_time_s": "not_applicable",
-     "views": "not_collected"
-    }
-   },
-   "facebook": {
-    "likes": 0,
-    "comments": 0,
-    "shares": null,
-    "field_status": {
-     "shares": "missing"
-    }
-   },
-   "metrics_status": {
-    "instagram": "available",
-    "facebook": "available"
-   }
-  },
-  "2026-10-11-2-quiz": {
-   "type": "quiz",
-   "date": "2026-10-11",
-   "time": "09:00",
-   "title": "Quem escondeu o menino Joás para que Atalia não o matasse?",
-   "hook": "Legenda da IA",
-   "links": {
-    "youtube": "https://youtube.com/shorts/ck5uL6QDvJo",
-    "instagram": "https://www.instagram.com/reel/DeXJxVdgoL0/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1466142648734015"
-   },
-   "scheduled_at": "2026-10-11T12:00:00+00:00",
-   "published_at": {
-    "instagram": "2026-10-11T17:04:54+00:00",
-    "facebook": "2026-10-11T17:04:58+00:00",
-    "youtube": "2026-10-11T17:04:19+00:00"
-   },
-   "instagram": {
-    "likes": 0,
-    "comments": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
-    "views_definition": "ig_views"
-   },
-   "facebook": {
-    "likes": 1,
-    "comments": 1,
-    "views": 482,
-    "views_source": "fb_reels_total_plays",
-    "views_definition": "fb_reels_total_plays",
-    "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 2.7,
-    "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1213.2,
-    "watch_time_s_source": "post_video_view_time",
-    "raw_video_insights": {
-     "post_video_avg_time_watched": 2726,
-     "post_video_view_time": 1213228,
-     "blue_reels_play_count": 445,
-     "fb_reels_total_plays": 482,
-     "fb_reels_replay_count": 37,
-     "post_video_followers": 0
-    },
-    "shares": null,
-    "views_3s": null,
-    "viewers": null,
-    "complete_views": null,
-    "field_status": {
-     "shares": "not_collected",
-     "views_3s": "missing",
-     "viewers": "missing",
-     "complete_views": "missing"
-    }
-   },
-   "youtube": {
-    "views": 165,
-    "likes": 7,
-    "comments": 0,
-    "views_definition": "yt_view_count",
-    "avg_watch_s": null,
-    "watch_time_s": null,
-    "field_status": {
-     "avg_watch_s": "permission_denied",
-     "watch_time_s": "permission_denied"
-    }
-   },
-   "metrics_status": {
-    "instagram": "available",
-    "facebook": "available",
-    "youtube": "available"
-   }
-  },
-  "2026-10-11-1-verse": {
-   "type": "verse",
-   "date": "2026-10-11",
-   "time": "07:00",
-   "title": "Salmos 19:1",
-   "hook": "Legenda da IA",
-   "links": {
-    "instagram": "https://www.instagram.com/p/DeWZRgtjG8f/",
-    "facebook": "https://www.facebook.com/1405324152662027_122095079961513774"
-   },
-   "scheduled_at": "2026-10-11T10:00:00+00:00",
-   "published_at": {
-    "instagram": "2026-10-11T10:00:53+00:00",
-    "facebook": "2026-10-11T10:00:57+00:00"
    },
    "instagram": {
     "likes": 0,
