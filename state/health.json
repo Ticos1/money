@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-11T13:10:20+00:00",
+ "updated_at": "2026-12-11T15:04:45+00:00",
  "date": "2026-12-11",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-11-4-quiz",
+   "date": "2026-12-11",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-11T11:52",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-11T14:55:28+00:00",
+    "instagram": "2026-12-11T14:56:04+00:00",
+    "facebook": "2026-12-11T14:56:09+00:00",
+    "stories": "2026-12-11T14:57:39+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/yumqCLRHWO0",
+    "instagram": "https://www.instagram.com/reel/Dgz_ggfBpvc/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2150011605621438",
+    "stories": "story 18172140103476875"
+   },
+   "title": "O que Deus disse a Jeremias que o designou antes de ele nascer?"
+  },
   {
    "id": "2026-12-11-3-truefalse",
    "date": "2026-12-11",
