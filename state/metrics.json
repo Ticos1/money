@@ -1,10 +1,21 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-11T09:08:11+00:00",
+ "updated_at": "2026-12-11T09:35:18+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-11-1-verse": {
+   "type": "verse",
+   "date": "2026-12-11",
+   "time": "06:30",
+   "title": "Romanos 12:12",
+   "hook": "Legenda da IA",
+   "links": {},
+   "scheduled_at": "2026-12-11T09:28:00+00:00",
+   "published_at": {},
+   "metrics_status": {}
+  },
   "2026-12-10-10-truefalse": {
    "type": "truefalse",
    "date": "2026-12-10",
@@ -72,13 +83,13 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 95,
+    "reach": 96,
     "saved": 0,
     "shares": 0,
-    "views": 116,
+    "views": 118,
     "total_interactions": 1,
     "avg_watch_s": 4.8,
-    "watch_time_s": 462.1,
+    "watch_time_s": 467.5,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -175,7 +186,7 @@
     }
    },
    "youtube": {
-    "views": 136,
+    "views": 135,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -385,7 +396,7 @@
     "reach": 33,
     "saved": 1,
     "shares": 0,
-    "views": 36,
+    "views": 37,
     "total_interactions": 3,
     "avg_watch_s": 2.9,
     "watch_time_s": 95.6,
