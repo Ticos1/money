@@ -1,22 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-11T16:36:15+00:00",
+ "updated_at": "2026-12-11T17:57:39+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-11-5-quiz": {
-   "type": "quiz",
+  "2026-12-11-6-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-11",
-   "time": "13:30",
-   "title": "Qual árvore é mencionada no versículo que fala da falta de frutos?",
-   "hook": "Pergunta bíblica que poucos acertam",
+   "time": "15:00",
+   "title": "Como Israel chamou o alimento que parecia semente de coentro e tinha sabor de biscoitos com mel?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1158207823804993"
+    "youtube": "https://youtube.com/shorts/DQByrjpgOWs",
+    "instagram": "https://www.instagram.com/reel/Dg0TiwjRjMf/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1473171388314508"
    },
-   "scheduled_at": "2026-12-11T16:30:00+00:00",
+   "scheduled_at": "2026-12-11T17:50:00+00:00",
    "published_at": {
-    "facebook": "2026-12-11T16:30:37+00:00"
+    "instagram": "2026-12-11T17:51:08+00:00",
+    "facebook": "2026-12-11T17:51:12+00:00",
+    "youtube": "2026-12-11T17:50:31+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -35,6 +51,67 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-11-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-11",
+   "time": "13:30",
+   "title": "Qual árvore é mencionada no versículo que fala da falta de frutos?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1158207823804993"
+   },
+   "scheduled_at": "2026-12-11T16:30:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-11T16:30:37+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 0,
+    "views": 263,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.6,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 942.4,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4619,
+     "post_video_view_time": 942383,
+     "blue_reels_play_count": 211,
+     "fb_reels_total_plays": 263,
+     "fb_reels_replay_count": 52,
      "post_video_followers": 0
     },
     "shares": null,
@@ -72,13 +149,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1,
+    "views": 2,
     "total_interactions": 0,
-    "avg_watch_s": 1.3,
-    "watch_time_s": 1.3,
+    "avg_watch_s": 2.5,
+    "watch_time_s": 5.0,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -90,11 +167,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 978.7,
+    "watch_time_s": 1002.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5723,
-     "post_video_view_time": 978673,
+     "post_video_avg_time_watched": 5725,
+     "post_video_view_time": 1002005,
      "blue_reels_play_count": 175,
      "fb_reels_total_plays": 234,
      "fb_reels_replay_count": 59,
@@ -112,7 +189,7 @@
     }
    },
    "youtube": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -145,20 +222,20 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 157,
+    "views": 163,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 6.6,
+    "avg_watch_s": 6.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 714.1,
+    "watch_time_s": 716.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6551,
-     "post_video_view_time": 714102,
-     "blue_reels_play_count": 110,
-     "fb_reels_total_plays": 157,
-     "fb_reels_replay_count": 47,
+     "post_video_avg_time_watched": 6398,
+     "post_video_view_time": 716641,
+     "blue_reels_play_count": 112,
+     "fb_reels_total_plays": 163,
+     "fb_reels_replay_count": 51,
      "post_video_followers": 0
     },
     "shares": null,
@@ -194,20 +271,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 292,
+    "views": 294,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1044.0,
+    "watch_time_s": 1058.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4924,
-     "post_video_view_time": 1043973,
-     "blue_reels_play_count": 213,
-     "fb_reels_total_plays": 292,
-     "fb_reels_replay_count": 79,
+     "post_video_avg_time_watched": 4944,
+     "post_video_view_time": 1058067,
+     "blue_reels_play_count": 214,
+     "fb_reels_total_plays": 294,
+     "fb_reels_replay_count": 80,
      "post_video_followers": 0
     },
     "shares": null,
@@ -222,7 +299,7 @@
     }
    },
    "youtube": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -356,7 +433,7 @@
     }
    },
    "youtube": {
-    "views": 99,
+    "views": 95,
     "likes": 0,
     "comments": 1,
     "views_definition": "yt_view_count",
@@ -419,7 +496,7 @@
     }
    },
    "youtube": {
-    "views": 138,
+    "views": 140,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -2300,7 +2377,7 @@
    "facebook": {
     "likes": 10,
     "comments": 1,
-    "views": 1013,
+    "views": 1014,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -2311,8 +2388,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 7468,
      "post_video_view_time": 5130675,
-     "blue_reels_play_count": 687,
-     "fb_reels_total_plays": 1013,
+     "blue_reels_play_count": 688,
+     "fb_reels_total_plays": 1014,
      "fb_reels_replay_count": 326,
      "post_video_followers": 0
     },
@@ -2328,7 +2405,7 @@
     }
    },
    "youtube": {
-    "views": 167,
+    "views": 168,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -4558,7 +4635,7 @@
     }
    },
    "youtube": {
-    "views": 90,
+    "views": 93,
     "likes": 4,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -13489,11 +13566,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1146.6,
+    "watch_time_s": 1147.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5096,
-     "post_video_view_time": 1146624,
+     "post_video_avg_time_watched": 5075,
+     "post_video_view_time": 1147096,
      "blue_reels_play_count": 226,
      "fb_reels_total_plays": 311,
      "fb_reels_replay_count": 85,
@@ -20005,7 +20082,7 @@
     "youtube": "2026-11-04T21:40:33+00:00"
    },
    "youtube": {
-    "views": 59,
+    "views": 62,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -21082,13 +21159,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 13.5,
+    "avg_watch_s": 11.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 54.1,
+    "watch_time_s": 55.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 13527,
-     "post_video_view_time": 54111,
+     "post_video_avg_time_watched": 11118,
+     "post_video_view_time": 55590,
      "blue_reels_play_count": 5,
      "fb_reels_total_plays": 9,
      "fb_reels_replay_count": 4,
@@ -25176,11 +25253,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 1.3,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 2.6,
+    "watch_time_s": 3.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 1311,
-     "post_video_view_time": 2622,
+     "post_video_avg_time_watched": 1264,
+     "post_video_view_time": 3794,
      "blue_reels_play_count": 3,
      "fb_reels_total_plays": 3,
      "fb_reels_replay_count": 0,
