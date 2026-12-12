@@ -1,10 +1,39 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-12T14:47:22+00:00",
+ "updated_at": "2026-12-12T15:02:12+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-12-11-compilation": {
+   "type": "compilation",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "title": "QUIZ BÍBLICO: 39 perguntas (só 1% acerta todas!) | 10 min",
+   "hook": null,
+   "links": {
+    "youtube": "https://youtu.be/PnKFQ-n-0E0"
+   },
+   "scheduled_at": "2026-12-12T14:55:00+00:00",
+   "published_at": {
+    "youtube": "2026-12-12T14:55:44+00:00"
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "youtube": "available"
+   }
+  },
   "2026-12-12-3-truefalse": {
    "type": "truefalse",
    "date": "2026-12-12",
@@ -21,19 +50,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 34,
+    "views": 35,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 7.0,
+    "avg_watch_s": 6.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 147.7,
+    "watch_time_s": 149.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 7033,
-     "post_video_view_time": 147708,
-     "blue_reels_play_count": 23,
-     "fb_reels_total_plays": 34,
+     "post_video_avg_time_watched": 6487,
+     "post_video_view_time": 149208,
+     "blue_reels_play_count": 24,
+     "fb_reels_total_plays": 35,
      "fb_reels_replay_count": 11,
      "post_video_followers": 0
     },
@@ -76,11 +105,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 852.3,
+    "watch_time_s": 854.7,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3787,
-     "post_video_view_time": 852293,
+     "post_video_avg_time_watched": 3781,
+     "post_video_view_time": 854711,
      "blue_reels_play_count": 226,
      "fb_reels_total_plays": 275,
      "fb_reels_replay_count": 49,
@@ -98,7 +127,7 @@
     }
    },
    "youtube": {
-    "views": 9,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -232,7 +261,7 @@
     }
    },
    "youtube": {
-    "views": 56,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -295,7 +324,7 @@
     }
    },
    "youtube": {
-    "views": 132,
+    "views": 133,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -418,7 +447,7 @@
     }
    },
    "youtube": {
-    "views": 49,
+    "views": 53,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -457,11 +486,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1110.1,
+    "watch_time_s": 1122.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4868,
-     "post_video_view_time": 1110087,
+     "post_video_avg_time_watched": 4899,
+     "post_video_view_time": 1122042,
      "blue_reels_play_count": 229,
      "fb_reels_total_plays": 293,
      "fb_reels_replay_count": 64,
@@ -581,11 +610,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 990.3,
+    "watch_time_s": 994.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6736,
-     "post_video_view_time": 990252,
+     "post_video_avg_time_watched": 6673,
+     "post_video_view_time": 994407,
      "blue_reels_play_count": 149,
      "fb_reels_total_plays": 210,
      "fb_reels_replay_count": 61,
