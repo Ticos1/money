@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:37:05+00:00",
+ "updated_at": "2026-12-12T23:12:14+00:00",
  "date": "2026-12-12",
  "paused": false,
  "problems": [],
@@ -72,6 +72,34 @@
     "youtube": "https://youtu.be/PnKFQ-n-0E0"
    },
    "title": "QUIZ BÍBLICO: 39 perguntas (só 1% acerta todas!) | 10 min"
+  },
+  {
+   "id": "2026-12-12-9-quiz",
+   "date": "2026-12-12",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-12T20:01",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": "2026-12-12T23:06:23+00:00",
+    "facebook": "2026-12-12T23:06:28+00:00",
+    "stories": "2026-12-12T23:07:09+00:00",
+    "whatsapp": null
+   },
+   "publish_skipped": {
+    "youtube": "pulado: limite de 5 vídeos por dia no YouTube (cota da API)"
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "instagram": "https://www.instagram.com/reel/Dg3cahZxg_x/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1185038973904359",
+    "stories": "story 18119748836036248"
+   },
+   "title": "Com o que Maria enxugou os pés de Jesus após ungi-los?"
   },
   {
    "id": "2026-12-12-8-truefalse",
