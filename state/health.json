@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-12T09:30:24+00:00",
+ "updated_at": "2026-12-12T11:17:31+00:00",
  "date": "2026-12-12",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-12-2-quiz",
+   "date": "2026-12-12",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-12T08:06",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-12T11:10:34+00:00",
+    "instagram": null,
+    "facebook": "2026-12-12T11:10:39+00:00",
+    "stories": "2026-12-12T11:11:13+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/KWkCNeV4ijs",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1737510287983801",
+    "stories": "story 18073234424787977"
+   },
+   "title": "Segundo o Salmo 127:3, os filhos são herança de quem?"
+  },
   {
    "id": "2026-12-12-1-verse",
    "date": "2026-12-12",
