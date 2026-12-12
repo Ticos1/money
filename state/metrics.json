@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-12T15:02:12+00:00",
+ "updated_at": "2026-12-12T15:14:00+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -34,6 +34,83 @@
     "youtube": "available"
    }
   },
+  "2026-12-12-4-quiz": {
+   "type": "quiz",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "title": "Em Jó 24:6, onde os ímpios cortam sua comida?",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "links": {
+    "youtube": "https://youtube.com/shorts/st5djFis8-Y",
+    "instagram": "https://www.instagram.com/reel/Dg2lcbbvhxG/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1921232869244163"
+   },
+   "scheduled_at": "2026-12-12T14:58:00+00:00",
+   "published_at": {
+    "instagram": "2026-12-12T15:06:03+00:00",
+    "facebook": "2026-12-12T15:06:08+00:00",
+    "youtube": "2026-12-12T15:05:26+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
   "2026-12-12-3-truefalse": {
    "type": "truefalse",
    "date": "2026-12-12",
@@ -50,20 +127,20 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 35,
+    "views": 58,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 6.5,
+    "avg_watch_s": 6.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 149.2,
+    "watch_time_s": 154.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6487,
-     "post_video_view_time": 149208,
-     "blue_reels_play_count": 24,
-     "fb_reels_total_plays": 35,
-     "fb_reels_replay_count": 11,
+     "post_video_avg_time_watched": 6443,
+     "post_video_view_time": 154647,
+     "blue_reels_play_count": 40,
+     "fb_reels_total_plays": 58,
+     "fb_reels_replay_count": 18,
      "post_video_followers": 0
     },
     "shares": null,
@@ -127,7 +204,7 @@
     }
    },
    "youtube": {
-    "views": 11,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -261,7 +338,7 @@
     }
    },
    "youtube": {
-    "views": 58,
+    "views": 56,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -324,7 +401,7 @@
     }
    },
    "youtube": {
-    "views": 133,
+    "views": 132,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -447,7 +524,7 @@
     }
    },
    "youtube": {
-    "views": 53,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -604,7 +681,7 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 210,
+    "views": 212,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -615,9 +692,9 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 6673,
      "post_video_view_time": 994407,
-     "blue_reels_play_count": 149,
-     "fb_reels_total_plays": 210,
-     "fb_reels_replay_count": 61,
+     "blue_reels_play_count": 150,
+     "fb_reels_total_plays": 212,
+     "fb_reels_replay_count": 62,
      "post_video_followers": 0
     },
     "shares": null,
