@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T09:11:51+00:00",
+ "updated_at": "2026-12-13T09:41:09+00:00",
  "date": "2026-12-13",
  "paused": false,
  "problems": [],
@@ -49,7 +49,31 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-12-13-1-verse",
+   "date": "2026-12-13",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-13T06:32",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-13T09:36:43+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 17882911131564248"
+   },
+   "title": "Salmos 119:114"
+  }
+ ],
  "specials": {
   "2026-12-13": {
    "key": "biblia",
