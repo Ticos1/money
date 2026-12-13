@@ -1,22 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-13T13:07:38+00:00",
+ "updated_at": "2026-12-13T15:06:46+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-13-3-truefalse": {
-   "type": "truefalse",
+  "2026-12-13-4-quiz": {
+   "type": "quiz",
    "date": "2026-12-13",
-   "time": "10:00",
-   "title": "Com o que Adão e Eva fizeram coberturas para si depois de perceberem que estavam nus?",
-   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "time": "12:00",
+   "title": "O que permanece para sempre, segundo Isaías 40:8?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29889183220693797"
+    "youtube": "https://youtube.com/shorts/Ni8SGr9bvx4",
+    "instagram": "https://www.instagram.com/reel/Dg5Jr03CQHR/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2220701468481472"
    },
-   "scheduled_at": "2026-12-13T12:57:00+00:00",
+   "scheduled_at": "2026-12-13T14:57:00+00:00",
    "published_at": {
-    "facebook": "2026-12-13T13:00:37+00:00"
+    "instagram": "2026-12-13T15:01:16+00:00",
+    "facebook": "2026-12-13T15:01:20+00:00",
+    "youtube": "2026-12-13T15:00:34+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -35,6 +51,67 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-13-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "title": "Com o que Adão e Eva fizeram coberturas para si depois de perceberem que estavam nus?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/29889183220693797"
+   },
+   "scheduled_at": "2026-12-13T12:57:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-13T13:00:37+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 221,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 5.1,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 800.1,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 5128,
+     "post_video_view_time": 800053,
+     "blue_reels_play_count": 164,
+     "fb_reels_total_plays": 221,
+     "fb_reels_replay_count": 57,
      "post_video_followers": 0
     },
     "shares": null,
@@ -70,20 +147,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 84,
+    "views": 93,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.3,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 288.1,
+    "watch_time_s": 316.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4299,
-     "post_video_view_time": 288084,
-     "blue_reels_play_count": 68,
-     "fb_reels_total_plays": 84,
-     "fb_reels_replay_count": 16,
+     "post_video_avg_time_watched": 4269,
+     "post_video_view_time": 315966,
+     "blue_reels_play_count": 76,
+     "fb_reels_total_plays": 93,
+     "fb_reels_replay_count": 17,
      "post_video_followers": 0
     },
     "shares": null,
@@ -98,7 +175,7 @@
     }
    },
    "youtube": {
-    "views": 0,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -174,13 +251,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 7.0,
+    "avg_watch_s": 6.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 63.2,
+    "watch_time_s": 64.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 7021,
-     "post_video_view_time": 63195,
+     "post_video_avg_time_watched": 6462,
+     "post_video_view_time": 64624,
      "blue_reels_play_count": 10,
      "fb_reels_total_plays": 12,
      "fb_reels_replay_count": 2,
@@ -309,7 +386,7 @@
     }
    },
    "youtube": {
-    "views": 418,
+    "views": 421,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -404,20 +481,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 251,
+    "views": 256,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.8,
+    "avg_watch_s": 5.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1060.1,
+    "watch_time_s": 1088.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5824,
-     "post_video_view_time": 1060076,
-     "blue_reels_play_count": 182,
-     "fb_reels_total_plays": 251,
-     "fb_reels_replay_count": 69,
+     "post_video_avg_time_watched": 5915,
+     "post_video_view_time": 1088470,
+     "blue_reels_play_count": 185,
+     "fb_reels_total_plays": 256,
+     "fb_reels_replay_count": 71,
      "post_video_followers": 0
     },
     "shares": null,
@@ -432,7 +509,7 @@
     }
    },
    "youtube": {
-    "views": 102,
+    "views": 105,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -556,7 +633,7 @@
     }
    },
    "youtube": {
-    "views": 34,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -636,22 +713,22 @@
     "youtube": "2026-12-12T11:10:34+00:00"
    },
    "facebook": {
-    "likes": 3,
+    "likes": 4,
     "comments": 2,
-    "views": 328,
+    "views": 331,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1145.8,
+    "watch_time_s": 1158.7,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4373,
-     "post_video_view_time": 1145775,
-     "blue_reels_play_count": 262,
-     "fb_reels_total_plays": 328,
-     "fb_reels_replay_count": 66,
+     "post_video_avg_time_watched": 4389,
+     "post_video_view_time": 1158698,
+     "blue_reels_play_count": 264,
+     "fb_reels_total_plays": 331,
+     "fb_reels_replay_count": 67,
      "post_video_followers": 0
     },
     "shares": null,
@@ -28419,20 +28496,20 @@
    "facebook": {
     "likes": 5,
     "comments": 0,
-    "views": 1283,
+    "views": 1285,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 5430.7,
+    "watch_time_s": 5447.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5604,
-     "post_video_view_time": 5430717,
-     "blue_reels_play_count": 969,
-     "fb_reels_total_plays": 1283,
-     "fb_reels_replay_count": 314,
+     "post_video_avg_time_watched": 5616,
+     "post_video_view_time": 5447895,
+     "blue_reels_play_count": 970,
+     "fb_reels_total_plays": 1285,
+     "fb_reels_replay_count": 315,
      "post_video_followers": 0
     },
     "shares": null,
