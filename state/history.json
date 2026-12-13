@@ -1,6 +1,100 @@
 {
  "posts": [
   {
+   "id": "2026-12-13-5-quiz",
+   "date": "2026-12-13",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-13T13:24",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-13T08:22:43+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Isaías 49:12",
+    "ref_label": "Isaías 49:12",
+    "question": "Qual é a terra mencionada como origem dos que virão de longe?",
+    "options": [
+     "Sinim",
+     "Babel",
+     "Eden",
+     "Carmelo"
+    ],
+    "answer": 0,
+    "evidence": "Sinim",
+    "passage": "Eis que estes virão de longe, e eis que estes do norte e do oeste, e estes da terra de Sinim.”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual é a terra mencionada como origem dos que virão de longe?\n\nA) Sinim\nB) Babel\nC) Eden\nD) Carmelo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #evangelico #teste #conhecimentobiblico #cristao #perguntasbiblicas #deus #palavradedeus #fe #desafio",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual é a terra mencionada como origem dos que virão de longe?\n\nA) Sinim\nB) Babel\nC) Eden\nD) Carmelo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #evangelico",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #gospel #fe #cristao",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #desafio #palavradedeus #teste",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQual é a terra mencionada como origem dos que virão de longe?\n\nA) Sinim\nB) Babel\nC) Eden\nD) Carmelo\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual é a terra mencionada como origem dos que virão de longe? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual é a terra mencionada como origem dos que virão de longe?\n\nA) Sinim\nB) Babel\nC) Eden\nD) Carmelo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #evangelico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "isaías"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-13T16:25:36+00:00",
+    "stories": "2026-12-13T16:26:18+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1544193084225283",
+    "stories": "story 18049092476840079"
+   }
+  },
+  {
    "id": "2026-12-13-4-quiz",
    "date": "2026-12-13",
    "slot": 4,
