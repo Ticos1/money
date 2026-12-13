@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:00:00+00:00",
+ "updated_at": "2026-12-13T20:07:21+00:00",
  "date": "2026-12-13",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-13-7-quiz",
+   "date": "2026-12-13",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-13T16:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-13T20:00:40+00:00",
+    "stories": "2026-12-13T20:01:21+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1127999623615637",
+    "stories": "story 17909660559355438"
+   },
+   "title": "Qual palavra do versículo 17 descreve quem recebe o empréstimo?"
+  },
   {
    "id": "2026-12-13-6-truefalse",
    "date": "2026-12-13",
