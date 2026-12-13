@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-13T00:37:33+00:00",
- "date": "2026-12-12",
+ "updated_at": "2026-12-13T06:00:47+00:00",
+ "date": "2026-12-13",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 433,
+   "fresh": 434,
    "days_left": null,
    "warn": false
   },
@@ -37,7 +37,7 @@
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 784,
+   "fresh": 789,
    "days_left": 87,
    "warn": false
   },
@@ -49,280 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-12-11-compilation",
-   "date": "2026-12-12",
-   "slot": 11,
-   "time": "12:00",
-   "publish_at": "2026-12-12T11:55",
-   "type": "compilation",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-12T14:55:44+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": null,
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtu.be/PnKFQ-n-0E0"
-   },
-   "title": "QUIZ BÍBLICO: 39 perguntas (só 1% acerta todas!) | 10 min"
-  },
-  {
-   "id": "2026-12-12-10-truefalse",
-   "date": "2026-12-12",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-12T21:28",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-13T00:30:41+00:00",
-    "stories": "2026-12-13T00:31:13+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1848855399490335",
-    "stories": "story 18122320903811860"
-   },
-   "title": "Que animal a lei mandava não amordaçar enquanto debulhava o grão?"
-  },
-  {
-   "id": "2026-12-12-9-quiz",
-   "date": "2026-12-12",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-12T20:01",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": "2026-12-12T23:06:23+00:00",
-    "facebook": "2026-12-12T23:06:28+00:00",
-    "stories": "2026-12-12T23:07:09+00:00",
-    "whatsapp": null
-   },
-   "publish_skipped": {
-    "youtube": "pulado: limite de 5 vídeos por dia no YouTube (cota da API)"
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "instagram": "https://www.instagram.com/reel/Dg3cahZxg_x/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1185038973904359",
-    "stories": "story 18119748836036248"
-   },
-   "title": "Com o que Maria enxugou os pés de Jesus após ungi-los?"
-  },
-  {
-   "id": "2026-12-12-8-truefalse",
-   "date": "2026-12-12",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-12T18:26",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-12T21:30:47+00:00",
-    "instagram": null,
-    "facebook": "2026-12-12T21:30:51+00:00",
-    "stories": "2026-12-12T21:31:54+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/K2Az1zN56Gs",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1718973103353565",
-    "stories": "story 18131924524896597"
-   },
-   "title": "Quem é citado primeiro na lista dos doze apóstolos em Mateus?"
-  },
-  {
-   "id": "2026-12-12-7-quiz",
-   "date": "2026-12-12",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-12T16:57",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-12T20:00:44+00:00",
-    "stories": "2026-12-12T20:01:15+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1680969603523997",
-    "stories": "story 17879864697588084"
-   },
-   "title": "Segundo o Salmo 139, de que modo o salmista foi feito?"
-  },
-  {
-   "id": "2026-12-12-6-truefalse",
-   "date": "2026-12-12",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-12T14:58",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-12T18:00:32+00:00",
-    "instagram": "2026-12-12T18:01:56+00:00",
-    "facebook": "2026-12-12T18:02:01+00:00",
-    "stories": "2026-12-12T18:02:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/ADZ5iqUKdfk",
-    "instagram": "https://www.instagram.com/reel/Dg25kv9hvkX/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/28974285705582175",
-    "stories": "story 18174726922487941"
-   },
-   "title": "Como se chamava o centurião que recebeu Paulo e outros prisioneiros para levá-los à Itália?"
-  },
-  {
-   "id": "2026-12-12-5-quiz",
-   "date": "2026-12-12",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-12T13:34",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-12T16:35:35+00:00",
-    "stories": "2026-12-12T16:36:09+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1637305150888978",
-    "stories": "story 17920259001516956"
-   },
-   "title": "Quem foi o espia enviado pela tribo de Judá?"
-  },
-  {
-   "id": "2026-12-12-4-quiz",
-   "date": "2026-12-12",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-12T11:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-12T15:05:26+00:00",
-    "instagram": "2026-12-12T15:06:03+00:00",
-    "facebook": "2026-12-12T15:06:08+00:00",
-    "stories": "2026-12-12T15:07:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/st5djFis8-Y",
-    "instagram": "https://www.instagram.com/reel/Dg2lcbbvhxG/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1921232869244163",
-    "stories": "story 18121367456081996"
-   },
-   "title": "Em Jó 24:6, onde os ímpios cortam sua comida?"
-  },
-  {
-   "id": "2026-12-12-3-truefalse",
-   "date": "2026-12-12",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-12T09:59",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-12T13:00:54+00:00",
-    "stories": "2026-12-12T13:01:29+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1745120853909613",
-    "stories": "story 17916374112665429"
-   },
-   "title": "Jesus crescia em sabedoria, em estatura e em quê diante de Deus e dos homens?"
-  },
-  {
-   "id": "2026-12-12-2-quiz",
-   "date": "2026-12-12",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-12T08:06",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-12T11:10:34+00:00",
-    "instagram": null,
-    "facebook": "2026-12-12T11:10:39+00:00",
-    "stories": "2026-12-12T11:11:13+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/KWkCNeV4ijs",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1737510287983801",
-    "stories": "story 18073234424787977"
-   },
-   "title": "Segundo o Salmo 127:3, os filhos são herança de quem?"
-  },
-  {
-   "id": "2026-12-12-1-verse",
-   "date": "2026-12-12",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-12T06:21",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-12T09:26:11+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18025886054954485"
-   },
-   "title": "1 Timóteo 1:15"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-13": {
    "key": "biblia",
