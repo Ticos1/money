@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T18:09:54+00:00",
+ "updated_at": "2026-12-14T20:08:54+00:00",
  "date": "2026-12-14",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-14-7-quiz",
+   "date": "2026-12-14",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-14T16:57",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-14T20:00:45+00:00",
+    "stories": "2026-12-14T20:01:19+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1497857551720408",
+    "stories": "story 18124306219958525"
+   },
+   "title": "Quantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?"
+  },
   {
    "id": "2026-12-14-6-truefalse",
    "date": "2026-12-14",
