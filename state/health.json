@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-14T00:25:37+00:00",
- "date": "2026-12-13",
+ "updated_at": "2026-12-14T09:04:14+00:00",
+ "date": "2026-12-14",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 4,
+  "used": 2,
   "max": 20,
   "enabled": true
  },
@@ -16,8 +16,8 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 506,
-   "days_left": 506,
+   "fresh": 505,
+   "days_left": 505,
    "warn": false
   },
   {
@@ -30,279 +30,25 @@
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 666,
-   "days_left": 74,
+   "fresh": 659,
+   "days_left": 73,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 781,
+   "fresh": 778,
    "days_left": 86,
    "warn": false
   },
   {
    "kind": "curiosity",
    "per_day": 0,
-   "fresh": 205,
+   "fresh": 204,
    "days_left": null,
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-13-10-truefalse",
-   "date": "2026-12-13",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-13T21:20",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-14T00:20:34+00:00",
-    "stories": "2026-12-14T00:21:06+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1180939824631377",
-    "stories": "story 18161028262480015"
-   },
-   "title": "Qual era o nome da mulher de Hamã?"
-  },
-  {
-   "id": "2026-12-13-9-quiz",
-   "date": "2026-12-13",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-13T20:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-13T23:05:34+00:00",
-    "instagram": "2026-12-13T23:06:11+00:00",
-    "facebook": "2026-12-13T23:06:15+00:00",
-    "stories": "2026-12-13T23:06:47+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/3f6F_Re4-CM",
-    "instagram": "https://www.instagram.com/reel/Dg6BMY9yEhO/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1465551815184574",
-    "stories": "story 18146993521717543"
-   },
-   "title": "Em que cidade Paulo menciona ter sofrido antes, segundo 1 Tessalonicenses 2?"
-  },
-  {
-   "id": "2026-12-13-8-truefalse",
-   "date": "2026-12-13",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-13T18:21",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-13T21:22:09+00:00",
-    "instagram": null,
-    "facebook": "2026-12-13T21:22:13+00:00",
-    "stories": "2026-12-13T21:22:54+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/2vB47yfd9Rc",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1205637291998602",
-    "stories": "story 18125084923948715"
-   },
-   "title": "O que o cobrador de impostos fazia enquanto orava?"
-  },
-  {
-   "id": "2026-12-13-7-quiz",
-   "date": "2026-12-13",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-13T16:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-13T20:00:40+00:00",
-    "stories": "2026-12-13T20:01:21+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1127999623615637",
-    "stories": "story 17909660559355438"
-   },
-   "title": "Qual palavra do versículo 17 descreve quem recebe o empréstimo?"
-  },
-  {
-   "id": "2026-12-13-6-truefalse",
-   "date": "2026-12-13",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-13T14:50",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-13T17:50:35+00:00",
-    "instagram": "2026-12-13T17:51:11+00:00",
-    "facebook": "2026-12-13T17:51:15+00:00",
-    "stories": "2026-12-13T17:51:47+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/F0nyw4fO57Y",
-    "instagram": "https://www.instagram.com/reel/Dg5dIyGN11M/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1348957697332170",
-    "stories": "story 17925240303525674"
-   },
-   "title": "Em qual ano do reinado Josias começou a buscar o Deus de Davi?"
-  },
-  {
-   "id": "2026-12-13-5-quiz",
-   "date": "2026-12-13",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-13T13:24",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-13T16:25:36+00:00",
-    "stories": "2026-12-13T16:26:18+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1544193084225283",
-    "stories": "story 18049092476840079"
-   },
-   "title": "Qual é a terra mencionada como origem dos que virão de longe?"
-  },
-  {
-   "id": "2026-12-13-4-quiz",
-   "date": "2026-12-13",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-13T11:57",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-13T15:00:34+00:00",
-    "instagram": "2026-12-13T15:01:16+00:00",
-    "facebook": "2026-12-13T15:01:20+00:00",
-    "stories": "2026-12-13T15:01:52+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/Ni8SGr9bvx4",
-    "instagram": "https://www.instagram.com/reel/Dg5Jr03CQHR/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2220701468481472",
-    "stories": "story 18187392172437629"
-   },
-   "title": "O que permanece para sempre, segundo Isaías 40:8?"
-  },
-  {
-   "id": "2026-12-13-3-truefalse",
-   "date": "2026-12-13",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-13T09:57",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-13T13:00:37+00:00",
-    "stories": "2026-12-13T13:01:11+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29889183220693797",
-    "stories": "story 18151236739581287"
-   },
-   "title": "Com o que Adão e Eva fizeram coberturas para si depois de perceberem que estavam nus?"
-  },
-  {
-   "id": "2026-12-13-2-quiz",
-   "date": "2026-12-13",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-13T07:56",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-13T11:00:34+00:00",
-    "instagram": null,
-    "facebook": "2026-12-13T11:00:39+00:00",
-    "stories": "2026-12-13T11:01:14+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/zhUNuETQsj0",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1196688052801174",
-    "stories": "story 18001536243022512"
-   },
-   "title": "A palavra de Deus é lâmpada para os meus..."
-  },
-  {
-   "id": "2026-12-13-1-verse",
-   "date": "2026-12-13",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-13T06:32",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-13T09:36:43+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 17882911131564248"
-   },
-   "title": "Salmos 119:114"
-  }
- ],
- "specials": {
-  "2026-12-13": {
-   "key": "biblia",
-   "name": "Dia da Bíblia",
-   "hook": "Hoje é o Dia da Bíblia! 📖"
-  }
- }
+ "today_done": [],
+ "specials": {}
 }
