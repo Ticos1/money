@@ -1,22 +1,24 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-14T20:08:50+00:00",
+ "updated_at": "2026-12-14T21:47:30+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-14-7-quiz": {
-   "type": "quiz",
+  "2026-12-14-8-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-14",
-   "time": "17:00",
-   "title": "Quantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?",
-   "hook": "Pergunta bíblica que poucos acertam",
+   "time": "18:30",
+   "title": "Qual foi o pedido de Jesus ao Pai por quem o crucificava?",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1497857551720408"
+    "youtube": "https://youtube.com/shorts/T7GfsccD430",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2202603767360898"
    },
-   "scheduled_at": "2026-12-14T19:57:00+00:00",
+   "scheduled_at": "2026-12-14T21:38:00+00:00",
    "published_at": {
-    "facebook": "2026-12-14T20:00:45+00:00"
+    "facebook": "2026-12-14T21:40:43+00:00",
+    "youtube": "2026-12-14T21:40:37+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -35,6 +37,66 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-14-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-14",
+   "time": "17:00",
+   "title": "Quantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1497857551720408"
+   },
+   "scheduled_at": "2026-12-14T19:57:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-14T20:00:45+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 0,
+    "views": 302,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 5.9,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 1317.1,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 5853,
+     "post_video_view_time": 1317137,
+     "blue_reels_play_count": 225,
+     "fb_reels_total_plays": 302,
+     "fb_reels_replay_count": 77,
      "post_video_followers": 0
     },
     "shares": null,
@@ -75,7 +137,7 @@
     "reach": 17,
     "saved": 0,
     "shares": 0,
-    "views": 19,
+    "views": 20,
     "total_interactions": 0,
     "avg_watch_s": 4.2,
     "watch_time_s": 71.0,
@@ -84,19 +146,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 1,
+    "views": 2,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 8.9,
+    "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 8.9,
+    "watch_time_s": 9.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 8943,
-     "post_video_view_time": 8943,
-     "blue_reels_play_count": 1,
-     "fb_reels_total_plays": 1,
+     "post_video_avg_time_watched": 4912,
+     "post_video_view_time": 9824,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 2,
      "fb_reels_replay_count": 0,
      "post_video_followers": 0
     },
@@ -112,7 +174,7 @@
     }
    },
    "youtube": {
-    "views": 15,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -145,20 +207,20 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 326,
+    "views": 351,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.7,
+    "avg_watch_s": 4.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1132.0,
+    "watch_time_s": 1270.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4697,
-     "post_video_view_time": 1131978,
-     "blue_reels_play_count": 247,
-     "fb_reels_total_plays": 326,
-     "fb_reels_replay_count": 79,
+     "post_video_avg_time_watched": 4811,
+     "post_video_view_time": 1270286,
+     "blue_reels_play_count": 268,
+     "fb_reels_total_plays": 351,
+     "fb_reels_replay_count": 83,
      "post_video_followers": 1
     },
     "shares": null,
@@ -208,20 +270,20 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 277,
+    "views": 312,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 6.2,
+    "avg_watch_s": 6.3,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1250.0,
+    "watch_time_s": 1399.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6157,
-     "post_video_view_time": 1249973,
-     "blue_reels_play_count": 204,
-     "fb_reels_total_plays": 277,
-     "fb_reels_replay_count": 73,
+     "post_video_avg_time_watched": 6301,
+     "post_video_view_time": 1398973,
+     "blue_reels_play_count": 229,
+     "fb_reels_total_plays": 312,
+     "fb_reels_replay_count": 83,
      "post_video_followers": 0
     },
     "shares": null,
@@ -346,7 +408,7 @@
     }
    },
    "youtube": {
-    "views": 33,
+    "views": 34,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -480,7 +542,7 @@
     }
    },
    "youtube": {
-    "views": 73,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -638,19 +700,19 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 168,
+    "views": 172,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.5,
+    "avg_watch_s": 4.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 592.2,
+    "watch_time_s": 598.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4486,
-     "post_video_view_time": 592173,
-     "blue_reels_play_count": 132,
-     "fb_reels_total_plays": 168,
+     "post_video_avg_time_watched": 4403,
+     "post_video_view_time": 598929,
+     "blue_reels_play_count": 136,
+     "fb_reels_total_plays": 172,
      "fb_reels_replay_count": 36,
      "post_video_followers": 0
     },
@@ -823,20 +885,20 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 434,
+    "views": 439,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 2059.3,
+    "watch_time_s": 2077.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6600,
-     "post_video_view_time": 2059283,
-     "blue_reels_play_count": 312,
-     "fb_reels_total_plays": 434,
-     "fb_reels_replay_count": 122,
+     "post_video_avg_time_watched": 6594,
+     "post_video_view_time": 2077295,
+     "blue_reels_play_count": 316,
+     "fb_reels_total_plays": 439,
+     "fb_reels_replay_count": 123,
      "post_video_followers": 0
     },
     "shares": null,
@@ -1395,13 +1457,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 6.3,
+    "avg_watch_s": 6.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1227.3,
+    "watch_time_s": 1267.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6326,
-     "post_video_view_time": 1227258,
+     "post_video_avg_time_watched": 6499,
+     "post_video_view_time": 1267318,
      "blue_reels_play_count": 195,
      "fb_reels_total_plays": 281,
      "fb_reels_replay_count": 86,
