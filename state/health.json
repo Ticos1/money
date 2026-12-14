@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-14T20:08:54+00:00",
+ "updated_at": "2026-12-14T21:47:35+00:00",
  "date": "2026-12-14",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-14-8-truefalse",
+   "date": "2026-12-14",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-14T18:38",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-14T21:40:37+00:00",
+    "instagram": null,
+    "facebook": "2026-12-14T21:40:43+00:00",
+    "stories": "2026-12-14T21:41:17+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/T7GfsccD430",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2202603767360898",
+    "stories": "story 18139915729668989"
+   },
+   "title": "Qual foi o pedido de Jesus ao Pai por quem o crucificava?"
+  },
   {
    "id": "2026-12-14-7-quiz",
    "date": "2026-12-14",
