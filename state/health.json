@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-14T13:03:55+00:00",
+ "updated_at": "2026-12-14T15:19:22+00:00",
  "date": "2026-12-14",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-14-4-quiz",
+   "date": "2026-12-14",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-14T12:06",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-14T15:10:46+00:00",
+    "instagram": "2026-12-14T15:11:28+00:00",
+    "facebook": "2026-12-14T15:11:32+00:00",
+    "stories": "2026-12-14T15:12:04+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/v_94aVg7cCU",
+    "instagram": "https://www.instagram.com/reel/Dg7vpUHqvEl/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/3650696915108466",
+    "stories": "story 18395073838231735"
+   },
+   "title": "Em Marcos 6, o que Jesus permitiu que os doze levassem para a viagem?"
+  },
   {
    "id": "2026-12-14-3-truefalse",
    "date": "2026-12-14",
