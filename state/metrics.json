@@ -1,22 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-14T16:37:39+00:00",
+ "updated_at": "2026-12-14T18:09:49+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-14-5-quiz": {
-   "type": "quiz",
+  "2026-12-14-6-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-14",
-   "time": "13:30",
-   "title": "Na parábola, quantas moedas de dracma a mulher tinha?",
-   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "time": "15:00",
+   "title": "Em qual vale os espias cortaram um cacho de uvas carregado por dois homens?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1177435351537409"
+    "youtube": "https://youtube.com/shorts/4efb9idKlTk",
+    "instagram": "https://www.instagram.com/reel/Dg8DGTPxlIJ/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1640378871223433"
    },
-   "scheduled_at": "2026-12-14T16:28:00+00:00",
+   "scheduled_at": "2026-12-14T18:00:00+00:00",
    "published_at": {
-    "facebook": "2026-12-14T16:30:45+00:00"
+    "instagram": "2026-12-14T18:01:20+00:00",
+    "facebook": "2026-12-14T18:01:26+00:00",
+    "youtube": "2026-12-14T18:00:46+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -36,6 +52,67 @@
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
      "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-14-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-14",
+   "time": "13:30",
+   "title": "Na parábola, quantas moedas de dracma a mulher tinha?",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1177435351537409"
+   },
+   "scheduled_at": "2026-12-14T16:28:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-14T16:30:45+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 0,
+    "views": 284,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.8,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 879.5,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4832,
+     "post_video_view_time": 879544,
+     "blue_reels_play_count": 217,
+     "fb_reels_total_plays": 284,
+     "fb_reels_replay_count": 67,
+     "post_video_followers": 1
     },
     "shares": null,
     "views_3s": null,
@@ -82,22 +159,22 @@
     "views_definition": "ig_views"
    },
    "facebook": {
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
-    "views": 0,
+    "views": 240,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 0.0,
+    "avg_watch_s": 6.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 0.0,
+    "watch_time_s": 977.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 0,
-     "post_video_view_time": 0,
-     "blue_reels_play_count": 0,
-     "fb_reels_total_plays": 0,
-     "fb_reels_replay_count": 0,
+     "post_video_avg_time_watched": 6144,
+     "post_video_view_time": 976994,
+     "blue_reels_play_count": 177,
+     "fb_reels_total_plays": 240,
+     "fb_reels_replay_count": 63,
      "post_video_followers": 0
     },
     "shares": null,
@@ -112,7 +189,7 @@
     }
    },
    "youtube": {
-    "views": 2,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -145,19 +222,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 235,
+    "views": 236,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.3,
+    "avg_watch_s": 3.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 615.9,
+    "watch_time_s": 661.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3276,
-     "post_video_view_time": 615940,
-     "blue_reels_play_count": 191,
-     "fb_reels_total_plays": 235,
+     "post_video_avg_time_watched": 3445,
+     "post_video_view_time": 661613,
+     "blue_reels_play_count": 192,
+     "fb_reels_total_plays": 236,
      "fb_reels_replay_count": 44,
      "post_video_followers": 0
     },
@@ -222,7 +299,7 @@
     }
    },
    "youtube": {
-    "views": 28,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -265,19 +342,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 5,
+    "views": 6,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 1.7,
+    "avg_watch_s": 1.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 6.9,
+    "watch_time_s": 7.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 1717,
-     "post_video_view_time": 6870,
-     "blue_reels_play_count": 4,
-     "fb_reels_total_plays": 5,
+     "post_video_avg_time_watched": 1488,
+     "post_video_view_time": 7442,
+     "blue_reels_play_count": 5,
+     "fb_reels_total_plays": 6,
      "fb_reels_replay_count": 1,
      "post_video_followers": 0
     },
@@ -419,7 +496,7 @@
     }
    },
    "youtube": {
-    "views": 218,
+    "views": 219,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -514,19 +591,19 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 167,
+    "views": 168,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 590.9,
+    "watch_time_s": 592.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4510,
-     "post_video_view_time": 590925,
-     "blue_reels_play_count": 131,
-     "fb_reels_total_plays": 167,
+     "post_video_avg_time_watched": 4486,
+     "post_video_view_time": 592173,
+     "blue_reels_play_count": 132,
+     "fb_reels_total_plays": 168,
      "fb_reels_replay_count": 36,
      "post_video_followers": 0
     },
@@ -542,7 +619,7 @@
     }
    },
    "youtube": {
-    "views": 287,
+    "views": 286,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -1316,20 +1393,20 @@
    "facebook": {
     "likes": 4,
     "comments": 3,
-    "views": 340,
+    "views": 342,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.4,
+    "avg_watch_s": 4.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1200.0,
+    "watch_time_s": 1215.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4427,
-     "post_video_view_time": 1199983,
-     "blue_reels_play_count": 271,
-     "fb_reels_total_plays": 340,
-     "fb_reels_replay_count": 69,
+     "post_video_avg_time_watched": 4468,
+     "post_video_view_time": 1215382,
+     "blue_reels_play_count": 272,
+     "fb_reels_total_plays": 342,
+     "fb_reels_replay_count": 70,
      "post_video_followers": 0
     },
     "shares": null,
@@ -1788,7 +1865,7 @@
     }
    },
    "youtube": {
-    "views": 26,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -4004,7 +4081,7 @@
     }
    },
    "youtube": {
-    "views": 170,
+    "views": 172,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
