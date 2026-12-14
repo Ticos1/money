@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-14T16:37:45+00:00",
+ "updated_at": "2026-12-14T18:09:54+00:00",
  "date": "2026-12-14",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-14-6-truefalse",
+   "date": "2026-12-14",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-14T15:00",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-14T18:00:46+00:00",
+    "instagram": "2026-12-14T18:01:20+00:00",
+    "facebook": "2026-12-14T18:01:26+00:00",
+    "stories": "2026-12-14T18:02:47+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/4efb9idKlTk",
+    "instagram": "https://www.instagram.com/reel/Dg8DGTPxlIJ/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1640378871223433",
+    "stories": "story 18166724869438477"
+   },
+   "title": "Em qual vale os espias cortaram um cacho de uvas carregado por dois homens?"
+  },
   {
    "id": "2026-12-14-5-quiz",
    "date": "2026-12-14",
