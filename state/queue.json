@@ -1,3 +1,990 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-14-10-truefalse",
+   "date": "2026-12-14",
+   "slot": 10,
+   "time": "21:30",
+   "publish_at": "2026-12-14T21:29",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-14T08:23:56+00:00",
+   "source": "bank",
+   "bank_id": "q1070",
+   "model": null,
+   "content": {
+    "ref": "Jonas 3:6",
+    "ref_label": "Jonas 3:6",
+    "question": "Depois de cobrir-se de pano de saco, sobre o que o rei de Nínive se sentou?",
+    "shown": "Espinhos",
+    "is_true": false,
+    "correct": "Cinzas",
+    "evidence": "sentou-se sobre cinzas",
+    "passage": "A notícia chegou ao rei de Nínive, e ele se levantou do seu trono, tirou o seu manto real, cobriu-se de pano de saco e sentou-se sobre cinzas.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nDepois de cobrir-se de pano de saco, sobre o que o rei de Nínive se sentou?\nResposta: Espinhos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #cristao #conhecimentobiblico #biblia #evangelico #gospel #fe #perguntasbiblicas #desafiobiblico #palavradedeus #deus",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nDepois de cobrir-se de pano de saco, sobre o que o rei de Nínive se sentou?\nResposta: Espinhos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #gospel",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #gospel #biblia #desafiobiblico",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #evangelico #biblia #jesus",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nDepois de cobrir-se de pano de saco, sobre o que o rei de Nínive se sentou?\nResposta: Espinhos\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nDepois de cobrir-se de pano de saco, sobre o que o rei de Nínive se sentou?\nResposta: Espinhos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #desafiobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jonas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.87,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-10-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-9-quiz",
+   "date": "2026-12-14",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-14T20:09",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-14T08:23:37+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Êxodo 35:31",
+    "ref_label": "Êxodo 35:31",
+    "question": "Qual expressão descreve o que o Senhor deu a Bezalel em Êxodo 35?",
+    "options": [
+     "Espírito de Deus",
+     "Fogo divino",
+     "Luz celestial",
+     "Vento santo"
+    ],
+    "answer": 0,
+    "evidence": "Espírito de Deus",
+    "passage": "Ele o encheu com o Espírito de Deus, em sabedoria, em entendimento, em conhecimento e em todo tipo de habilidade artesanal;",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual expressão descreve o que o Senhor deu a Bezalel em Êxodo 35?\n\nA) Espírito de Deus\nB) Fogo divino\nC) Luz celestial\nD) Vento santo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #conhecimentobiblico #biblia #palavradedeus #gospel #cristao #fe #deus #perguntasbiblicas #desafio",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual expressão descreve o que o Senhor deu a Bezalel em Êxodo 35?\n\nA) Espírito de Deus\nB) Fogo divino\nC) Luz celestial\nD) Vento santo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #palavradedeus",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #fe #conhecimentobiblico",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #gospel #desafio",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual expressão descreve o que o Senhor deu a Bezalel em Êxodo 35?\n\nA) Espírito de Deus\nB) Fogo divino\nC) Luz celestial\nD) Vento santo\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual expressão descreve o que o Senhor deu a Bezalel em Êxodo 35? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual expressão descreve o que o Senhor deu a Bezalel em Êxodo 35?\n\nA) Espírito de Deus\nB) Fogo divino\nC) Luz celestial\nD) Vento santo\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #perguntasbiblicas",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "êxodo"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-9-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-8-truefalse",
+   "date": "2026-12-14",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-14T18:38",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-14T08:23:15+00:00",
+   "source": "bank",
+   "bank_id": "q1290",
+   "model": null,
+   "content": {
+    "ref": "Lucas 23:34",
+    "ref_label": "Lucas 23:34",
+    "question": "Qual foi o pedido de Jesus ao Pai por quem o crucificava?",
+    "shown": "Perdoa-lhes",
+    "is_true": true,
+    "correct": "Perdoa-lhes",
+    "evidence": "Pai, perdoa-lhes",
+    "passage": "Jesus disse: “Pai, perdoa-lhes, pois eles não sabem o que estão fazendo.” Dividindo as suas vestes entre si, lançaram sortes.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQual foi o pedido de Jesus ao Pai por quem o crucificava?\nResposta: Perdoa-lhes\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#sextasanta #verdadeirooufalso #quizbiblico #desafiobiblico #jesus #biblia #cristao #deus #palavradedeus #gospel #evangelico #conhecimentobiblico",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQual foi o pedido de Jesus ao Pai por quem o crucificava?\nResposta: Perdoa-lhes\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#sextasanta #verdadeirooufalso #quizbiblico #biblia",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#sextasanta #verdadeirooufalso #quizbiblico #fe #conhecimentobiblico",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#sextasanta #verdadeirooufalso #quizbiblico #perguntasbiblicas #conhecimentobiblico",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nQual foi o pedido de Jesus ao Pai por quem o crucificava?\nResposta: Perdoa-lhes\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQual foi o pedido de Jesus ao Pai por quem o crucificava?\nResposta: Perdoa-lhes\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #sextasanta #verdadeirooufalso #quizbiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "sextasanta",
+      "lucas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.19,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-7-quiz",
+   "date": "2026-12-14",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-14T16:57",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-14T08:22:58+00:00",
+   "source": "bank",
+   "bank_id": "q073",
+   "model": null,
+   "content": {
+    "ref": "1 Samuel 17:40",
+    "ref_label": "1 Samuel 17:40",
+    "question": "Quantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?",
+    "options": [
+     "Cinco",
+     "Uma",
+     "Três",
+     "Sete"
+    ],
+    "answer": 0,
+    "evidence": "cinco pedras lisas",
+    "passage": "Ele pegou o seu cajado na mão, escolheu cinco pedras lisas no riacho e as colocou na bolsa de pastor que trazia consigo. Com a sua funda na mão, ele se aproximou do filisteu.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nQuantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?\n\nA) Cinco\nB) Uma\nC) Três\nD) Sete\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #jesus #biblia #conhecimentobiblico #deus #cristao #evangelico #palavradedeus #perguntasbiblicas #desafio",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nQuantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?\n\nA) Cinco\nB) Uma\nC) Três\nD) Sete\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #fe #teste",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #conhecimentobiblico #deus",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #desafio #deus #perguntasbiblicas",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nQuantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?\n\nA) Cinco\nB) Uma\nC) Três\nD) Sete\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quantas pedras lisas Davi pegou no riacho antes de enfrentar Golias? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nQuantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?\n\nA) Cinco\nB) Uma\nC) Três\nD) Sete\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #fe",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "1 samuel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.42,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-7-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-6-truefalse",
+   "date": "2026-12-14",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-14T15:00",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-14T08:22:39+00:00",
+   "source": "bank",
+   "bank_id": "q121",
+   "model": null,
+   "content": {
+    "ref": "Números 13:23",
+    "ref_label": "Números 13:23",
+    "question": "Em qual vale os espias cortaram um cacho de uvas carregado por dois homens?",
+    "shown": "Vale de Escol",
+    "is_true": true,
+    "correct": "Vale de Escol",
+    "evidence": "chegaram ao vale de Escol",
+    "passage": "Eles chegaram ao vale de Escol e cortaram dali um ramo com um único cacho de uvas, e o carregaram em uma vara entre dois homens. Eles também trouxeram algumas romãs e figos.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nEm qual vale os espias cortaram um cacho de uvas carregado por dois homens?\nResposta: Vale de Escol\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #deus #cristao #desafiobiblico #conhecimentobiblico #palavradedeus #gospel #perguntasbiblicas #jesus #biblia",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nEm qual vale os espias cortaram um cacho de uvas carregado por dois homens?\nResposta: Vale de Escol\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #cristao #desafiobiblico",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #gospel #conhecimentobiblico #fe",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #desafiobiblico #palavradedeus #jesus",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nEm qual vale os espias cortaram um cacho de uvas carregado por dois homens?\nResposta: Vale de Escol\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nEm qual vale os espias cortaram um cacho de uvas carregado por dois homens?\nResposta: Vale de Escol\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #desafiobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "números"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.1,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-5-quiz",
+   "date": "2026-12-14",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-14T13:28",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-14T08:22:21+00:00",
+   "source": "bank",
+   "bank_id": "q055",
+   "model": null,
+   "content": {
+    "ref": "Lucas 15:8",
+    "ref_label": "Lucas 15:8",
+    "question": "Na parábola, quantas moedas de dracma a mulher tinha?",
+    "options": [
+     "Três",
+     "Cem",
+     "Dez",
+     "Sete"
+    ],
+    "answer": 2,
+    "evidence": "dez moedas de dracma",
+    "passage": "“Ou qual mulher, se tivesse dez moedas de dracma e perdesse uma delas, não acenderia uma candeia, varreria a casa e procuraria diligentemente até encontrá-la?",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nNa parábola, quantas moedas de dracma a mulher tinha?\n\nA) Três\nB) Cem\nC) Dez\nD) Sete\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #palavradedeus #fe #biblia #conhecimentobiblico #desafio #teste #cristao #deus #gospel",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nNa parábola, quantas moedas de dracma a mulher tinha?\n\nA) Três\nB) Cem\nC) Dez\nD) Sete\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #conhecimentobiblico",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #deus #cristao",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #palavradedeus #gospel #teste",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nNa parábola, quantas moedas de dracma a mulher tinha?\n\nA) Três\nB) Cem\nC) Dez\nD) Sete\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Na parábola, quantas moedas de dracma a mulher tinha? #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nNa parábola, quantas moedas de dracma a mulher tinha?\n\nA) Três\nB) Cem\nC) Dez\nD) Sete\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #perguntasbiblicas",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "lucas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.65,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-5-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-4-quiz",
+   "date": "2026-12-14",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-14T12:06",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-14T08:22:03+00:00",
+   "source": "bank",
+   "bank_id": "q1180",
+   "model": null,
+   "content": {
+    "ref": "Marcos 6:8",
+    "ref_label": "Marcos 6:8",
+    "question": "Em Marcos 6, o que Jesus permitiu que os doze levassem para a viagem?",
+    "options": [
+     "Uma lanterna",
+     "Uma bolsa de moedas",
+     "Um bordão",
+     "Uma espada"
+    ],
+    "answer": 2,
+    "evidence": "a não ser um bordão",
+    "passage": "Ordenou-lhes que não levassem nada para a viagem, a não ser um bordão: nem pão, nem alforje, nem dinheiro em seus cintos,",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nEm Marcos 6, o que Jesus permitiu que os doze levassem para a viagem?\n\nA) Uma lanterna\nB) Uma bolsa de moedas\nC) Um bordão\nD) Uma espada\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #jesus #fe #palavradedeus #teste #biblia #perguntasbiblicas #evangelico #desafio #conhecimentobiblico",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nEm Marcos 6, o que Jesus permitiu que os doze levassem para a viagem?\n\nA) Uma lanterna\nB) Uma bolsa de moedas\nC) Um bordão\nD) Uma espada\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #fe #teste",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #desafio #deus",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #evangelico #gospel #palavradedeus",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nEm Marcos 6, o que Jesus permitiu que os doze levassem para a viagem?\n\nA) Uma lanterna\nB) Uma bolsa de moedas\nC) Um bordão\nD) Uma espada\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Em Marcos 6, o que Jesus permitiu que os doze levassem para a viagem? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nEm Marcos 6, o que Jesus permitiu que os doze levassem para a viagem?\n\nA) Uma lanterna\nB) Uma bolsa de moedas\nC) Um bordão\nD) Uma espada\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #jesus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "marcos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-4-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-3-truefalse",
+   "date": "2026-12-14",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-14T09:51",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-14T08:21:42+00:00",
+   "source": "bank",
+   "bank_id": "q1012",
+   "model": null,
+   "content": {
+    "ref": "1 Reis 10:19",
+    "ref_label": "1 Reis 10:19",
+    "question": "Quantos degraus tinha o trono de Salomão?",
+    "shown": "Seis",
+    "is_true": true,
+    "correct": "Seis",
+    "evidence": "Havia seis degraus para o trono",
+    "passage": "Havia seis degraus para o trono, e o topo do trono era arredondado na parte de trás; e havia braços de ambos os lados junto ao assento, e dois leões em pé ao lado dos braços.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuantos degraus tinha o trono de Salomão?\nResposta: Seis\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #deus #palavradedeus #cristao #fe #gospel #evangelico #conhecimentobiblico #jesus #perguntasbiblicas #desafiobiblico",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuantos degraus tinha o trono de Salomão?\nResposta: Seis\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #deus",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #jesus #biblia #evangelico",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #desafiobiblico #evangelico #conhecimentobiblico",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nQuantos degraus tinha o trono de Salomão?\nResposta: Seis\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Quantos degraus tinha o trono de Salomão? #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuantos degraus tinha o trono de Salomão?\nResposta: Seis\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #perguntasbiblicas",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "1 reis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-2-quiz",
+   "date": "2026-12-14",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-14T07:52",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-14T08:21:26+00:00",
+   "source": "bank",
+   "bank_id": "q883",
+   "model": null,
+   "content": {
+    "ref": "Atos 8:27",
+    "ref_label": "Atos 8:27",
+    "question": "O eunuco etíope servia sob qual rainha?",
+    "options": [
+     "Ester",
+     "Candace",
+     "Jezabel",
+     "Vasti"
+    ],
+    "answer": 1,
+    "evidence": "sob Candace, rainha dos etíopes",
+    "passage": "Ele se levantou e foi. Havia ali um homem da Etiópia, um eunuco de grande autoridade sob Candace, rainha dos etíopes, responsável por todos os tesouros da rainha, que tinha vindo a Jerusalém para adorar.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nO eunuco etíope servia sob qual rainha?\n\nA) Ester\nB) Candace\nC) Jezabel\nD) Vasti\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #desafio #conhecimentobiblico #gospel #fe #biblia #deus #jesus #teste #perguntasbiblicas",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nO eunuco etíope servia sob qual rainha?\n\nA) Ester\nB) Candace\nC) Jezabel\nD) Vasti\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #cristao",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #gospel #biblia #palavradedeus",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #deus #palavradedeus",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nO eunuco etíope servia sob qual rainha?\n\nA) Ester\nB) Candace\nC) Jezabel\nD) Vasti\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: O eunuco etíope servia sob qual rainha? #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nO eunuco etíope servia sob qual rainha?\n\nA) Ester\nB) Candace\nC) Jezabel\nD) Vasti\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #biblia",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "atos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.46,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-2-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-14-1-verse",
+   "date": "2026-12-14",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-14T06:24",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-14T08:21:09+00:00",
+   "source": "bank",
+   "bank_id": "v597",
+   "model": null,
+   "content": {
+    "ref": "Colossenses 1:11",
+    "ref_label": "Colossenses 1:11",
+    "verse_text": "Fortalecidos com todo o poder, conforme a força da sua glória, para toda perseverança e constância, com alegria…",
+    "on_screen": "Deus fortalece você com o poder dele.",
+    "reflection": "Paulo orava para que os irmãos fossem fortalecidos com o poder de Deus para perseverar com alegria. Você não precisa enfrentar o dia só com suas forças. Peça a força dele.",
+    "theme": "força",
+    "mood": "reflexao",
+    "tags": [
+     "forca",
+     "perseveranca"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de força: Colossenses 1:11\n“Fortalecidos com todo o poder, conforme a força da sua glória, para toda perseverança e constância, com alegria…” (Colossenses 1:11)\n\nHoje Paulo pede que sejamos fortalecidos pelo poder da glória de Deus, para que possamos perseverar com alegria. Não carregue o peso do dia só com suas forças; entregue‑se a Ele e sinta o apoio divino. Compartilhe esta palavra e inspire alguém a confiar na força que só o Senhor oferece.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeforca #forca #perseveranca #versiculododia #versiculo #esperanca #biblia #fe #reflexao #palavradedeus #devocional #cristao",
+    "facebook": "Versículo de força: Colossenses 1:11\n“Fortalecidos com todo o poder, conforme a força da sua glória, para toda perseverança e constância, com alegria…” (Colossenses 1:11)\n\nHoje Paulo pede que sejamos fortalecidos pelo poder da glória de Deus, para que possamos perseverar com alegria. Não carregue o peso do dia só com suas forças; entregue‑se a Ele e sinta o apoio divino. Compartilhe esta palavra e inspire alguém a confiar na força que só o Senhor oferece.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeforca #forca #perseveranca #versiculododia",
+    "tiktok": "Versículo de força\nFortaleça-se no poder de Deus e persevere com alegria. ✨\n#versiculodeforca #forca #perseveranca #versiculododia #versiculo",
+    "kwai": "Versículo de força\nFortaleça-se no poder de Deus e persevere com alegria. ✨\n#versiculodeforca #forca #perseveranca #versiculododia #versiculo",
+    "whatsapp": "“Fortalecidos com todo o poder, conforme a força da sua glória, para toda perseverança e constância, com alegria…” (Colossenses 1:11)\n\nHoje Paulo pede que sejamos fortalecidos pelo poder da glória de Deus, para que possamos perseverar com alegria. Não carregue o peso do dia só com suas forças; entregue‑se a Ele e sinta o apoio divino. Compartilhe esta palavra e inspire alguém a confiar na força que só o Senhor oferece.\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de força: Colossenses 1:11 🙏 #shorts",
+     "description": "Versículo de força: Colossenses 1:11\n“Fortalecidos com todo o poder, conforme a força da sua glória, para toda perseverança e constância, com alegria…” (Colossenses 1:11)\n\nHoje Paulo pede que sejamos fortalecidos pelo poder da glória de Deus, para que possamos perseverar com alegria. Não carregue o peso do dia só com suas forças; entregue‑se a Ele e sinta o apoio divino. Compartilhe esta palavra e inspire alguém a confiar na força que só o Senhor oferece.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculodeforca #forca #perseveranca",
+     "tags": [
+      "versículo de força",
+      "versículos de força",
+      "força",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "forca",
+      "perseveranca",
+      "colossenses"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-reflexao-1",
+    "title": "Águas Tranquilas",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Advogado Fiel",
+     "artist": "Bruna Karla"
+    },
+    {
+     "title": "Me Atraiu",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 19.25,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-14/2026-12-14-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  }
+ ]
 }
