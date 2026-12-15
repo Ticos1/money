@@ -1,22 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-15T16:26:58+00:00",
+ "updated_at": "2026-12-15T18:03:23+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-15-5-quiz": {
-   "type": "quiz",
+  "2026-12-15-6-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-15",
-   "time": "13:30",
-   "title": "Quem tentou descobrir o segredo da força de Sansão?",
-   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "time": "15:00",
+   "title": "Complete Paulo: 'Combati o bom combate, terminei a corrida, guardei...'",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1095450556878430"
+    "youtube": "https://youtube.com/shorts/shTdPdZ8XOY",
+    "instagram": "https://www.instagram.com/reel/Dg-nUbMTcWh/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/29674336175526718"
    },
-   "scheduled_at": "2026-12-15T16:20:00+00:00",
+   "scheduled_at": "2026-12-15T17:54:00+00:00",
    "published_at": {
-    "facebook": "2026-12-15T16:20:50+00:00"
+    "instagram": "2026-12-15T17:56:18+00:00",
+    "facebook": "2026-12-15T17:56:23+00:00",
+    "youtube": "2026-12-15T17:55:44+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -36,6 +52,67 @@
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
      "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-15-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-15",
+   "time": "13:30",
+   "title": "Quem tentou descobrir o segredo da força de Sansão?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1095450556878430"
+   },
+   "scheduled_at": "2026-12-15T16:20:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-15T16:20:50+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 1,
+    "views": 273,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 3.7,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 777.8,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 3686,
+     "post_video_view_time": 777780,
+     "blue_reels_play_count": 219,
+     "fb_reels_total_plays": 273,
+     "fb_reels_replay_count": 54,
+     "post_video_followers": 1
     },
     "shares": null,
     "views_3s": null,
@@ -72,31 +149,31 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 2,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
+    "avg_watch_s": 0.5,
+    "watch_time_s": 0.5,
     "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 59,
+    "views": 60,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 2.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 118.3,
+    "watch_time_s": 121.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 2231,
-     "post_video_view_time": 118291,
-     "blue_reels_play_count": 53,
-     "fb_reels_total_plays": 59,
+     "post_video_avg_time_watched": 2247,
+     "post_video_view_time": 121345,
+     "blue_reels_play_count": 54,
+     "fb_reels_total_plays": 60,
      "fb_reels_replay_count": 6,
      "post_video_followers": 0
     },
@@ -112,7 +189,7 @@
     }
    },
    "youtube": {
-    "views": 0,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -145,19 +222,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 193,
+    "views": 194,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 565.0,
+    "watch_time_s": 567.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3509,
-     "post_video_view_time": 564960,
-     "blue_reels_play_count": 161,
-     "fb_reels_total_plays": 193,
+     "post_video_avg_time_watched": 3503,
+     "post_video_view_time": 567615,
+     "blue_reels_play_count": 162,
+     "fb_reels_total_plays": 194,
      "fb_reels_replay_count": 32,
      "post_video_followers": 0
     },
@@ -194,20 +271,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 275,
+    "views": 280,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.9,
+    "avg_watch_s": 4.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 869.5,
+    "watch_time_s": 891.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3899,
-     "post_video_view_time": 869544,
-     "blue_reels_play_count": 223,
-     "fb_reels_total_plays": 275,
-     "fb_reels_replay_count": 52,
+     "post_video_avg_time_watched": 3960,
+     "post_video_view_time": 891172,
+     "blue_reels_play_count": 226,
+     "fb_reels_total_plays": 280,
+     "fb_reels_replay_count": 54,
      "post_video_followers": 0
     },
     "shares": null,
@@ -451,19 +528,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 311,
+    "views": 312,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1355.9,
+    "watch_time_s": 1358.7,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5819,
-     "post_video_view_time": 1355907,
-     "blue_reels_play_count": 233,
-     "fb_reels_total_plays": 311,
+     "post_video_avg_time_watched": 5806,
+     "post_video_view_time": 1358676,
+     "blue_reels_play_count": 234,
+     "fb_reels_total_plays": 312,
      "fb_reels_replay_count": 78,
      "post_video_followers": 0
     },
@@ -505,7 +582,7 @@
     "reach": 45,
     "saved": 0,
     "shares": 0,
-    "views": 52,
+    "views": 54,
     "total_interactions": 0,
     "avg_watch_s": 3.5,
     "watch_time_s": 159.1,
@@ -575,19 +652,19 @@
    "facebook": {
     "likes": 3,
     "comments": 1,
-    "views": 418,
+    "views": 422,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.0,
+    "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1573.1,
+    "watch_time_s": 1581.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4962,
-     "post_video_view_time": 1573119,
-     "blue_reels_play_count": 319,
-     "fb_reels_total_plays": 418,
+     "post_video_avg_time_watched": 4895,
+     "post_video_view_time": 1581364,
+     "blue_reels_play_count": 323,
+     "fb_reels_total_plays": 422,
      "fb_reels_replay_count": 99,
      "post_video_followers": 1
     },
@@ -666,7 +743,7 @@
     }
    },
    "youtube": {
-    "views": 26,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -699,19 +776,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 239,
+    "views": 240,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 673.6,
+    "watch_time_s": 674.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3490,
-     "post_video_view_time": 673626,
-     "blue_reels_play_count": 193,
-     "fb_reels_total_plays": 239,
+     "post_video_avg_time_watched": 3475,
+     "post_video_view_time": 674218,
+     "blue_reels_play_count": 194,
+     "fb_reels_total_plays": 240,
      "fb_reels_replay_count": 46,
      "post_video_followers": 0
     },
@@ -776,7 +853,7 @@
     }
    },
    "youtube": {
-    "views": 47,
+    "views": 46,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
