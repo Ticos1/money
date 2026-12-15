@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-15T21:27:23+00:00",
+ "updated_at": "2026-12-15T23:18:31+00:00",
  "date": "2026-12-15",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-15-9-quiz",
+   "date": "2026-12-15",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-15T20:09",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-15T23:10:38+00:00",
+    "instagram": "2026-12-15T23:12:02+00:00",
+    "facebook": "2026-12-15T23:12:07+00:00",
+    "stories": "2026-12-15T23:12:39+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/MGscu9rb8X4",
+    "instagram": "https://www.instagram.com/reel/Dg_Lcn_i3Ph/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1179904731246411",
+    "stories": "story 17966794008000704"
+   },
+   "title": "Qual sacerdote ungiu Salomão como rei?"
+  },
   {
    "id": "2026-12-15-8-truefalse",
    "date": "2026-12-15",
