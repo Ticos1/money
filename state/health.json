@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-15T00:33:44+00:00",
- "date": "2026-12-14",
+ "updated_at": "2026-12-15T09:07:23+00:00",
+ "date": "2026-12-15",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 1,
   "max": 20,
   "enabled": true
  },
@@ -16,28 +16,28 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 505,
-   "days_left": 505,
+   "fresh": 503,
+   "days_left": 503,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 431,
+   "fresh": 429,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 659,
-   "days_left": 73,
+   "fresh": 651,
+   "days_left": 72,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 778,
+   "fresh": 774,
    "days_left": 86,
    "warn": false
   },
@@ -49,254 +49,6 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-14-10-truefalse",
-   "date": "2026-12-14",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-14T21:29",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-15T00:30:44+00:00",
-    "stories": "2026-12-15T00:31:17+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29938298295763888",
-    "stories": "story 18077928431784894"
-   },
-   "title": "Depois de cobrir-se de pano de saco, sobre o que o rei de Nínive se sentou?"
-  },
-  {
-   "id": "2026-12-14-9-quiz",
-   "date": "2026-12-14",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-14T20:09",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-14T23:10:40+00:00",
-    "instagram": "2026-12-14T23:11:18+00:00",
-    "facebook": "2026-12-14T23:11:23+00:00",
-    "stories": "2026-12-14T23:11:58+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/6LS-Gune328",
-    "instagram": "https://www.instagram.com/reel/Dg8mkA_M7ju/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1843802820220937",
-    "stories": "story 17927532714226017"
-   },
-   "title": "Qual expressão descreve o que o Senhor deu a Bezalel em Êxodo 35?"
-  },
-  {
-   "id": "2026-12-14-8-truefalse",
-   "date": "2026-12-14",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-14T18:38",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-14T21:40:37+00:00",
-    "instagram": null,
-    "facebook": "2026-12-14T21:40:43+00:00",
-    "stories": "2026-12-14T21:41:17+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/T7GfsccD430",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2202603767360898",
-    "stories": "story 18139915729668989"
-   },
-   "title": "Qual foi o pedido de Jesus ao Pai por quem o crucificava?"
-  },
-  {
-   "id": "2026-12-14-7-quiz",
-   "date": "2026-12-14",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-14T16:57",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-14T20:00:45+00:00",
-    "stories": "2026-12-14T20:01:19+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1497857551720408",
-    "stories": "story 18124306219958525"
-   },
-   "title": "Quantas pedras lisas Davi pegou no riacho antes de enfrentar Golias?"
-  },
-  {
-   "id": "2026-12-14-6-truefalse",
-   "date": "2026-12-14",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-14T15:00",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-14T18:00:46+00:00",
-    "instagram": "2026-12-14T18:01:20+00:00",
-    "facebook": "2026-12-14T18:01:26+00:00",
-    "stories": "2026-12-14T18:02:47+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/4efb9idKlTk",
-    "instagram": "https://www.instagram.com/reel/Dg8DGTPxlIJ/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1640378871223433",
-    "stories": "story 18166724869438477"
-   },
-   "title": "Em qual vale os espias cortaram um cacho de uvas carregado por dois homens?"
-  },
-  {
-   "id": "2026-12-14-5-quiz",
-   "date": "2026-12-14",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-14T13:28",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-14T16:30:45+00:00",
-    "stories": "2026-12-14T16:31:27+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1177435351537409",
-    "stories": "story 18255849022309153"
-   },
-   "title": "Na parábola, quantas moedas de dracma a mulher tinha?"
-  },
-  {
-   "id": "2026-12-14-4-quiz",
-   "date": "2026-12-14",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-14T12:06",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-14T15:10:46+00:00",
-    "instagram": "2026-12-14T15:11:28+00:00",
-    "facebook": "2026-12-14T15:11:32+00:00",
-    "stories": "2026-12-14T15:12:04+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/v_94aVg7cCU",
-    "instagram": "https://www.instagram.com/reel/Dg7vpUHqvEl/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/3650696915108466",
-    "stories": "story 18395073838231735"
-   },
-   "title": "Em Marcos 6, o que Jesus permitiu que os doze levassem para a viagem?"
-  },
-  {
-   "id": "2026-12-14-3-truefalse",
-   "date": "2026-12-14",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-14T09:51",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-14T12:55:36+00:00",
-    "stories": "2026-12-14T12:56:44+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2373567043511294",
-    "stories": "story 18185840182434569"
-   },
-   "title": "Quantos degraus tinha o trono de Salomão?"
-  },
-  {
-   "id": "2026-12-14-2-quiz",
-   "date": "2026-12-14",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-14T07:52",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-14T10:55:55+00:00",
-    "instagram": null,
-    "facebook": "2026-12-14T10:56:00+00:00",
-    "stories": "2026-12-14T10:56:34+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/oN2vaGyk9Ms",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/3094359390912712",
-    "stories": "story 18151347592566291"
-   },
-   "title": "O eunuco etíope servia sob qual rainha?"
-  },
-  {
-   "id": "2026-12-14-1-verse",
-   "date": "2026-12-14",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-14T06:24",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-14T09:26:16+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18381070711301223"
-   },
-   "title": "Colossenses 1:11"
-  }
- ],
+ "today_done": [],
  "specials": {}
 }
