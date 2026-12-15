@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T18:03:28+00:00",
+ "updated_at": "2026-12-15T20:13:50+00:00",
  "date": "2026-12-15",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-15-7-quiz",
+   "date": "2026-12-15",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-15T17:01",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-15T20:05:42+00:00",
+    "stories": "2026-12-15T20:06:17+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2109659373038788",
+    "stories": "story 18146920519718163"
+   },
+   "title": "Em nome de quem Jesus mandou batizar os discípulos?"
+  },
   {
    "id": "2026-12-15-6-truefalse",
    "date": "2026-12-15",
