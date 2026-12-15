@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:16:08+00:00",
+ "updated_at": "2026-12-15T13:21:22+00:00",
  "date": "2026-12-15",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-15-3-truefalse",
+   "date": "2026-12-15",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-15T10:10",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-15T13:10:52+00:00",
+    "stories": "2026-12-15T13:11:26+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1944739850226055",
+    "stories": "story 18137449123753464"
+   },
+   "title": "O que Paulo pediu que Timóteo trouxesse de Trôade, junto com os livros?"
+  },
   {
    "id": "2026-12-15-2-quiz",
    "date": "2026-12-15",
