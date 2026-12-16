@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-16T13:03:39+00:00",
+ "updated_at": "2026-12-16T15:04:26+00:00",
  "date": "2026-12-16",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-16-4-quiz",
+   "date": "2026-12-16",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-16T11:53",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-16T14:55:34+00:00",
+    "instagram": "2026-12-16T14:56:10+00:00",
+    "facebook": "2026-12-16T14:56:14+00:00",
+    "stories": "2026-12-16T14:56:56+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/uxM9KwtYr9A",
+    "instagram": "https://www.instagram.com/reel/DhA3fiquv4y/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1198943272460578",
+    "stories": "story 18125277133757042"
+   },
+   "title": "Segundo Mateus, com o que estava misturado o vinho azedo oferecido a Jesus antes da cruz?"
+  },
   {
    "id": "2026-12-16-3-truefalse",
    "date": "2026-12-16",
