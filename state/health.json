@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:07:50+00:00",
+ "updated_at": "2026-12-16T20:01:46+00:00",
  "date": "2026-12-16",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-16-7-quiz",
+   "date": "2026-12-16",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-16T16:53",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-16T19:55:38+00:00",
+    "stories": "2026-12-16T19:56:28+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/991337263829985",
+    "stories": "story 17938871190142925"
+   },
+   "title": "Em qual cidade Absalão quis ser proclamado rei?"
+  },
   {
    "id": "2026-12-16-6-truefalse",
    "date": "2026-12-16",
