@@ -1,22 +1,24 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-16T20:01:42+00:00",
+ "updated_at": "2026-12-16T21:31:41+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-16-7-quiz": {
-   "type": "quiz",
+  "2026-12-16-8-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-16",
-   "time": "17:00",
-   "title": "Em qual cidade Absalão quis ser proclamado rei?",
-   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "time": "18:30",
+   "title": "O que o rei fez com o rolo das palavras de Jeremias?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/991337263829985"
+    "youtube": "https://youtube.com/shorts/we_S9W1zfxc",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/4452007811719341"
    },
-   "scheduled_at": "2026-12-16T19:53:00+00:00",
+   "scheduled_at": "2026-12-16T21:24:00+00:00",
    "published_at": {
-    "facebook": "2026-12-16T19:55:38+00:00"
+    "facebook": "2026-12-16T21:26:08+00:00",
+    "youtube": "2026-12-16T21:26:04+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -35,6 +37,66 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-16-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "title": "Em qual cidade Absalão quis ser proclamado rei?",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/991337263829985"
+   },
+   "scheduled_at": "2026-12-16T19:53:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-16T19:55:38+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 63,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 3.2,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 159.1,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 3181,
+     "post_video_view_time": 159056,
+     "blue_reels_play_count": 51,
+     "fb_reels_total_plays": 63,
+     "fb_reels_replay_count": 12,
      "post_video_followers": 0
     },
     "shares": null,
@@ -72,13 +134,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 3,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
-    "views": 6,
+    "views": 10,
     "total_interactions": 0,
-    "avg_watch_s": 5.9,
-    "watch_time_s": 17.8,
+    "avg_watch_s": 6.4,
+    "watch_time_s": 31.8,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -112,7 +174,7 @@
     }
    },
    "youtube": {
-    "views": 68,
+    "views": 100,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -145,19 +207,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 217,
+    "views": 218,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.3,
+    "avg_watch_s": 4.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 732.6,
+    "watch_time_s": 733.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4259,
-     "post_video_view_time": 732640,
-     "blue_reels_play_count": 172,
-     "fb_reels_total_plays": 217,
+     "post_video_avg_time_watched": 4239,
+     "post_video_view_time": 733372,
+     "blue_reels_play_count": 173,
+     "fb_reels_total_plays": 218,
      "fb_reels_replay_count": 45,
      "post_video_followers": 1
     },
@@ -196,31 +258,31 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 9,
+    "reach": 14,
     "saved": 0,
     "shares": 0,
-    "views": 13,
+    "views": 17,
     "total_interactions": 0,
-    "avg_watch_s": 6.0,
-    "watch_time_s": 53.6,
+    "avg_watch_s": 4.1,
+    "watch_time_s": 56.9,
     "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 234,
+    "views": 238,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 875.4,
+    "watch_time_s": 894.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4731,
-     "post_video_view_time": 875355,
-     "blue_reels_play_count": 186,
-     "fb_reels_total_plays": 234,
+     "post_video_avg_time_watched": 4732,
+     "post_video_view_time": 894481,
+     "blue_reels_play_count": 190,
+     "fb_reels_total_plays": 238,
      "fb_reels_replay_count": 48,
      "post_video_followers": 0
     },
@@ -236,7 +298,7 @@
     }
    },
    "youtube": {
-    "views": 123,
+    "views": 148,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -543,7 +605,7 @@
     }
    },
    "youtube": {
-    "views": 131,
+    "views": 133,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -666,7 +728,7 @@
     }
    },
    "youtube": {
-    "views": 33,
+    "views": 34,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -1651,7 +1713,7 @@
     }
    },
    "youtube": {
-    "views": 219,
+    "views": 218,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
