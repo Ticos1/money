@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-16T16:47:31+00:00",
+ "updated_at": "2026-12-16T18:07:50+00:00",
  "date": "2026-12-16",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-16-6-truefalse",
+   "date": "2026-12-16",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-16T14:57",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-16T18:00:59+00:00",
+    "instagram": "2026-12-16T18:01:34+00:00",
+    "facebook": "2026-12-16T18:01:39+00:00",
+    "stories": "2026-12-16T18:02:20+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/vMqei_cbYXc",
+    "instagram": "https://www.instagram.com/reel/DhBMtjkBDQO/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1934054227756571",
+    "stories": "story 18152366998600810"
+   },
+   "title": "O discípulo que correu mais rápido chegou primeiro ao quê?"
+  },
   {
    "id": "2026-12-16-5-quiz",
    "date": "2026-12-16",
