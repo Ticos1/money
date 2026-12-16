@@ -1,22 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-16T13:03:34+00:00",
+ "updated_at": "2026-12-16T15:04:22+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-16-3-truefalse": {
-   "type": "truefalse",
+  "2026-12-16-4-quiz": {
+   "type": "quiz",
    "date": "2026-12-16",
-   "time": "10:00",
-   "title": "O que Jesus pediu ao Pai na cruz, pelos que o crucificavam?",
-   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "time": "12:00",
+   "title": "Segundo Mateus, com o que estava misturado o vinho azedo oferecido a Jesus antes da cruz?",
+   "hook": "Teste rápido: você acerta de primeira?",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1463737679154206"
+    "youtube": "https://youtube.com/shorts/uxM9KwtYr9A",
+    "instagram": "https://www.instagram.com/reel/DhA3fiquv4y/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1198943272460578"
    },
-   "scheduled_at": "2026-12-16T12:51:00+00:00",
+   "scheduled_at": "2026-12-16T14:53:00+00:00",
    "published_at": {
-    "facebook": "2026-12-16T12:55:44+00:00"
+    "instagram": "2026-12-16T14:56:10+00:00",
+    "facebook": "2026-12-16T14:56:14+00:00",
+    "youtube": "2026-12-16T14:55:34+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -35,6 +51,67 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-16-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "title": "O que Jesus pediu ao Pai na cruz, pelos que o crucificavam?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1463737679154206"
+   },
+   "scheduled_at": "2026-12-16T12:51:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-16T12:55:44+00:00"
+   },
+   "facebook": {
+    "likes": 2,
+    "comments": 0,
+    "views": 190,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.9,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 673.9,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4883,
+     "post_video_view_time": 673866,
+     "blue_reels_play_count": 138,
+     "fb_reels_total_plays": 190,
+     "fb_reels_replay_count": 52,
      "post_video_followers": 0
     },
     "shares": null,
@@ -70,19 +147,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 255,
+    "views": 257,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 716.3,
+    "watch_time_s": 721.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3226,
-     "post_video_view_time": 716349,
-     "blue_reels_play_count": 222,
-     "fb_reels_total_plays": 255,
+     "post_video_avg_time_watched": 3221,
+     "post_video_view_time": 721517,
+     "blue_reels_play_count": 224,
+     "fb_reels_total_plays": 257,
      "fb_reels_replay_count": 33,
      "post_video_followers": 0
     },
@@ -232,7 +309,7 @@
     }
    },
    "youtube": {
-    "views": 88,
+    "views": 91,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -295,7 +372,7 @@
     }
    },
    "youtube": {
-    "views": 136,
+    "views": 131,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -378,13 +455,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 45,
+    "reach": 49,
     "saved": 0,
     "shares": 0,
-    "views": 65,
+    "views": 70,
     "total_interactions": 0,
-    "avg_watch_s": 6.0,
-    "watch_time_s": 267.9,
+    "avg_watch_s": 5.9,
+    "watch_time_s": 289.0,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -624,19 +701,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 282,
+    "views": 283,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 895.9,
+    "watch_time_s": 897.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3929,
-     "post_video_view_time": 895907,
-     "blue_reels_play_count": 228,
-     "fb_reels_total_plays": 282,
+     "post_video_avg_time_watched": 3918,
+     "post_video_view_time": 897302,
+     "blue_reels_play_count": 229,
+     "fb_reels_total_plays": 283,
      "fb_reels_replay_count": 54,
      "post_video_followers": 0
     },
@@ -2251,19 +2328,19 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 282,
+    "views": 283,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1268.7,
+    "watch_time_s": 1272.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6472,
-     "post_video_view_time": 1268656,
-     "blue_reels_play_count": 196,
-     "fb_reels_total_plays": 282,
+     "post_video_avg_time_watched": 6458,
+     "post_video_view_time": 1272410,
+     "blue_reels_play_count": 197,
+     "fb_reels_total_plays": 283,
      "fb_reels_replay_count": 86,
      "post_video_followers": 0
     },
