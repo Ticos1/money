@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T06:01:08+00:00",
+ "updated_at": "2026-12-16T09:08:31+00:00",
  "date": "2026-12-16",
  "paused": false,
  "problems": [],
@@ -8,7 +8,7 @@
   "max": 5
  },
  "groq": {
-  "used": 0,
+  "used": 2,
   "max": 20,
   "enabled": true
  },
@@ -16,29 +16,29 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 503,
-   "days_left": 503,
+   "fresh": 502,
+   "days_left": 502,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 432,
+   "fresh": 431,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 651,
-   "days_left": 72,
+   "fresh": 646,
+   "days_left": 71,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 779,
-   "days_left": 86,
+   "fresh": 771,
+   "days_left": 85,
    "warn": false
   },
   {
