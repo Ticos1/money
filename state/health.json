@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T09:08:31+00:00",
+ "updated_at": "2026-12-16T09:29:13+00:00",
  "date": "2026-12-16",
  "paused": false,
  "problems": [],
@@ -49,6 +49,30 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-12-16-1-verse",
+   "date": "2026-12-16",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-16T06:20",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-16T09:21:18+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 17984924727137163"
+   },
+   "title": "Êxodo 33:14"
+  }
+ ],
  "specials": {}
 }
