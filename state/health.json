@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-16T20:01:46+00:00",
+ "updated_at": "2026-12-16T21:31:53+00:00",
  "date": "2026-12-16",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-16-8-truefalse",
+   "date": "2026-12-16",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-16T18:24",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-16T21:26:04+00:00",
+    "instagram": null,
+    "facebook": "2026-12-16T21:26:08+00:00",
+    "stories": "2026-12-16T21:26:40+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/we_S9W1zfxc",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/4452007811719341",
+    "stories": "story 18035093513883331"
+   },
+   "title": "O que o rei fez com o rolo das palavras de Jeremias?"
+  },
   {
    "id": "2026-12-16-7-quiz",
    "date": "2026-12-16",
