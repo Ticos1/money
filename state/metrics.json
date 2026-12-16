@@ -1,24 +1,22 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-16T11:07:26+00:00",
+ "updated_at": "2026-12-16T13:03:34+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-16-2-quiz": {
-   "type": "quiz",
+  "2026-12-16-3-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-16",
-   "time": "08:00",
-   "title": "Qual a frase que o tolo diz no coração em Salmos 14:1?",
-   "hook": "Desafio bíblico do dia",
+   "time": "10:00",
+   "title": "O que Jesus pediu ao Pai na cruz, pelos que o crucificavam?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
    "links": {
-    "youtube": "https://youtube.com/shorts/zZe_GKEUDfQ",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1500769745537650"
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1463737679154206"
    },
-   "scheduled_at": "2026-12-16T10:59:00+00:00",
+   "scheduled_at": "2026-12-16T12:51:00+00:00",
    "published_at": {
-    "facebook": "2026-12-16T11:00:50+00:00",
-    "youtube": "2026-12-16T11:00:46+00:00"
+    "facebook": "2026-12-16T12:55:44+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +35,55 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
+  "2026-12-16-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-16",
+   "time": "08:00",
+   "title": "Qual a frase que o tolo diz no coração em Salmos 14:1?",
+   "hook": "Desafio bíblico do dia",
+   "links": {
+    "youtube": "https://youtube.com/shorts/zZe_GKEUDfQ",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1500769745537650"
+   },
+   "scheduled_at": "2026-12-16T10:59:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-16T11:00:50+00:00",
+    "youtube": "2026-12-16T11:00:46+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 0,
+    "views": 255,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 3.2,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 716.3,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 3226,
+     "post_video_view_time": 716349,
+     "blue_reels_play_count": 222,
+     "fb_reels_total_plays": 255,
+     "fb_reels_replay_count": 33,
      "post_video_followers": 0
     },
     "shares": null,
@@ -94,19 +141,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
+    "views": 1,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 0.0,
+    "avg_watch_s": 10.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 0.0,
+    "watch_time_s": 10.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 0,
-     "post_video_view_time": 0,
-     "blue_reels_play_count": 0,
-     "fb_reels_total_plays": 0,
+     "post_video_avg_time_watched": 10608,
+     "post_video_view_time": 10608,
+     "blue_reels_play_count": 1,
+     "fb_reels_total_plays": 1,
      "fb_reels_replay_count": 0,
      "post_video_followers": 0
     },
@@ -331,13 +378,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 44,
+    "reach": 45,
     "saved": 0,
     "shares": 0,
-    "views": 64,
+    "views": 65,
     "total_interactions": 0,
-    "avg_watch_s": 5.9,
-    "watch_time_s": 260.0,
+    "avg_watch_s": 6.0,
+    "watch_time_s": 267.9,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -404,19 +451,19 @@
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 283,
+    "views": 284,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.8,
+    "avg_watch_s": 3.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 853.4,
+    "watch_time_s": 853.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3759,
-     "post_video_view_time": 853442,
-     "blue_reels_play_count": 227,
-     "fb_reels_total_plays": 283,
+     "post_video_avg_time_watched": 3743,
+     "post_video_view_time": 853495,
+     "blue_reels_play_count": 228,
+     "fb_reels_total_plays": 284,
      "fb_reels_replay_count": 56,
      "post_video_followers": 1
     },
@@ -605,7 +652,7 @@
     }
    },
    "youtube": {
-    "views": 53,
+    "views": 56,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -2204,19 +2251,19 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 281,
+    "views": 282,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1267.3,
+    "watch_time_s": 1268.7,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6499,
-     "post_video_view_time": 1267318,
-     "blue_reels_play_count": 195,
-     "fb_reels_total_plays": 281,
+     "post_video_avg_time_watched": 6472,
+     "post_video_view_time": 1268656,
+     "blue_reels_play_count": 196,
+     "fb_reels_total_plays": 282,
      "fb_reels_replay_count": 86,
      "post_video_followers": 0
     },
