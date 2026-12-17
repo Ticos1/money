@@ -1,10 +1,21 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-17T09:06:30+00:00",
+ "updated_at": "2026-12-17T09:38:38+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-17-1-verse": {
+   "type": "verse",
+   "date": "2026-12-17",
+   "time": "06:30",
+   "title": "Hebreus 6:19",
+   "hook": "Legenda da IA",
+   "links": {},
+   "scheduled_at": "2026-12-17T09:27:00+00:00",
+   "published_at": {},
+   "metrics_status": {}
+  },
   "2026-12-16-10-truefalse": {
    "type": "truefalse",
    "date": "2026-12-16",
@@ -112,7 +123,7 @@
     }
    },
    "youtube": {
-    "views": 115,
+    "views": 114,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -211,13 +222,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.1,
+    "avg_watch_s": 3.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 160.3,
+    "watch_time_s": 164.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3144,
-     "post_video_view_time": 160349,
+     "post_video_avg_time_watched": 3171,
+     "post_video_view_time": 164916,
      "blue_reels_play_count": 52,
      "fb_reels_total_plays": 64,
      "fb_reels_replay_count": 12,
@@ -298,7 +309,7 @@
     }
    },
    "youtube": {
-    "views": 177,
+    "views": 170,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -385,10 +396,10 @@
     "reach": 40,
     "saved": 0,
     "shares": 0,
-    "views": 57,
+    "views": 58,
     "total_interactions": 0,
     "avg_watch_s": 5.9,
-    "watch_time_s": 234.4,
+    "watch_time_s": 241.6,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -400,11 +411,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1108.2,
+    "watch_time_s": 1109.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5379,
-     "post_video_view_time": 1108225,
+     "post_video_avg_time_watched": 5357,
+     "post_video_view_time": 1109020,
      "blue_reels_play_count": 207,
      "fb_reels_total_plays": 269,
      "fb_reels_replay_count": 62,
@@ -422,7 +433,7 @@
     }
    },
    "youtube": {
-    "views": 250,
+    "views": 245,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -4707,7 +4718,7 @@
     "reach": 80,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 104,
     "total_interactions": 0,
     "avg_watch_s": 3.8,
     "watch_time_s": 305.9,
