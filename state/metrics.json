@@ -1,10 +1,57 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-17T19:49:04+00:00",
+ "updated_at": "2026-12-17T20:06:54+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-17-7-quiz": {
+   "type": "quiz",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "title": "Complete o Salmo 27: “O SENHOR é a minha luz e a minha...”",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1843923086659045"
+   },
+   "scheduled_at": "2026-12-17T19:58:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-17T20:01:10+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
   "2026-12-17-6-truefalse": {
    "type": "truefalse",
    "date": "2026-12-17",
@@ -25,32 +72,32 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 10,
+    "reach": 23,
     "saved": 0,
     "shares": 0,
-    "views": 24,
+    "views": 25,
     "total_interactions": 1,
-    "avg_watch_s": 2.9,
-    "watch_time_s": 26.2,
+    "avg_watch_s": 3.2,
+    "watch_time_s": 71.3,
     "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 297,
+    "views": 302,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.6,
+    "avg_watch_s": 4.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 979.6,
+    "watch_time_s": 1012.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4620,
-     "post_video_view_time": 979610,
-     "blue_reels_play_count": 219,
-     "fb_reels_total_plays": 297,
-     "fb_reels_replay_count": 78,
+     "post_video_avg_time_watched": 4689,
+     "post_video_view_time": 1012885,
+     "blue_reels_play_count": 222,
+     "fb_reels_total_plays": 302,
+     "fb_reels_replay_count": 80,
      "post_video_followers": 0
     },
     "shares": null,
@@ -167,11 +214,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1012.3,
+    "watch_time_s": 1013.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4643,
-     "post_video_view_time": 1012340,
+     "post_video_avg_time_watched": 4625,
+     "post_video_view_time": 1013063,
      "blue_reels_play_count": 219,
      "fb_reels_total_plays": 282,
      "fb_reels_replay_count": 63,
