@@ -1,10 +1,57 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-17T12:58:37+00:00",
+ "updated_at": "2026-12-17T13:13:06+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-17-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-17",
+   "time": "10:00",
+   "title": "Segundo 2 Pedro, o Senhor não deseja que ninguém o quê?",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2469100000516136"
+   },
+   "scheduled_at": "2026-12-17T13:01:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-17T13:05:52+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
   "2026-12-17-2-quiz": {
    "type": "quiz",
    "date": "2026-12-17",
@@ -51,7 +98,7 @@
     }
    },
    "youtube": {
-    "views": 28,
+    "views": 37,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -334,7 +381,7 @@
     "reach": 14,
     "saved": 0,
     "shares": 0,
-    "views": 21,
+    "views": 22,
     "total_interactions": 0,
     "avg_watch_s": 5.1,
     "watch_time_s": 71.1,
@@ -458,7 +505,7 @@
     "reach": 47,
     "saved": 0,
     "shares": 0,
-    "views": 67,
+    "views": 68,
     "total_interactions": 0,
     "avg_watch_s": 5.5,
     "watch_time_s": 264.6,
@@ -495,7 +542,7 @@
     }
    },
    "youtube": {
-    "views": 251,
+    "views": 252,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -1518,11 +1565,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1600.8,
+    "watch_time_s": 1601.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4895,
-     "post_video_view_time": 1600790,
+     "post_video_avg_time_watched": 4883,
+     "post_video_view_time": 1601827,
      "blue_reels_play_count": 328,
      "fb_reels_total_plays": 428,
      "fb_reels_replay_count": 100,
@@ -18922,7 +18969,7 @@
     "reach": 106,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 128,
     "total_interactions": 0,
     "avg_watch_s": 3.9,
     "watch_time_s": 418.0,
@@ -25355,7 +25402,7 @@
     "reach": 9,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 9,
     "total_interactions": 0,
     "avg_watch_s": 2.4,
     "watch_time_s": 21.6,
