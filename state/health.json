@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T15:06:06+00:00",
+ "updated_at": "2026-12-17T16:40:51+00:00",
  "date": "2026-12-17",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-17-5-quiz",
+   "date": "2026-12-17",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-17T13:35",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-17T16:35:45+00:00",
+    "stories": "2026-12-17T16:36:19+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2656553411478050",
+    "stories": "story 18096658808245555"
+   },
+   "title": "Qual a cor do primeiro cavalo, cujo cavaleiro tinha um arco?"
+  },
   {
    "id": "2026-12-17-4-quiz",
    "date": "2026-12-17",
