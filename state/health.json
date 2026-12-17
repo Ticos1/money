@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-17T16:40:51+00:00",
+ "updated_at": "2026-12-17T18:09:38+00:00",
  "date": "2026-12-17",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-17-6-truefalse",
+   "date": "2026-12-17",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-17T14:59",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-17T18:00:42+00:00",
+    "instagram": "2026-12-17T18:01:17+00:00",
+    "facebook": "2026-12-17T18:01:21+00:00",
+    "stories": "2026-12-17T18:01:56+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/A7a1_P6aSUI",
+    "instagram": "https://www.instagram.com/reel/DhDxeeqB68o/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2307544926865290",
+    "stories": "story 17892930846486055"
+   },
+   "title": "Como Moisés chamou o filho que Zípora lhe deu em Midiã?"
+  },
   {
    "id": "2026-12-17-5-quiz",
    "date": "2026-12-17",
