@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-17T00:32:16+00:00",
- "date": "2026-12-16",
+ "updated_at": "2026-12-17T05:49:48+00:00",
+ "date": "2026-12-17",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 431,
+   "fresh": 434,
    "days_left": null,
    "warn": false
   },
@@ -37,8 +37,8 @@
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 771,
-   "days_left": 85,
+   "fresh": 818,
+   "days_left": 90,
    "warn": false
   },
   {
@@ -49,254 +49,12 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-16-10-truefalse",
-   "date": "2026-12-16",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-16T21:21",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-17T00:25:39+00:00",
-    "stories": "2026-12-17T00:27:01+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1169701072580544",
-    "stories": "story 17999682435063388"
-   },
-   "title": "Segundo Marcos, a quem Jesus ressuscitado apareceu primeiro?"
-  },
-  {
-   "id": "2026-12-16-9-quiz",
-   "date": "2026-12-16",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-16T19:56",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-16T23:00:43+00:00",
-    "instagram": "2026-12-16T23:01:19+00:00",
-    "facebook": "2026-12-16T23:01:23+00:00",
-    "stories": "2026-12-16T23:01:54+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/w8KUUIcLh9c",
-    "instagram": "https://www.instagram.com/reel/DhBvBH5S7fw/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29770511619246472",
-    "stories": "story 18168776794433812"
-   },
-   "title": "Aos pés de qual mestre Paulo foi instruído na lei?"
-  },
-  {
-   "id": "2026-12-16-8-truefalse",
-   "date": "2026-12-16",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-16T18:24",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-16T21:26:04+00:00",
-    "instagram": null,
-    "facebook": "2026-12-16T21:26:08+00:00",
-    "stories": "2026-12-16T21:26:40+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/we_S9W1zfxc",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/4452007811719341",
-    "stories": "story 18035093513883331"
-   },
-   "title": "O que o rei fez com o rolo das palavras de Jeremias?"
-  },
-  {
-   "id": "2026-12-16-7-quiz",
-   "date": "2026-12-16",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-16T16:53",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-16T19:55:38+00:00",
-    "stories": "2026-12-16T19:56:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/991337263829985",
-    "stories": "story 17938871190142925"
-   },
-   "title": "Em qual cidade Absalão quis ser proclamado rei?"
-  },
-  {
-   "id": "2026-12-16-6-truefalse",
-   "date": "2026-12-16",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-16T14:57",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-16T18:00:59+00:00",
-    "instagram": "2026-12-16T18:01:34+00:00",
-    "facebook": "2026-12-16T18:01:39+00:00",
-    "stories": "2026-12-16T18:02:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/vMqei_cbYXc",
-    "instagram": "https://www.instagram.com/reel/DhBMtjkBDQO/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1934054227756571",
-    "stories": "story 18152366998600810"
-   },
-   "title": "O discípulo que correu mais rápido chegou primeiro ao quê?"
-  },
-  {
-   "id": "2026-12-16-5-quiz",
-   "date": "2026-12-16",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-16T13:36",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-16T16:40:55+00:00",
-    "stories": "2026-12-16T16:41:35+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1513245440659800",
-    "stories": "story 18442470346149391"
-   },
-   "title": "A qual príncipe de Judá Ciro entregou os utensílios da casa do Senhor?"
-  },
-  {
-   "id": "2026-12-16-4-quiz",
-   "date": "2026-12-16",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-16T11:53",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-16T14:55:34+00:00",
-    "instagram": "2026-12-16T14:56:10+00:00",
-    "facebook": "2026-12-16T14:56:14+00:00",
-    "stories": "2026-12-16T14:56:56+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/uxM9KwtYr9A",
-    "instagram": "https://www.instagram.com/reel/DhA3fiquv4y/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1198943272460578",
-    "stories": "story 18125277133757042"
-   },
-   "title": "Segundo Mateus, com o que estava misturado o vinho azedo oferecido a Jesus antes da cruz?"
-  },
-  {
-   "id": "2026-12-16-3-truefalse",
-   "date": "2026-12-16",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-16T09:51",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-16T12:55:44+00:00",
-    "stories": "2026-12-16T12:56:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1463737679154206",
-    "stories": "story 18657800938015776"
-   },
-   "title": "O que Jesus pediu ao Pai na cruz, pelos que o crucificavam?"
-  },
-  {
-   "id": "2026-12-16-2-quiz",
-   "date": "2026-12-16",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-16T07:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-16T11:00:46+00:00",
-    "instagram": null,
-    "facebook": "2026-12-16T11:00:50+00:00",
-    "stories": "2026-12-16T11:02:02+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/zZe_GKEUDfQ",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1500769745537650",
-    "stories": "story 18149990674510799"
-   },
-   "title": "Qual a frase que o tolo diz no coração em Salmos 14:1?"
-  },
-  {
-   "id": "2026-12-16-1-verse",
-   "date": "2026-12-16",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-16T06:20",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-16T09:21:18+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 17984924727137163"
-   },
-   "title": "Êxodo 33:14"
+ "today_done": [],
+ "specials": {
+  "2026-12-24": {
+   "key": "natal",
+   "name": "Natal",
+   "hook": "Feliz Natal! 🎄 Jesus é o motivo da festa."
   }
- ],
- "specials": {}
+ }
 }
