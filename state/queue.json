@@ -1,3 +1,989 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-17-10-truefalse",
+   "date": "2026-12-17",
+   "slot": 10,
+   "time": "21:30",
+   "publish_at": "2026-12-17T21:31",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-17T08:25:01+00:00",
+   "source": "bank",
+   "bank_id": "q933",
+   "model": null,
+   "content": {
+    "ref": "1 Samuel 17:7",
+    "ref_label": "1 Samuel 17:7",
+    "question": "Quanto pesava a ponta de ferro da lança de Golias?",
+    "shown": "Cinquenta siclos",
+    "is_true": false,
+    "correct": "Seiscentos siclos",
+    "evidence": "pesava seiscentos siclos",
+    "passage": "A haste da sua lança era como um eixo de tecelão, e a ponta de ferro da lança pesava seiscentos siclos. E o seu escudeiro ia à sua frente.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuanto pesava a ponta de ferro da lança de Golias?\nResposta: Cinquenta siclos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #fe #gospel #desafiobiblico #cristao #jesus #evangelico #deus #biblia #perguntasbiblicas",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuanto pesava a ponta de ferro da lança de Golias?\nResposta: Cinquenta siclos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #conhecimentobiblico",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #evangelico #gospel #deus",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #gospel #evangelico #conhecimentobiblico",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nQuanto pesava a ponta de ferro da lança de Golias?\nResposta: Cinquenta siclos\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nQuanto pesava a ponta de ferro da lança de Golias?\nResposta: Cinquenta siclos\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #conhecimentobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "1 samuel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.1,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-10-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-9-quiz",
+   "date": "2026-12-17",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-17T20:04",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-17T08:24:39+00:00",
+   "source": "bank",
+   "bank_id": "q337",
+   "model": null,
+   "content": {
+    "ref": "Êxodo 24:12",
+    "ref_label": "Êxodo 24:12",
+    "question": "Em que material Deus escreveu a lei que deu a Moisés no monte?",
+    "options": [
+     "Tábuas de pedra",
+     "Pergaminho",
+     "Madeira",
+     "Bronze"
+    ],
+    "answer": 0,
+    "evidence": "as tábuas de pedra com a lei e os mandamentos",
+    "passage": "O SENHOR disse a Moisés: “Suba a mim no monte e fique aqui, e eu lhe darei as tábuas de pedra com a lei e os mandamentos que escrevi, para que você os ensine.”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nEm que material Deus escreveu a lei que deu a Moisés no monte?\n\nA) Tábuas de pedra\nB) Pergaminho\nC) Madeira\nD) Bronze\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #cristao #conhecimentobiblico #perguntasbiblicas #biblia #desafio #palavradedeus #deus #teste #jesus",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nEm que material Deus escreveu a lei que deu a Moisés no monte?\n\nA) Tábuas de pedra\nB) Pergaminho\nC) Madeira\nD) Bronze\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #palavradedeus",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #jesus #conhecimentobiblico #biblia",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #jesus #biblia #desafio",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nEm que material Deus escreveu a lei que deu a Moisés no monte?\n\nA) Tábuas de pedra\nB) Pergaminho\nC) Madeira\nD) Bronze\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Em que material Deus escreveu a lei que deu a Moisés no monte? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nEm que material Deus escreveu a lei que deu a Moisés no monte?\n\nA) Tábuas de pedra\nB) Pergaminho\nC) Madeira\nD) Bronze\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #evangelico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "êxodo"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.15,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-9-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-8-truefalse",
+   "date": "2026-12-17",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-17T18:28",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-17T08:24:12+00:00",
+   "source": "bank",
+   "bank_id": "q192",
+   "model": null,
+   "content": {
+    "ref": "Juízes 11:1",
+    "ref_label": "Juízes 11:1",
+    "question": "Qual juiz de Israel era um poderoso guerreiro, filho de Gileade?",
+    "shown": "Jefté",
+    "is_true": true,
+    "correct": "Jefté",
+    "evidence": "Jefté, o gileadita, era um poderoso guerreiro",
+    "passage": "Ora, Jefté, o gileadita, era um poderoso guerreiro. Ele era filho de uma prostituta. Gileade era o pai de Jefté.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQual juiz de Israel era um poderoso guerreiro, filho de Gileade?\nResposta: Jefté\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #desafiobiblico #perguntasbiblicas #deus #palavradedeus #cristao #jesus #evangelico #fe #gospel",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQual juiz de Israel era um poderoso guerreiro, filho de Gileade?\nResposta: Jefté\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #conhecimentobiblico",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #evangelico #jesus #gospel",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #biblia #cristao",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nQual juiz de Israel era um poderoso guerreiro, filho de Gileade?\nResposta: Jefté\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQual juiz de Israel era um poderoso guerreiro, filho de Gileade?\nResposta: Jefté\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #biblia",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "juízes"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.24,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-7-quiz",
+   "date": "2026-12-17",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-17T16:58",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-17T08:23:49+00:00",
+   "source": "bank",
+   "bank_id": "q778",
+   "model": null,
+   "content": {
+    "ref": "Salmos 27:1",
+    "ref_label": "Salmos 27:1",
+    "question": "Complete o Salmo 27: “O SENHOR é a minha luz e a minha...”",
+    "options": [
+     "força",
+     "alegria",
+     "paz",
+     "salvação"
+    ],
+    "answer": 3,
+    "evidence": "O SENHOR é a minha luz e a minha salvação",
+    "passage": "De Davi. O SENHOR é a minha luz e a minha salvação. A quem temerei? O SENHOR é a fortaleza da minha vida. De quem terei medo?",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nComplete o Salmo 27: “O SENHOR é a minha luz e a minha...”\n\nA) força\nB) alegria\nC) paz\nD) salvação\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #palavradedeus #jesus #evangelico #cristao #teste #perguntasbiblicas #fe #desafio #deus",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nComplete o Salmo 27: “O SENHOR é a minha luz e a minha...”\n\nA) força\nB) alegria\nC) paz\nD) salvação\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #biblia",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #cristao #palavradedeus",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #evangelico #teste",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nComplete o Salmo 27: “O SENHOR é a minha luz e a minha...”\n\nA) força\nB) alegria\nC) paz\nD) salvação\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Complete o Salmo 27: “O SENHOR é a minha luz e a minha...” #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nComplete o Salmo 27: “O SENHOR é a minha luz e a minha...”\n\nA) força\nB) alegria\nC) paz\nD) salvação\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #conhecimentobiblico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "salmos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.28,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-7-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-6-truefalse",
+   "date": "2026-12-17",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-17T14:59",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-17T08:23:24+00:00",
+   "source": "bank",
+   "bank_id": "q929",
+   "model": null,
+   "content": {
+    "ref": "Êxodo 2:22",
+    "ref_label": "Êxodo 2:22",
+    "question": "Como Moisés chamou o filho que Zípora lhe deu em Midiã?",
+    "shown": "Gérson",
+    "is_true": true,
+    "correct": "Gérson",
+    "evidence": "ele o chamou de Gérson",
+    "passage": "Ela deu à luz um filho, e ele o chamou de Gérson, pois disse: “Tenho vivido como estrangeiro em terra estrangeira.”",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nComo Moisés chamou o filho que Zípora lhe deu em Midiã?\nResposta: Gérson\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #conhecimentobiblico #deus #fe #desafiobiblico #palavradedeus #jesus #evangelico #gospel #perguntasbiblicas",
+    "facebook": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nComo Moisés chamou o filho que Zípora lhe deu em Midiã?\nResposta: Gérson\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #cristao #deus",
+    "tiktok": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #biblia #jesus",
+    "kwai": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #fe #conhecimentobiblico #cristao",
+    "whatsapp": "*Verdadeiro ou falso? Só 1% acerta de primeira!* 🤔\n\nComo Moisés chamou o filho que Zípora lhe deu em Midiã?\nResposta: Gérson\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso? Só 1% acerta de primeira! 🤔\n\nComo Moisés chamou o filho que Zípora lhe deu em Midiã?\nResposta: Gérson\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #desafiobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "êxodo"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.87,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-5-quiz",
+   "date": "2026-12-17",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-17T13:35",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-17T08:23:03+00:00",
+   "source": "bank",
+   "bank_id": "q611",
+   "model": null,
+   "content": {
+    "ref": "Apocalipse 6:2",
+    "ref_label": "Apocalipse 6:2",
+    "question": "Qual a cor do primeiro cavalo, cujo cavaleiro tinha um arco?",
+    "options": [
+     "Branco",
+     "Preto",
+     "Amarelo",
+     "Vermelho"
+    ],
+    "answer": 0,
+    "evidence": "apareceu um cavalo branco",
+    "passage": "Então apareceu um cavalo branco, e o que estava montado nele tinha um arco. Foi-lhe dada uma coroa, e ele saiu como vencedor e para vencer.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual a cor do primeiro cavalo, cujo cavaleiro tinha um arco?\n\nA) Branco\nB) Preto\nC) Amarelo\nD) Vermelho\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #cristao #fe #deus #desafio #teste #conhecimentobiblico #evangelico #palavradedeus #perguntasbiblicas",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual a cor do primeiro cavalo, cujo cavaleiro tinha um arco?\n\nA) Branco\nB) Preto\nC) Amarelo\nD) Vermelho\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #cristao",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #fe #palavradedeus #desafio",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #deus #gospel",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual a cor do primeiro cavalo, cujo cavaleiro tinha um arco?\n\nA) Branco\nB) Preto\nC) Amarelo\nD) Vermelho\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual a cor do primeiro cavalo, cujo cavaleiro tinha um arco? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual a cor do primeiro cavalo, cujo cavaleiro tinha um arco?\n\nA) Branco\nB) Preto\nC) Amarelo\nD) Vermelho\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #teste",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "apocalipse"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.51,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-5-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-4-quiz",
+   "date": "2026-12-17",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-17T11:51",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-17T08:22:38+00:00",
+   "source": "bank",
+   "bank_id": "q680",
+   "model": null,
+   "content": {
+    "ref": "Gênesis 47:9",
+    "ref_label": "Gênesis 47:9",
+    "question": "Quantos anos Jacó disse ao Faraó que tinha?",
+    "options": [
+     "120 anos",
+     "130 anos",
+     "147 anos",
+     "110 anos"
+    ],
+    "answer": 1,
+    "evidence": "cento e trinta anos",
+    "passage": "Jacó disse ao Faraó: “Os anos da minha peregrinação são cento e trinta anos. Os dias dos anos da minha vida foram poucos e maus. Eles não alcançaram os dias dos anos da vida de meus pais, nos dias da peregrinação deles.”",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos anos Jacó disse ao Faraó que tinha?\n\nA) 120 anos\nB) 130 anos\nC) 147 anos\nD) 110 anos\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #fe #biblia #perguntasbiblicas #cristao #jesus #evangelico #gospel #palavradedeus #deus",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos anos Jacó disse ao Faraó que tinha?\n\nA) 120 anos\nB) 130 anos\nC) 147 anos\nD) 110 anos\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #conhecimentobiblico",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #teste #palavradedeus",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #palavradedeus #deus",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQuantos anos Jacó disse ao Faraó que tinha?\n\nA) 120 anos\nB) 130 anos\nC) 147 anos\nD) 110 anos\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Quantos anos Jacó disse ao Faraó que tinha? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos anos Jacó disse ao Faraó que tinha?\n\nA) 120 anos\nB) 130 anos\nC) 147 anos\nD) 110 anos\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #biblia",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "gênesis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.01,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-4-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-3-truefalse",
+   "date": "2026-12-17",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-17T10:01",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-17T08:22:14+00:00",
+   "source": "bank",
+   "bank_id": "q603",
+   "model": null,
+   "content": {
+    "ref": "2 Pedro 3:9",
+    "ref_label": "2 Pedro 3:9",
+    "question": "Segundo 2 Pedro, o Senhor não deseja que ninguém o quê?",
+    "shown": "Erre",
+    "is_true": false,
+    "correct": "Pereça",
+    "evidence": "não desejando que ninguém pereça",
+    "passage": "O Senhor não demora em cumprir a sua promessa, como alguns consideram a demora; mas ele é paciente conosco, não desejando que ninguém pereça, mas que todos cheguem ao arrependimento.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo 2 Pedro, o Senhor não deseja que ninguém o quê?\nResposta: Erre\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #desafiobiblico #biblia #perguntasbiblicas #deus #cristao #jesus #gospel #conhecimentobiblico #fe #evangelico",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo 2 Pedro, o Senhor não deseja que ninguém o quê?\nResposta: Erre\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #palavradedeus",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #evangelico #gospel #perguntasbiblicas",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #jesus #perguntasbiblicas #evangelico",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nSegundo 2 Pedro, o Senhor não deseja que ninguém o quê?\nResposta: Erre\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo 2 Pedro, o Senhor não deseja que ninguém o quê?\nResposta: Erre\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #conhecimentobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 pedro"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.78,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-2-quiz",
+   "date": "2026-12-17",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-17T08:07",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-17T08:21:52+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Jó 40:15",
+    "ref_label": "Jó 40:15",
+    "question": "Qual criatura Deus descreve como comendo capim como boi?",
+    "options": [
+     "beemote",
+     "leviatã",
+     "zéfiro",
+     "tigre"
+    ],
+    "answer": 0,
+    "evidence": "beemote",
+    "passage": "“Veja agora o beemote, que eu fiz assim como fiz a você. Ele come capim como um boi.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual criatura Deus descreve como comendo capim como boi?\n\nA) beemote\nB) leviatã\nC) zéfiro\nD) tigre\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #fe #deus #gospel #cristao #teste #evangelico #biblia #conhecimentobiblico #jesus",
+    "facebook": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual criatura Deus descreve como comendo capim como boi?\n\nA) beemote\nB) leviatã\nC) zéfiro\nD) tigre\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #desafio",
+    "tiktok": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #cristao #perguntasbiblicas #conhecimentobiblico",
+    "kwai": "Só 1% acerta essa pergunta da Bíblia! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #cristao #fe",
+    "whatsapp": "*Só 1% acerta essa pergunta da Bíblia!* 🤔\n\nQual criatura Deus descreve como comendo capim como boi?\n\nA) beemote\nB) leviatã\nC) zéfiro\nD) tigre\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Qual criatura Deus descreve como comendo capim como boi? #shorts",
+     "description": "Só 1% acerta essa pergunta da Bíblia! 🤔\n\nQual criatura Deus descreve como comendo capim como boi?\n\nA) beemote\nB) leviatã\nC) zéfiro\nD) tigre\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #gospel",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jó"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Só 1% acerta essa pergunta da Bíblia!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.28,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-2-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-17-1-verse",
+   "date": "2026-12-17",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-17T06:27",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-17T08:21:27+00:00",
+   "source": "bank",
+   "bank_id": "v445",
+   "model": null,
+   "content": {
+    "ref": "Hebreus 6:19",
+    "ref_label": "Hebreus 6:19",
+    "verse_text": "Temos essa esperança como âncora da alma, segura e firme, que entra até o interior do véu…",
+    "on_screen": "A esperança é a âncora da alma.",
+    "reflection": "Uma âncora não impede a tempestade, mas mantém o barco firme. A esperança em Deus é assim: segura e firme, mesmo quando as ondas batem forte.",
+    "theme": "esperança",
+    "mood": "reflexao",
+    "tags": [
+     "esperanca",
+     "firmeza"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de esperança: Hebreus 6:19\n“Temos essa esperança como âncora da alma, segura e firme, que entra até o interior do véu…” (Hebreus 6:19)\n\nMesmo nas tempestades da vida, a esperança em Deus mantém nosso coração firme como uma âncora. Quando as ondas parecem fortes demais, lembre‑se: essa esperança está segura dentro de nós, atravessando todo o véu da dor. Compartilhe essa mensagem e ajude alguém a encontrar firmeza hoje. 🌊\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeesperanca #esperanca #firmeza #versiculododia #versiculo #biblia #deus #oracao #devocional #evangelico #gospel #cristao",
+    "facebook": "Versículo de esperança: Hebreus 6:19\n“Temos essa esperança como âncora da alma, segura e firme, que entra até o interior do véu…” (Hebreus 6:19)\n\nMesmo nas tempestades da vida, a esperança em Deus mantém nosso coração firme como uma âncora. Quando as ondas parecem fortes demais, lembre‑se: essa esperança está segura dentro de nós, atravessando todo o véu da dor. Compartilhe essa mensagem e ajude alguém a encontrar firmeza hoje. 🌊\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodeesperanca #esperanca #firmeza #versiculododia",
+    "tiktok": "Versículo de esperança\nA esperança é a âncora que nos mantém firmes nas tempestades. 🌟\n#versiculodeesperanca #esperanca #firmeza #versiculododia #versiculo",
+    "kwai": "Versículo de esperança\nA esperança é a âncora que nos mantém firmes nas tempestades. 🌟\n#versiculodeesperanca #esperanca #firmeza #versiculododia #versiculo",
+    "whatsapp": "“Temos essa esperança como âncora da alma, segura e firme, que entra até o interior do véu…” (Hebreus 6:19)\n\nMesmo nas tempestades da vida, a esperança em Deus mantém nosso coração firme como uma âncora. Quando as ondas parecem fortes demais, lembre‑se: essa esperança está segura dentro de nós, atravessando todo o véu da dor. Compartilhe essa mensagem e ajude alguém a encontrar firmeza hoje. 🌊\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de esperança: Hebreus 6:19 🙏 #shorts",
+     "description": "Versículo de esperança: Hebreus 6:19\n“Temos essa esperança como âncora da alma, segura e firme, que entra até o interior do véu…” (Hebreus 6:19)\n\nMesmo nas tempestades da vida, a esperança em Deus mantém nosso coração firme como uma âncora. Quando as ondas parecem fortes demais, lembre‑se: essa esperança está segura dentro de nós, atravessando todo o véu da dor. Compartilhe essa mensagem e ajude alguém a encontrar firmeza hoje. 🌊\n\nSiga @versoerocha para mais.\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculodeesperanca #esperanca #firmeza",
+     "tags": [
+      "versículo de esperança",
+      "versículos de esperança",
+      "esperança",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "esperanca",
+      "firmeza",
+      "hebreus"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-reflexao-2",
+    "title": "Lugar de Descanso",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Porque Ele Vive (hino)",
+     "artist": "Harpa Cristã / vários intérpretes"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 17.21,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-17/2026-12-17-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  }
+ ]
 }
