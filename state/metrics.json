@@ -1,10 +1,87 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-18T17:47:35+00:00",
+ "updated_at": "2026-12-18T18:02:58+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-18-6-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "title": "Segundo o Salmo 55, o que devemos lançar sobre o SENHOR?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "youtube": "https://youtube.com/shorts/Z98UB0ss5j4",
+    "instagram": "https://www.instagram.com/reel/DhGVuHWtBnv/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1203292965593851"
+   },
+   "scheduled_at": "2026-12-18T17:54:00+00:00",
+   "published_at": {
+    "instagram": "2026-12-18T17:56:32+00:00",
+    "facebook": "2026-12-18T17:56:36+00:00",
+    "youtube": "2026-12-18T17:55:41+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
   "2026-12-18-5-quiz": {
    "type": "quiz",
    "date": "2026-12-18",
@@ -21,20 +98,20 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 253,
+    "views": 264,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 2.5,
+    "avg_watch_s": 4.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 354.4,
+    "watch_time_s": 869.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 2549,
-     "post_video_view_time": 354392,
-     "blue_reels_play_count": 218,
-     "fb_reels_total_plays": 253,
-     "fb_reels_replay_count": 35,
+     "post_video_avg_time_watched": 4180,
+     "post_video_view_time": 869479,
+     "blue_reels_play_count": 222,
+     "fb_reels_total_plays": 264,
+     "fb_reels_replay_count": 42,
      "post_video_followers": 0
     },
     "shares": null,
@@ -73,10 +150,10 @@
     "likes": 0,
     "comments": 0,
     "reach": 2,
-    "saved": 0,
+    "saved": 1,
     "shares": 0,
-    "views": 2,
-    "total_interactions": 0,
+    "views": 3,
+    "total_interactions": 1,
     "avg_watch_s": 1.9,
     "watch_time_s": 3.8,
     "views_definition": "ig_views"
@@ -112,7 +189,7 @@
     }
    },
    "youtube": {
-    "views": 23,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -222,7 +299,7 @@
     }
    },
    "youtube": {
-    "views": 22,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -542,7 +619,7 @@
     }
    },
    "youtube": {
-    "views": 141,
+    "views": 140,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -666,7 +743,7 @@
     }
    },
    "youtube": {
-    "views": 219,
+    "views": 218,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -910,7 +987,7 @@
     }
    },
    "youtube": {
-    "views": 168,
+    "views": 166,
     "likes": 5,
     "comments": 0,
     "views_definition": "yt_view_count",
