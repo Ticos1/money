@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T13:17:11+00:00",
+ "updated_at": "2026-12-18T15:09:12+00:00",
  "date": "2026-12-18",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-18-4-quiz",
+   "date": "2026-12-18",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-18T12:00",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-18T15:00:56+00:00",
+    "instagram": "2026-12-18T15:01:30+00:00",
+    "facebook": "2026-12-18T15:01:34+00:00",
+    "stories": "2026-12-18T15:02:07+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/3QIUdLySySM",
+    "instagram": "https://www.instagram.com/reel/DhGBsl3pB0J/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1333328415635148",
+    "stories": "story 17877581055640955"
+   },
+   "title": "Que praga o SENHOR enviou do céu com trovões e raios?"
+  },
   {
    "id": "2026-12-18-3-truefalse",
    "date": "2026-12-18",
