@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-18T00:42:25+00:00",
- "date": "2026-12-17",
+ "updated_at": "2026-12-18T09:07:24+00:00",
+ "date": "2026-12-18",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 6,
   "max": 20,
   "enabled": true
  },
@@ -16,8 +16,8 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 500,
-   "days_left": 500,
+   "fresh": 498,
+   "days_left": 498,
    "warn": false
   },
   {
@@ -30,15 +30,15 @@
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 639,
-   "days_left": 71,
+   "fresh": 633,
+   "days_left": 70,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 810,
-   "days_left": 90,
+   "fresh": 807,
+   "days_left": 89,
    "warn": false
   },
   {
@@ -49,257 +49,14 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-17-10-truefalse",
-   "date": "2026-12-17",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-17T21:31",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-18T00:35:44+00:00",
-    "stories": "2026-12-18T00:36:41+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1473505061024821",
-    "stories": "story 18136705135665985"
-   },
-   "title": "Quanto pesava a ponta de ferro da lança de Golias?"
-  },
-  {
-   "id": "2026-12-17-9-quiz",
-   "date": "2026-12-17",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-17T20:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-17T23:05:56+00:00",
-    "instagram": "2026-12-17T23:06:32+00:00",
-    "facebook": "2026-12-17T23:06:37+00:00",
-    "stories": "2026-12-17T23:07:13+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/smgKbcwsSpk",
-    "instagram": "https://www.instagram.com/reel/DhEUaMFJGLo/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2319616838828890",
-    "stories": "story 18200289772354312"
-   },
-   "title": "Em que material Deus escreveu a lei que deu a Moisés no monte?"
-  },
-  {
-   "id": "2026-12-17-8-truefalse",
-   "date": "2026-12-17",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-17T18:28",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-17T21:30:41+00:00",
-    "instagram": null,
-    "facebook": "2026-12-17T21:30:46+00:00",
-    "stories": "2026-12-17T21:31:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/WjVJ9zCERvQ",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1930847341433167",
-    "stories": "story 18143281117711463"
-   },
-   "title": "Qual juiz de Israel era um poderoso guerreiro, filho de Gileade?"
-  },
-  {
-   "id": "2026-12-17-7-quiz",
-   "date": "2026-12-17",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-17T16:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-17T20:01:10+00:00",
-    "stories": "2026-12-17T20:01:43+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1843923086659045",
-    "stories": "story 18115077767633048"
-   },
-   "title": "Complete o Salmo 27: “O SENHOR é a minha luz e a minha...”"
-  },
-  {
-   "id": "2026-12-17-6-truefalse",
-   "date": "2026-12-17",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-17T14:59",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-17T18:00:42+00:00",
-    "instagram": "2026-12-17T18:01:17+00:00",
-    "facebook": "2026-12-17T18:01:21+00:00",
-    "stories": "2026-12-17T18:01:56+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/A7a1_P6aSUI",
-    "instagram": "https://www.instagram.com/reel/DhDxeeqB68o/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2307544926865290",
-    "stories": "story 17892930846486055"
-   },
-   "title": "Como Moisés chamou o filho que Zípora lhe deu em Midiã?"
-  },
-  {
-   "id": "2026-12-17-5-quiz",
-   "date": "2026-12-17",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-17T13:35",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-17T16:35:45+00:00",
-    "stories": "2026-12-17T16:36:19+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2656553411478050",
-    "stories": "story 18096658808245555"
-   },
-   "title": "Qual a cor do primeiro cavalo, cujo cavaleiro tinha um arco?"
-  },
-  {
-   "id": "2026-12-17-4-quiz",
-   "date": "2026-12-17",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-17T11:51",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-17T14:55:38+00:00",
-    "instagram": "2026-12-17T14:56:16+00:00",
-    "facebook": "2026-12-17T14:56:22+00:00",
-    "stories": "2026-12-17T14:57:38+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/KIUbYYU3hPU",
-    "instagram": "https://www.instagram.com/reel/DhDcTItMLcW/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1688013892786271",
-    "stories": "story 18662311309043762"
-   },
-   "title": "Quantos anos Jacó disse ao Faraó que tinha?"
-  },
-  {
-   "id": "2026-12-17-3-truefalse",
-   "date": "2026-12-17",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-17T10:01",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-17T13:05:52+00:00",
-    "stories": "2026-12-17T13:07:27+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2469100000516136",
-    "stories": "story 18139516021675763"
-   },
-   "title": "Segundo 2 Pedro, o Senhor não deseja que ninguém o quê?"
-  },
-  {
-   "id": "2026-12-17-2-quiz",
-   "date": "2026-12-17",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-17T08:07",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-17T11:10:41+00:00",
-    "instagram": null,
-    "facebook": "2026-12-17T11:10:46+00:00",
-    "stories": "2026-12-17T11:11:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/DbSE-suvYSk",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/3721153624732286",
-    "stories": "story 18392603002233406"
-   },
-   "title": "Qual criatura Deus descreve como comendo capim como boi?"
-  },
-  {
-   "id": "2026-12-17-1-verse",
-   "date": "2026-12-17",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-17T06:27",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-17T09:31:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18346066975278264"
-   },
-   "title": "Hebreus 6:19"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-24": {
+   "key": "natal",
+   "name": "Natal",
+   "hook": "Feliz Natal! 🎄 Jesus é o motivo da festa."
+  },
+  "2026-12-25": {
    "key": "natal",
    "name": "Natal",
    "hook": "Feliz Natal! 🎄 Jesus é o motivo da festa."
