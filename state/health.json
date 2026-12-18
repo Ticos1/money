@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T09:41:48+00:00",
+ "updated_at": "2026-12-18T11:17:11+00:00",
  "date": "2026-12-18",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-18-2-quiz",
+   "date": "2026-12-18",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-18T08:07",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-18T11:10:53+00:00",
+    "instagram": null,
+    "facebook": "2026-12-18T11:10:58+00:00",
+    "stories": "2026-12-18T11:11:31+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/fp5EgB8R1fE",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1850704442668987",
+    "stories": "story 18238800667323944"
+   },
+   "title": "Em qual templo os filisteus colocaram a armadura de Saul?"
+  },
   {
    "id": "2026-12-18-1-verse",
    "date": "2026-12-18",
