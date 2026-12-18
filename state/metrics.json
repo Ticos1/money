@@ -1,10 +1,57 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-18T00:33:15+00:00",
+ "updated_at": "2026-12-18T00:42:20+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-17-10-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-17",
+   "time": "21:30",
+   "title": "Quanto pesava a ponta de ferro da lança de Golias?",
+   "hook": "Verdadeiro ou falso? Só 1% acerta de primeira!",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1473505061024821"
+   },
+   "scheduled_at": "2026-12-18T00:31:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-18T00:35:44+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
   "2026-12-17-9-quiz": {
    "type": "quiz",
    "date": "2026-12-17",
@@ -25,13 +72,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 4,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
-    "views": 7,
+    "views": 8,
     "total_interactions": 0,
-    "avg_watch_s": 2.2,
-    "watch_time_s": 6.5,
+    "avg_watch_s": 7.5,
+    "watch_time_s": 37.4,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -65,7 +112,7 @@
     }
    },
    "youtube": {
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -128,8 +175,8 @@
     }
    },
    "youtube": {
-    "views": 80,
-    "likes": 0,
+    "views": 114,
+    "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
     "avg_watch_s": null,
@@ -227,13 +274,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.0,
+    "avg_watch_s": 5.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1308.2,
+    "watch_time_s": 1332.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5031,
-     "post_video_view_time": 1308199,
+     "post_video_avg_time_watched": 5065,
+     "post_video_view_time": 1332203,
      "blue_reels_play_count": 266,
      "fb_reels_total_plays": 368,
      "fb_reels_replay_count": 102,
@@ -251,7 +298,7 @@
     }
    },
    "youtube": {
-    "views": 69,
+    "views": 66,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -375,7 +422,7 @@
     }
    },
    "youtube": {
-    "views": 190,
+    "views": 188,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -805,7 +852,7 @@
     }
    },
    "youtube": {
-    "views": 194,
+    "views": 193,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -907,11 +954,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1203.1,
+    "watch_time_s": 1204.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5595,
-     "post_video_view_time": 1203064,
+     "post_video_avg_time_watched": 5576,
+     "post_video_view_time": 1204468,
      "blue_reels_play_count": 216,
      "fb_reels_total_plays": 284,
      "fb_reels_replay_count": 68,
@@ -929,7 +976,7 @@
     }
    },
    "youtube": {
-    "views": 258,
+    "views": 257,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
