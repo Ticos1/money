@@ -1,10 +1,21 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-18T09:32:26+00:00",
+ "updated_at": "2026-12-18T09:41:43+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-18-1-verse": {
+   "type": "verse",
+   "date": "2026-12-18",
+   "time": "06:30",
+   "title": "Ageu 2:9",
+   "hook": "Legenda da IA",
+   "links": {},
+   "scheduled_at": "2026-12-18T09:32:00+00:00",
+   "published_at": {},
+   "metrics_status": {}
+  },
   "2026-12-17-10-truefalse": {
    "type": "truefalse",
    "date": "2026-12-17",
@@ -276,11 +287,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1388.3,
+    "watch_time_s": 1391.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5029,
-     "post_video_view_time": 1388260,
+     "post_video_avg_time_watched": 5022,
+     "post_video_view_time": 1391270,
      "blue_reels_play_count": 277,
      "fb_reels_total_plays": 382,
      "fb_reels_replay_count": 105,
@@ -394,7 +405,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 293,
+    "views": 294,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -405,8 +416,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 4762,
      "post_video_view_time": 1066731,
-     "blue_reels_play_count": 224,
-     "fb_reels_total_plays": 293,
+     "blue_reels_play_count": 225,
+     "fb_reels_total_plays": 294,
      "fb_reels_replay_count": 69,
      "post_video_followers": 1
     },
@@ -532,7 +543,7 @@
     }
    },
    "youtube": {
-    "views": 129,
+    "views": 130,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -3545,7 +3556,7 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 320,
+    "views": 321,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -3556,8 +3567,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 5515,
      "post_video_view_time": 1417594,
-     "blue_reels_play_count": 257,
-     "fb_reels_total_plays": 320,
+     "blue_reels_play_count": 258,
+     "fb_reels_total_plays": 321,
      "fb_reels_replay_count": 63,
      "post_video_followers": 0
     },
