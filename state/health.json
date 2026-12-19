@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:07:05+00:00",
+ "updated_at": "2026-12-19T09:47:21+00:00",
  "date": "2026-12-19",
  "paused": false,
  "problems": [],
@@ -49,7 +49,31 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-12-19-1-verse",
+   "date": "2026-12-19",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-19T06:36",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-19T09:41:18+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 17923406349541402"
+   },
+   "title": "Provérbios 17:22"
+  }
+ ],
  "specials": {
   "2026-12-24": {
    "key": "natal",
