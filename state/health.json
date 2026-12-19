@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-19T09:47:21+00:00",
+ "updated_at": "2026-12-19T11:09:29+00:00",
  "date": "2026-12-19",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-19-2-quiz",
+   "date": "2026-12-19",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-19T07:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-19T11:00:48+00:00",
+    "instagram": null,
+    "facebook": "2026-12-19T11:00:53+00:00",
+    "stories": "2026-12-19T11:02:24+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/rgU-nNoqU8g",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1463545595865142",
+    "stories": "story 18234678877327685"
+   },
+   "title": "Qual palavra descreve a condição da alma de Davi em meio aos inimigos?"
+  },
   {
    "id": "2026-12-19-1-verse",
    "date": "2026-12-19",
