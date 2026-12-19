@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-19T00:40:52+00:00",
- "date": "2026-12-18",
+ "updated_at": "2026-12-19T05:03:15+00:00",
+ "date": "2026-12-19",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 6,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 432,
+   "fresh": 434,
    "days_left": null,
    "warn": false
   },
@@ -37,8 +37,8 @@
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 807,
-   "days_left": 89,
+   "fresh": 810,
+   "days_left": 90,
    "warn": false
   },
   {
@@ -49,255 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-18-10-truefalse",
-   "date": "2026-12-18",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-18T21:34",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-19T00:35:42+00:00",
-    "stories": "2026-12-19T00:36:15+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2512544532610154",
-    "stories": "story 18141165493794867"
-   },
-   "title": "Em que lugar Miriã, irmã de Moisés, morreu?"
-  },
-  {
-   "id": "2026-12-18-9-quiz",
-   "date": "2026-12-18",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-18T19:53",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-18T22:55:40+00:00",
-    "instagram": "2026-12-18T22:56:14+00:00",
-    "facebook": "2026-12-18T22:56:18+00:00",
-    "stories": "2026-12-18T22:56:53+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/REYnQrNWS_0",
-    "instagram": "https://www.instagram.com/reel/DhG4B2SvP9S/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1026029253361188",
-    "stories": "story 18106412021069169"
-   },
-   "title": "Qual era a extensão da grelha de bronze no altar?"
-  },
-  {
-   "id": "2026-12-18-8-truefalse",
-   "date": "2026-12-18",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-18T18:39",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-18T21:40:46+00:00",
-    "instagram": null,
-    "facebook": "2026-12-18T21:40:50+00:00",
-    "stories": "2026-12-18T21:41:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/EJ8DKaE-xwI",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1699350928525668",
-    "stories": "story 18006486342032995"
-   },
-   "title": "Moisés foi sepultado no vale, em frente a qual lugar?"
-  },
-  {
-   "id": "2026-12-18-7-quiz",
-   "date": "2026-12-18",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-18T17:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-18T20:05:52+00:00",
-    "stories": "2026-12-18T20:06:27+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29525450650481703",
-    "stories": "story 18108239594650187"
-   },
-   "title": "Segundo Isaías, nós somos o barro e Deus é o quê?"
-  },
-  {
-   "id": "2026-12-18-6-truefalse",
-   "date": "2026-12-18",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-18T14:54",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-18T17:55:41+00:00",
-    "instagram": "2026-12-18T17:56:32+00:00",
-    "facebook": "2026-12-18T17:56:36+00:00",
-    "stories": "2026-12-18T17:57:09+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/Z98UB0ss5j4",
-    "instagram": "https://www.instagram.com/reel/DhGVuHWtBnv/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1203292965593851",
-    "stories": "story 17996240387859451"
-   },
-   "title": "Segundo o Salmo 55, o que devemos lançar sobre o SENHOR?"
-  },
-  {
-   "id": "2026-12-18-5-quiz",
-   "date": "2026-12-18",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-18T13:39",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-18T16:40:58+00:00",
-    "stories": "2026-12-18T16:41:32+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1152675530934180",
-    "stories": "story 18391288996231529"
-   },
-   "title": "Qual palavra descreve o que o salmista pede a Deus no versículo 1?"
-  },
-  {
-   "id": "2026-12-18-4-quiz",
-   "date": "2026-12-18",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-18T12:00",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-18T15:00:56+00:00",
-    "instagram": "2026-12-18T15:01:30+00:00",
-    "facebook": "2026-12-18T15:01:34+00:00",
-    "stories": "2026-12-18T15:02:07+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/3QIUdLySySM",
-    "instagram": "https://www.instagram.com/reel/DhGBsl3pB0J/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1333328415635148",
-    "stories": "story 17877581055640955"
-   },
-   "title": "Que praga o SENHOR enviou do céu com trovões e raios?"
-  },
-  {
-   "id": "2026-12-18-3-truefalse",
-   "date": "2026-12-18",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-18T10:08",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-18T13:10:56+00:00",
-    "stories": "2026-12-18T13:11:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2134462453854487",
-    "stories": "story 18029317529715819"
-   },
-   "title": "Nas mãos de quem a mulher do fluxo de sangue havia sofrido muito e gasto tudo?"
-  },
-  {
-   "id": "2026-12-18-2-quiz",
-   "date": "2026-12-18",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-18T08:07",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-18T11:10:53+00:00",
-    "instagram": null,
-    "facebook": "2026-12-18T11:10:58+00:00",
-    "stories": "2026-12-18T11:11:31+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/fp5EgB8R1fE",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1850704442668987",
-    "stories": "story 18238800667323944"
-   },
-   "title": "Em qual templo os filisteus colocaram a armadura de Saul?"
-  },
-  {
-   "id": "2026-12-18-1-verse",
-   "date": "2026-12-18",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-18T06:32",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-18T09:36:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18191992453419790"
-   },
-   "title": "Ageu 2:9"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-24": {
    "key": "natal",
