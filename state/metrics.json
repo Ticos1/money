@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-19T16:42:00+00:00",
+ "updated_at": "2026-12-19T17:02:19+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -50,7 +50,7 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 1,
+    "views": 39,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -61,9 +61,9 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 0,
      "post_video_view_time": 0,
-     "blue_reels_play_count": 1,
-     "fb_reels_total_plays": 1,
-     "fb_reels_replay_count": 0,
+     "blue_reels_play_count": 26,
+     "fb_reels_total_plays": 39,
+     "fb_reels_replay_count": 13,
      "post_video_followers": 0
     },
     "shares": null,
@@ -101,32 +101,32 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 16,
+    "reach": 17,
     "saved": 0,
     "shares": 0,
     "views": 20,
     "total_interactions": 0,
-    "avg_watch_s": 4.3,
-    "watch_time_s": 68.3,
+    "avg_watch_s": 4.2,
+    "watch_time_s": 71.9,
     "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 154,
+    "views": 159,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 480.1,
+    "watch_time_s": 489.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3693,
-     "post_video_view_time": 480107,
-     "blue_reels_play_count": 132,
-     "fb_reels_total_plays": 154,
-     "fb_reels_replay_count": 22,
+     "post_video_avg_time_watched": 3679,
+     "post_video_view_time": 489335,
+     "blue_reels_play_count": 136,
+     "fb_reels_total_plays": 159,
+     "fb_reels_replay_count": 23,
      "post_video_followers": 0
     },
     "shares": null,
@@ -1125,8 +1125,8 @@
     }
    },
    "youtube": {
-    "views": 171,
-    "likes": 1,
+    "views": 173,
+    "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
     "avg_watch_s": null,
