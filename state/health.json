@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-19T13:11:07+00:00",
+ "updated_at": "2026-12-19T15:08:24+00:00",
  "date": "2026-12-19",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,29 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-19-11-compilation",
+   "date": "2026-12-19",
+   "slot": 11,
+   "time": "12:00",
+   "publish_at": "2026-12-19T11:59",
+   "type": "compilation",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-19T15:00:49+00:00",
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtu.be/l6S8efCduMc"
+   },
+   "title": "QUIZ BÍBLICO: 40 perguntas (só 1% acerta todas!) | 10 min"
+  },
   {
    "id": "2026-12-19-3-truefalse",
    "date": "2026-12-19",
