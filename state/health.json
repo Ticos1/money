@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-19T15:08:24+00:00",
+ "updated_at": "2026-12-19T15:17:40+00:00",
  "date": "2026-12-19",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -72,6 +72,32 @@
     "youtube": "https://youtu.be/l6S8efCduMc"
    },
    "title": "QUIZ BÍBLICO: 40 perguntas (só 1% acerta todas!) | 10 min"
+  },
+  {
+   "id": "2026-12-19-4-quiz",
+   "date": "2026-12-19",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-19T12:04",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-19T15:10:45+00:00",
+    "instagram": "2026-12-19T15:12:14+00:00",
+    "facebook": "2026-12-19T15:12:18+00:00",
+    "stories": "2026-12-19T15:12:52+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/rDuz6M8dnVM",
+    "instagram": "https://www.instagram.com/reel/DhInsRVA89E/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1665050921246819",
+    "stories": "story 18124458641091040"
+   },
+   "title": "Qual expressão descreve os anciãos citados por Elifaz?"
   },
   {
    "id": "2026-12-19-3-truefalse",
