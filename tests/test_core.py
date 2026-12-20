@@ -7,7 +7,7 @@ from datetime import date
 from pathlib import Path
 from unittest import mock
 
-from app import bible, captions, content, state, validate
+from app import bible, captions, content, derived, state, validate
 from app.groq_client import GroqClient
 
 SETTINGS = {
@@ -1006,6 +1006,33 @@ class HookABTests(unittest.TestCase):
         recs = report.recommendations({"posts": posts}, TODAY, {})
         self.assertTrue(any("“Gancho A”" in r and "“Gancho B”" in r for r in recs))
         self.assertIn("(em teste)", "\n".join(report.hooks_text({"quiz": hooks})))
+
+    def test_retired_hooks_are_not_drawn_but_still_recognized(self):
+        from app import report
+        for hook, kind in captions.RETIRED_HOOKS.items():
+            self.assertNotIn(hook, captions.QUIZ_HOOKS + captions.TF_HOOKS)
+            # post antigo sem "hook" gravado: deduzido do começo da legenda
+            self.assertEqual(captions.hook_label({"instagram": f"{hook} 🤔\n\nPergunta?"}, "bank"), hook)
+        for seed in range(40):
+            for kind, pool in (("quiz", captions.QUIZ_HOOKS), ("truefalse", captions.TF_HOOKS)):
+                item = validate.validate("quiz", dict(validate.load_bank("quiz")[0]))
+                if kind == "truefalse":
+                    item = derived.make_truefalse(item, random.Random(seed))
+                caps, source = captions.build(kind, item, {**SETTINGS, "groq": {"enabled": False}},
+                                              FakeGroq([]), random.Random(seed), [])
+                self.assertIn(captions.hook_label(caps, source), pool)
+        # o resumo não recomenda aposentar de novo um gancho já aposentado e o marca na tabela
+        retired = "Só 1% acerta essa pergunta da Bíblia!"
+        posts = {}
+        for i in range(report.MIN_POSTS_PER_HOOK):
+            posts[f"a{i}"] = {"type": "quiz", "date": "2026-10-05", "hook": "Gancho A",
+                              "facebook": {"views": 100, "avg_watch_s": 3.0}}
+            posts[f"r{i}"] = {"type": "quiz", "date": "2026-10-06", "hook": retired,
+                              "facebook": {"views": 50, "avg_watch_s": 1.0}}
+        recs = report.recommendations({"posts": posts}, TODAY, {})
+        self.assertFalse(any(retired in r for r in recs))
+        hooks = report.hook_analysis({"posts": posts}, TODAY)
+        self.assertIn(f"{retired} _(aposentado)_", "\n".join(report.hooks_text(hooks)))
 
 
 class RecommendationTests(unittest.TestCase):

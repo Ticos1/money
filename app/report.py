@@ -33,7 +33,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import config
+from . import captions, config
 
 TYPE_NAME = {"verse": "Versículo do dia", "quiz": "Desafio de quiz", "curiosity": "Você sabia?",
              "fill": "Complete o versículo", "truefalse": "Verdadeiro ou falso", "book": "Em qual livro está?",
@@ -196,7 +196,8 @@ def hooks_text(result: dict[str, list[dict]], days: int = 28) -> list[str]:
         lines += [f"**{TYPE_NAME.get(t, t)}**", "", "| Gancho | Posts | Tempo assistido por post | Interações por rede (média) |",
                   "|---|---|---|---|"]
         for h in hooks:
-            mark = "" if h["posts"] >= MIN_POSTS_PER_HOOK else " _(em teste)_"
+            mark = (" _(aposentado)_" if h["hook"] in captions.RETIRED_HOOKS
+                    else "" if h["posts"] >= MIN_POSTS_PER_HOOK else " _(em teste)_")
             lines.append(f"| {h['hook']}{mark} | {h['posts']} | {_fmt_time(h['watch'])} | {_fmt(h['engagement'])} |")
         lines.append("")
     return lines
@@ -240,7 +241,8 @@ def recommendations(metrics: dict, today: date, settings: dict, days: int = 28) 
         elif f["verdict"] == "concentrar":
             recs.append(f"**Aumente {name}**: prende {f['index']}× a média de tempo assistido ({f['posts']} posts).")
     for t, hooks in hook_analysis(metrics, today, days).items():
-        tested = [h for h in hooks if h["posts"] >= MIN_POSTS_PER_HOOK and h["score"] is not None]
+        tested = [h for h in hooks if h["posts"] >= MIN_POSTS_PER_HOOK and h["score"] is not None
+                  and h["hook"] not in captions.RETIRED_HOOKS]  # já aposentado: não recomendar de novo
         if len(tested) < 2:
             continue
         best, worst = tested[0], tested[-1]

@@ -33,7 +33,6 @@ VERSE_CTAS = [
     "Envie para quem precisa ouvir isso hoje.",
 ]
 QUIZ_HOOKS = [
-    "Só 1% acerta essa pergunta da Bíblia!",
     "Você conhece mesmo a Bíblia? Prove!",
     "Pergunta bíblica que poucos acertam",
     "Desafio bíblico do dia",
@@ -81,7 +80,6 @@ FILL_HOOKS = [
     "Desafio: complete o versículo sem olhar a Bíblia!",
 ]
 TF_HOOKS = [
-    "Verdadeiro ou falso? Só 1% acerta de primeira!",
     "Verdade ou mentira? Teste o seu conhecimento bíblico",
     "Verdadeiro ou falso: você acerta essa?",
 ]
@@ -91,6 +89,13 @@ BOOK_HOOKS = [
     "Desafio: descubra o livro deste versículo!",
     "Só 1% acerta o livro deste versículo",
 ]
+
+# Ganchos aposentados pelo teste A/B (resumo semanal de 14/12/2026: os de menor tempo assistido
+# médio no formato). Não são mais sorteados, mas continuam aqui para reconhecer os posts antigos.
+RETIRED_HOOKS = {
+    "Só 1% acerta essa pergunta da Bíblia!": "quiz",
+    "Verdadeiro ou falso? Só 1% acerta de primeira!": "truefalse",
+}
 
 
 AI_HOOK = "Legenda da IA"  # a Groq escreve a abertura inteira: entra no teste como um gancho só
@@ -105,7 +110,8 @@ def hook_label(caps: dict, caption_source: str | None) -> str | None:
     text = (caps or {}).get("instagram") or (caps or {}).get("facebook") or ""
     if not isinstance(text, str):
         return None
-    hooks = sorted(VERSE_HOOKS + QUIZ_HOOKS + CURIOSITY_HOOKS + FILL_HOOKS + TF_HOOKS + BOOK_HOOKS,
+    hooks = sorted(VERSE_HOOKS + QUIZ_HOOKS + CURIOSITY_HOOKS + FILL_HOOKS + TF_HOOKS + BOOK_HOOKS
+                   + list(RETIRED_HOOKS),
                    key=len, reverse=True)
     # antes do gancho podem vir a saudação de data especial e a palavra-chave de busca
     # ("Versículo para ansiedade: …"), cada uma na sua linha
