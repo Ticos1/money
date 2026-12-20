@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-20T00:45:48+00:00",
- "date": "2026-12-19",
+ "updated_at": "2026-12-20T04:56:35+00:00",
+ "date": "2026-12-20",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 3,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 434,
+   "fresh": 435,
    "days_left": null,
    "warn": false
   },
@@ -37,7 +37,7 @@
   {
    "kind": "truefalse",
    "per_day": 4,
-   "fresh": 798,
+   "fresh": 799,
    "days_left": 88,
    "warn": false
   },
@@ -49,280 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-19-11-compilation",
-   "date": "2026-12-19",
-   "slot": 11,
-   "time": "12:00",
-   "publish_at": "2026-12-19T11:59",
-   "type": "compilation",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-19T15:00:49+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": null,
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtu.be/l6S8efCduMc"
-   },
-   "title": "QUIZ BÍBLICO: 40 perguntas (só 1% acerta todas!) | 10 min"
-  },
-  {
-   "id": "2026-12-19-10-truefalse",
-   "date": "2026-12-19",
-   "slot": 10,
-   "time": "21:30",
-   "publish_at": "2026-12-19T21:37",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-20T00:40:45+00:00",
-    "stories": "2026-12-20T00:41:18+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1528436166058906",
-    "stories": "story 18088924952366554"
-   },
-   "title": "Em qual cidade Jesus ressuscitou o filho único de uma viúva?"
-  },
-  {
-   "id": "2026-12-19-9-quiz",
-   "date": "2026-12-19",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-19T19:54",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": "2026-12-19T22:56:17+00:00",
-    "facebook": "2026-12-19T22:56:22+00:00",
-    "stories": "2026-12-19T22:57:03+00:00",
-    "whatsapp": null
-   },
-   "publish_skipped": {
-    "youtube": "pulado: limite de 5 vídeos por dia no YouTube (cota da API)"
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "instagram": "https://www.instagram.com/reel/DhJc1EkuFR7/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1158942540281765",
-    "stories": "story 18000815622064154"
-   },
-   "title": "Até onde Jesus disse que seriam suas testemunhas?"
-  },
-  {
-   "id": "2026-12-19-8-truefalse",
-   "date": "2026-12-19",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-19T18:20",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-19T21:20:45+00:00",
-    "instagram": null,
-    "facebook": "2026-12-19T21:20:51+00:00",
-    "stories": "2026-12-19T21:21:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/7iUSqveJMqo",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2325447744906141",
-    "stories": "story 18125086948987239"
-   },
-   "title": "O que Deus prometeu restituir, que o gafanhoto comeu?"
-  },
-  {
-   "id": "2026-12-19-7-quiz",
-   "date": "2026-12-19",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-19T16:50",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-19T19:50:48+00:00",
-    "stories": "2026-12-19T19:51:31+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1146135038241992",
-    "stories": "story 18121197272018895"
-   },
-   "title": "Como começa a oração que Jesus ensinou aos discípulos?"
-  },
-  {
-   "id": "2026-12-19-6-truefalse",
-   "date": "2026-12-19",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-19T15:07",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-19T18:10:45+00:00",
-    "instagram": "2026-12-19T18:11:21+00:00",
-    "facebook": "2026-12-19T18:11:25+00:00",
-    "stories": "2026-12-19T18:12:05+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/DKswBmMpRqY",
-    "instagram": "https://www.instagram.com/reel/DhI8N7ZvePr/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29453896580933645",
-    "stories": "story 17923666530554014"
-   },
-   "title": "Onde Maria deitou o bebê Jesus?"
-  },
-  {
-   "id": "2026-12-19-5-quiz",
-   "date": "2026-12-19",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-19T13:33",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-19T16:35:52+00:00",
-    "stories": "2026-12-19T16:37:05+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2461151741082636",
-    "stories": "story 18104133842557208"
-   },
-   "title": "Onde os cinco reis amorreus se esconderam ao fugir de Josué?"
-  },
-  {
-   "id": "2026-12-19-4-quiz",
-   "date": "2026-12-19",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-19T12:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-19T15:10:45+00:00",
-    "instagram": "2026-12-19T15:12:14+00:00",
-    "facebook": "2026-12-19T15:12:18+00:00",
-    "stories": "2026-12-19T15:12:52+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/rDuz6M8dnVM",
-    "instagram": "https://www.instagram.com/reel/DhInsRVA89E/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1665050921246819",
-    "stories": "story 18124458641091040"
-   },
-   "title": "Qual expressão descreve os anciãos citados por Elifaz?"
-  },
-  {
-   "id": "2026-12-19-3-truefalse",
-   "date": "2026-12-19",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-19T10:05",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-19T13:05:45+00:00",
-    "stories": "2026-12-19T13:06:17+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1216193091359606",
-    "stories": "story 18134197450847472"
-   },
-   "title": "Em que dia do primeiro mês é a Páscoa do SENHOR?"
-  },
-  {
-   "id": "2026-12-19-2-quiz",
-   "date": "2026-12-19",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-19T07:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-19T11:00:48+00:00",
-    "instagram": null,
-    "facebook": "2026-12-19T11:00:53+00:00",
-    "stories": "2026-12-19T11:02:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/rgU-nNoqU8g",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1463545595865142",
-    "stories": "story 18234678877327685"
-   },
-   "title": "Qual palavra descreve a condição da alma de Davi em meio aos inimigos?"
-  },
-  {
-   "id": "2026-12-19-1-verse",
-   "date": "2026-12-19",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-19T06:36",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-19T09:41:18+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 17923406349541402"
-   },
-   "title": "Provérbios 17:22"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-24": {
    "key": "natal",
