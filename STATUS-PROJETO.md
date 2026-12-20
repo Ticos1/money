@@ -13,6 +13,7 @@ O registro de todas as alterações, uma por entrada, fica em [ALTERACOES.md](AL
 | 3. Confiabilidade e normalização das métricas | ✅ concluída e aprovada, commit `7e6cb3f` (consolidada na branch `claude/youthful-fermi-yjkdh1`; `claude/dazzling-einstein-pgtaw9` = backup; sem merge na `main`) | Zero x null com motivo, origem das views do Facebook, horário real por rede, cálculos sem ausência virando zero |
 | 4. Crescimento das contas | ✅ concluída e aprovada, commit `bf10dce` (já na `main`; coleta real desde 10/12/2026) | Seguidores FB/IG e inscritos YT 1x por dia em `state/account_metrics_history/`, variações 7/30 dias, seção no painel |
 | Ajuste de ganchos (20/12/2026) | ✅ feito | Aposentados os 2 ganchos mais fracos do teste A/B (ver abaixo) |
+| Facebook 6 por dia + grade de 9 (20/12/2026) | ✅ feito | Ver [ALTERACOES.md](ALTERACOES.md) |
 | 5. em diante | ⏸ não autorizadas | Ver "Preparado para a Etapa 5" abaixo |
 
 ## Ajuste de ganchos (20/12/2026)

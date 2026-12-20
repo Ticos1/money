@@ -95,7 +95,24 @@ BOOK_HOOKS = [
 RETIRED_HOOKS = {
     "Só 1% acerta essa pergunta da Bíblia!": "quiz",
     "Verdadeiro ou falso? Só 1% acerta de primeira!": "truefalse",
+    # aposentados em 17/11/2026 (commit d4c0531)
+    "Duvido você acertar sem pesquisar!": "quiz",
+    "Quem sabe de cabeça? Responda antes da contagem!": "quiz",
 }
+
+# Pedido para seguir: diz o que a pessoa ganha (um desafio por dia), em vez de só "para mais".
+FOLLOW_PROMISE = {
+    "verse": "e receba um versículo todo dia 🙏",
+    "curiosity": "e aprenda algo novo da Bíblia todo dia 📖",
+}
+DEFAULT_PROMISE = "e encare um desafio bíblico novo todo dia 🔥"
+
+
+def follow_line(kind: str, handle: str, youtube: bool = False) -> str:
+    promise = FOLLOW_PROMISE.get(kind, DEFAULT_PROMISE)
+    if youtube:
+        return f"Inscreva-se no canal {promise}"
+    return f"Siga {handle} {promise}" if handle else ""
 
 
 AI_HOOK = "Legenda da IA"  # a Groq escreve a abertura inteira: entra no teste como um gancho só
@@ -215,7 +232,8 @@ def whatsapp_caption(kind: str, texts: dict) -> str:
 def _assemble(kind: str, item: dict, texts: dict, handle: str, rng: random.Random,
               carousel: bool = False) -> dict:
     tag = lambda p: _hashtags(kind, item, p, rng)  # noqa: E731
-    follow = f"Siga {handle} para mais." if handle else ""
+    follow = follow_line(kind, handle)
+    subscribe = follow_line(kind, handle, youtube=True)
     swipe = f"\n\n{CAROUSEL_LINE}" if carousel else ""
     yt_title = youtube_seo.short_title(kind, item, rng)  # curto, palavra-chave na frente, sem a resposta
     # busca: "Versículo para ansiedade: Filipenses 4:6" na 1ª linha (o WhatsApp não tem busca)
@@ -231,7 +249,7 @@ def _assemble(kind: str, item: dict, texts: dict, handle: str, rng: random.Rando
         "whatsapp": whatsapp_caption(kind, texts),
         "youtube": {
             "title": yt_title,
-            "description": f"{top}{texts['long']}\n\n{follow}\n{ATTRIBUTION}\n\n{tag('youtube')}",
+            "description": f"{top}{texts['long']}\n\n{subscribe}\n{ATTRIBUTION}\n\n{tag('youtube')}",
             "tags": youtube_seo.tags(kind, item),
         },
     }

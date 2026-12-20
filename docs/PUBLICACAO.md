@@ -320,16 +320,18 @@ conta) e, ao chegar no limite (`publishing.youtube_max_per_day`, padrão 5), **p
 dar erro: eles saem normalmente nas outras redes e o painel mostra "⏭ pulado: limite...".
 Se você pedir aumento de cota ao Google, é só subir esse número em `config/settings.json`.
 
-A agenda tem **10 posts por dia** e está **congelada até 31/10/2026** (`schedule.frozen_until`):
-06:30 Versículo · 08:00 Quiz · 10:00 Verdadeiro ou falso · 12:00 Quiz · 13:30 Você sabia? ·
-15:00 Verdadeiro ou falso · 17:00 Quiz · 18:30 Complete o versículo · 20:00 Quiz · 21:30 Verdadeiro ou falso.
-Enquanto congelada, o painel recusa mudar horários, a grade adaptativa não mexe e
-`report --analysis --apply` não grava. Motivo: a grade mudou 3 vezes em 5 dias e, com tão pouco dado
-por formato e por gancho, nenhuma comparação chegava a uma conclusão.
+A agenda tem **9 posts por dia** (desde 20/12/2026):
+06:30 Versículo · 08:00 Quiz · 10:00 Verdadeiro ou falso · 12:00 Quiz · 13:30 Quiz ·
+15:00 Verdadeiro ou falso · 17:00 Quiz · 18:30 Verdadeiro ou falso · 20:00 Quiz.
+O congelamento (`schedule.frozen_until`) terminou em 31/10/2026: o painel já pode mudar horários.
+O horário das 21:30 saiu porque só ia para o Facebook, onde não era distribuído (ver abaixo).
 
 ### O que vai para cada rede
-- **Facebook**: só os tipos em `publishing.facebook_types` (quiz, Verdadeiro ou falso e Você sabia?).
-  O Você sabia? das 13:30 sai só no Facebook, onde tem o maior tempo médio assistido (≈4 s).
+- **Facebook**: só os tipos em `publishing.facebook_types` (quiz, Verdadeiro ou falso e Você sabia?) e
+  só os **6 primeiros horários do dia** (`publishing.facebook_times`: 08:00 a 17:00). Motivo, medido em
+  47 dias (01/11 a 17/12/2026): o Facebook distribui os 6 primeiros Reels do dia da Página (mediana de
+  ~300 visualizações cada) e praticamente não mostra o 7º em diante (mediana de 3). Postar mais que 6
+  por dia lá não rende nada. Se mudar a grade, mantenha no máximo 6 horários nessa lista.
 - **Instagram**: só os horários em `publishing.instagram_times` (12:00, 15:00 e 20:00) e **sem Stories
   automáticos** (`publishing.stories: false`). Conta nova postando 9 ou 10 vezes por dia, mais Stories,
   tudo por API, teve alcance de 0 a 1 por post. Se for postar à mão no app (versão **sem música**,

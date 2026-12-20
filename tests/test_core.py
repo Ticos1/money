@@ -7,7 +7,7 @@ from datetime import date
 from pathlib import Path
 from unittest import mock
 
-from app import bible, captions, content, derived, state, validate
+from app import bible, captions, config, content, derived, state, validate
 from app.groq_client import GroqClient
 
 SETTINGS = {
@@ -491,6 +491,36 @@ class NetworkFilterTests(unittest.TestCase):
         self.assertTrue(publish.applies("instagram", quiz, cfg))
         self.assertFalse(publish.applies("youtube", late, cfg))
         self.assertTrue(publish.applies("youtube", comp, cfg))  # o vídeo longo não segue a grade
+
+    def test_real_grid_respects_facebook_daily_distribution(self):
+        """O Facebook só distribui os 6 primeiros Reels do dia (7º em diante: ~3 views, 47 dias de
+        dados até 17/12/2026). A grade real manda no máximo 6 por dia para lá, nenhum à noite, e
+        todo horário sai em pelo menos uma rede automática."""
+        from app import publish
+        cfg = config.load_settings()
+        pub = cfg["publishing"]
+        media = {"video_music": "v.mp4", "video_silent": "s.mp4", "images": ["a.jpg"]}
+        fb = [s for s in cfg["schedule"]["slots"]
+              if publish.applies("facebook", {"type": s["type"], "time": s["time"], "media": media}, pub)]
+        self.assertLessEqual(len(fb), 6)
+        self.assertTrue(all(s["time"] <= "17:00" for s in fb))
+        for s in cfg["schedule"]["slots"]:
+            post = {"type": s["type"], "time": s["time"], "media": media}
+            self.assertTrue(any(publish.applies(p, post, pub) for p in ("facebook", "instagram", "youtube", "stories")),
+                            f"o horário {s['time']} não sai em nenhuma rede automática")
+
+    def test_follow_line_promises_something_per_format(self):
+        self.assertEqual(captions.follow_line("quiz", "@x"), "Siga @x e encare um desafio bíblico novo todo dia 🔥")
+        self.assertIn("versículo todo dia", captions.follow_line("verse", "@x"))
+        self.assertTrue(captions.follow_line("quiz", "@x", youtube=True).startswith("Inscreva-se no canal"))
+        self.assertEqual(captions.follow_line("quiz", ""), "")
+        item = validate.validate("quiz", dict(validate.load_bank("quiz")[0]))
+        caps, _ = captions.build("quiz", item, {**SETTINGS, "groq": {"enabled": False}},
+                                 FakeGroq([]), random.Random(1), [])
+        handle = SETTINGS["brand"]["handle"]
+        self.assertIn(captions.follow_line("quiz", handle), caps["instagram"])
+        self.assertIn(captions.follow_line("quiz", handle), caps["facebook"])
+        self.assertIn("Inscreva-se no canal", caps["youtube"]["description"])
 
     def test_archive_drops_never_approved_posts(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(state, "STATE_DIR", Path(tmp)):

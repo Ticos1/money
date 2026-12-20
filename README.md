@@ -17,7 +17,7 @@ Custo: **R$ 0/mês**. Tudo roda em planos gratuitos que permitem uso comercial.
 
 ## O que o sistema faz todo dia
 
-1. Às **05:20 (Brasília)**, o agendador (Cloudflare Worker) dispara o GitHub Actions, que gera os posts do dia (**10 posts**: 1 Versículo do dia, 4 quizzes, 3 "Verdadeiro ou falso", 1 "Complete o versículo" e 1 "Você sabia?", que sai só no Facebook). A grade está **congelada até 31/10/2026** (`schedule.frozen_until`) para os testes terem dados suficientes: o painel não muda horários, e o repost de domingo e a grade adaptativa estão desligados. O que vai para cada rede: [docs/PUBLICACAO.md](docs/PUBLICACAO.md#o-que-vai-para-cada-rede).
+1. Às **05:20 (Brasília)**, o agendador (Cloudflare Worker) dispara o GitHub Actions, que gera os posts do dia (**9 posts**: 1 Versículo do dia, 5 quizzes e 3 "Verdadeiro ou falso"). O Facebook recebe só os 6 primeiros do dia, porque não distribui o 7º em diante. O congelamento da grade terminou em 31/10/2026; o repost de domingo e a grade adaptativa seguem desligados (motivo em [ALTERACOES.md](ALTERACOES.md)). O que vai para cada rede: [docs/PUBLICACAO.md](docs/PUBLICACAO.md#o-que-vai-para-cada-rede).
 2. Escolhe o conteúdo:
    - **banco próprio** (607 versículos com reflexão, 1.248 perguntas de quiz e 267 curiosidades: o versículo do dia rende mais de um ano; os 6 vídeos de pergunta por dia, cerca de 6 meses só com o banco e mais com o conteúdo novo da IA; veja `python -m app.saturation`);
    - às vezes pede **conteúdo novo à IA (Groq, grátis)**.

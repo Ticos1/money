@@ -11,6 +11,46 @@ Etapas grandes têm o detalhe em [STATUS-PROJETO.md](STATUS-PROJETO.md); aqui fi
 
 ---
 
+## 20/12/2026: Facebook só nos 6 primeiros horários, fim do horário das 21:30 e convite para seguir
+
+- **O que mudou:**
+  1. **Facebook limitado aos 6 primeiros horários do dia** (`publishing.facebook_times`: 08:00, 10:00,
+     12:00, 13:30, 15:00, 17:00). Os posts das 18:30 e 20:00 continuam no YouTube (e o das 20:00 no
+     Instagram), só não vão mais para o Facebook.
+  2. **Horário das 21:30 removido** (Verdadeiro ou falso): ele só ia para o Facebook. A grade passa de 10
+     para 9 posts por dia, e o banco de "Verdadeiro ou falso" passa a durar mais (3 por dia em vez de 4).
+  3. **Convite para seguir com promessa:** "Siga @versoerocha para mais." virou "Siga @versoerocha e
+     encare um desafio bíblico novo todo dia 🔥" (quiz e V ou F), "… e receba um versículo todo dia 🙏"
+     (versículo) e "… e aprenda algo novo da Bíblia todo dia 📖" (Você sabia?). No YouTube: "Inscreva-se
+     no canal …". Vale para Instagram, Facebook e descrição do YouTube.
+  4. Os 2 ganchos de quiz aposentados em 17/11/2026 (commit `d4c0531`) também entraram em
+     `captions.RETIRED_HOOKS`, para aparecerem como "(aposentado)" no resumo.
+  5. **10 issues antigas do resumo semanal fechadas** (#1, #7 a #11, #13 a #15 e #17).
+- **Por quê:** o resumo semanal pedia para tirar o horário das 21:30 (28 s assistidos por post). Olhando
+  os dados por rede, o problema não era o horário: em 47 dias (01/11 a 17/12/2026), os 6 primeiros Reels
+  de cada dia no Facebook tiveram mediana de ~300 visualizações e o 7º, 8º e 9º tiveram mediana de **3**.
+  O Facebook não distribui mais que 6 Reels por dia da Página. Os 3 posts da noite no Facebook não
+  rendiam nada (e podem até pesar contra a Página). Mover o das 21:30 para perto das 12:00 só empurraria
+  outro post para fora dos 6.
+- **Decisões mantidas (sem mudança):**
+  - **Grade adaptativa continua desligada:** ela só decide pelo alcance no Instagram, que recebe 3 dos 9
+    horários, e todos os formatos têm alcance lá. Ligada, não faria nada.
+  - **Repost de domingo continua desligado:** às 19:15 ele não sairia no Facebook (fora dos 6 horários),
+    nem no Instagram ou no YouTube (fora das listas de horários). Para ligar, primeiro escolher um
+    horário que alguma rede receba.
+  - **Stories automáticos continuam ligados** (`publishing.stories: true`, ligado pelo painel em
+    17/10/2026). A documentação dizia que estavam desligados; com 5 seguidores parados no Instagram,
+    vale testar desligar.
+  - `schedule.frozen_until` (31/10/2026) ficou no arquivo, mas já venceu e não tem efeito.
+- **Para fazer à mão (a API não permite):** bio do Instagram com a promessa ("Um desafio bíblico por
+  dia 🔥 Teste o quanto você conhece a Bíblia") e o link do mini-site `/hoje/` (ver [docs/SITE.md](docs/SITE.md)).
+- **Arquivos:** `config/settings.json`, `app/captions.py`, `tests/test_core.py` (2 testes novos),
+  `docs/PUBLICACAO.md`, `README.md`, `STATUS-PROJETO.md`, este arquivo.
+- **Testes:** 216 passando (`python -m unittest`); `python -m app.validate` ok.
+- **Como conferir:** no resumo semanal de 28/12, o Facebook deve ter 6 posts por dia, com
+  visualizações parecidas com as atuais dos 6 primeiros; e os seguidores do Instagram em
+  `python -m app.account_metrics show`.
+
 ## 20/12/2026: registro de alterações
 
 - **O que mudou:** criado este arquivo e o `CLAUDE.md`, com a regra de registrar aqui toda alteração.
