@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T13:17:46+00:00",
+ "updated_at": "2026-12-21T15:07:18+00:00",
  "date": "2026-12-21",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-21-4-quiz",
+   "date": "2026-12-21",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-21T11:57",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-21T14:59:15+00:00",
+    "instagram": "2026-12-21T14:59:57+00:00",
+    "facebook": "2026-12-21T15:00:00+00:00",
+    "stories": "2026-12-21T15:01:05+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/QeJeCQBZ7AQ",
+    "instagram": "https://www.instagram.com/reel/DhNv5bMMFbO/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1873372533796746",
+    "stories": "story 18044302235896420"
+   },
+   "title": "O que o povo pegou para saudar Jesus ao entrar em Jerusalém?"
+  },
   {
    "id": "2026-12-21-3-truefalse",
    "date": "2026-12-21",
