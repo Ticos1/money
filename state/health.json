@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T20:04:11+00:00",
+ "updated_at": "2026-12-21T21:33:54+00:00",
  "date": "2026-12-21",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-21-8-truefalse",
+   "date": "2026-12-21",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-21T18:22",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-21T21:25:51+00:00",
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-21T21:26:24+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/Ba094TefSiA",
+    "stories": "story 17994478314091482"
+   },
+   "title": "Quem olhou pela janela e desprezou Davi por dançar diante do SENHOR?"
+  },
   {
    "id": "2026-12-21-7-quiz",
    "date": "2026-12-21",
