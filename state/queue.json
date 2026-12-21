@@ -1,3 +1,897 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-21-9-quiz",
+   "date": "2026-12-21",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-21T20:03",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-21T08:24:46+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Salmos 95:2",
+    "ref_label": "Salmos 95:2",
+    "question": "Qual expressão Salmo 95:2 convida a fazer?",
+    "options": [
+     "ações de graças",
+     "louvor eterno",
+     "coração puro",
+     "fé inabalável"
+    ],
+    "answer": 0,
+    "evidence": "ações de graças",
+    "passage": "Acheguemo-nos à sua presença com ações de graças. Exaltemo-lo com cânticos!",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual expressão Salmo 95:2 convida a fazer?\n\nA) ações de graças\nB) louvor eterno\nC) coração puro\nD) fé inabalável\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #conhecimentobiblico #evangelico #biblia #teste #fe #gospel #cristao #palavradedeus #desafio",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual expressão Salmo 95:2 convida a fazer?\n\nA) ações de graças\nB) louvor eterno\nC) coração puro\nD) fé inabalável\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #perguntasbiblicas",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #deus #cristao #gospel",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #evangelico #desafio #deus",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQual expressão Salmo 95:2 convida a fazer?\n\nA) ações de graças\nB) louvor eterno\nC) coração puro\nD) fé inabalável\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Qual expressão Salmo 95:2 convida a fazer? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual expressão Salmo 95:2 convida a fazer?\n\nA) ações de graças\nB) louvor eterno\nC) coração puro\nD) fé inabalável\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #gospel",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "salmos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.92,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-9-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-8-truefalse",
+   "date": "2026-12-21",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-21T18:22",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-21T08:24:21+00:00",
+   "source": "bank",
+   "bank_id": "q668",
+   "model": null,
+   "content": {
+    "ref": "2 Samuel 6:16",
+    "ref_label": "2 Samuel 6:16",
+    "question": "Quem olhou pela janela e desprezou Davi por dançar diante do SENHOR?",
+    "shown": "Tamar",
+    "is_true": false,
+    "correct": "Mical",
+    "evidence": "Mical, filha de Saul, olhou pela janela",
+    "passage": "Quando a arca do SENHOR entrava na cidade de Davi, Mical, filha de Saul, olhou pela janela e viu o rei Davi saltando e dançando diante do SENHOR; e ela o desprezou em seu coração.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQuem olhou pela janela e desprezou Davi por dançar diante do SENHOR?\nResposta: Tamar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #conhecimentobiblico #deus #perguntasbiblicas #palavradedeus #evangelico #desafiobiblico #biblia #gospel #cristao",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQuem olhou pela janela e desprezou Davi por dançar diante do SENHOR?\nResposta: Tamar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #evangelico #perguntasbiblicas",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #evangelico #perguntasbiblicas #conhecimentobiblico",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #cristao #jesus #palavradedeus",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nQuem olhou pela janela e desprezou Davi por dançar diante do SENHOR?\nResposta: Tamar\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQuem olhou pela janela e desprezou Davi por dançar diante do SENHOR?\nResposta: Tamar\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #evangelico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 samuel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.42,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-7-quiz",
+   "date": "2026-12-21",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-21T16:53",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-21T08:24:00+00:00",
+   "source": "bank",
+   "bank_id": "q333",
+   "model": null,
+   "content": {
+    "ref": "Êxodo 12:7",
+    "ref_label": "Êxodo 12:7",
+    "question": "Onde os israelitas deveriam passar o sangue do cordeiro?",
+    "options": [
+     "Nas paredes de dentro",
+     "No altar",
+     "No telhado",
+     "Nas duas umbreiras e na verga da porta"
+    ],
+    "answer": 3,
+    "evidence": "nas duas umbreiras e na verga da porta",
+    "passage": "Pegarão um pouco do sangue e o passarão nas duas umbreiras e na verga da porta, nas casas em que o comerem.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nOnde os israelitas deveriam passar o sangue do cordeiro?\n\nA) Nas paredes de dentro\nB) No altar\nC) No telhado\nD) Nas duas umbreiras e na verga da porta\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #desafio #fe #conhecimentobiblico #perguntasbiblicas #biblia #palavradedeus #evangelico #teste #cristao",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nOnde os israelitas deveriam passar o sangue do cordeiro?\n\nA) Nas paredes de dentro\nB) No altar\nC) No telhado\nD) Nas duas umbreiras e na verga da porta\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #palavradedeus #fe",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #jesus #biblia #gospel",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #teste #biblia #cristao",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nOnde os israelitas deveriam passar o sangue do cordeiro?\n\nA) Nas paredes de dentro\nB) No altar\nC) No telhado\nD) Nas duas umbreiras e na verga da porta\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Onde os israelitas deveriam passar o sangue do cordeiro? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nOnde os israelitas deveriam passar o sangue do cordeiro?\n\nA) Nas paredes de dentro\nB) No altar\nC) No telhado\nD) Nas duas umbreiras e na verga da porta\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #conhecimentobiblico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "êxodo"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-7-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-6-truefalse",
+   "date": "2026-12-21",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-21T15:03",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-21T08:23:34+00:00",
+   "source": "bank",
+   "bank_id": "q1088",
+   "model": null,
+   "content": {
+    "ref": "Jeremias 38:7",
+    "ref_label": "Jeremias 38:7",
+    "question": "De que nação era Ebede-Meleque, que intercedeu por Jeremias?",
+    "shown": "Moabita",
+    "is_true": false,
+    "correct": "Etíope",
+    "evidence": "Ebede-Meleque, o etíope",
+    "passage": "Ora, quando Ebede-Meleque, o etíope, um eunuco que estava na casa do rei, ouviu que haviam colocado Jeremias na cisterna (o rei estava então sentado na porta de Benjamim),",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nDe que nação era Ebede-Meleque, que intercedeu por Jeremias?\nResposta: Moabita\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #gospel #palavradedeus #biblia #desafiobiblico #deus #fe #cristao #conhecimentobiblico #jesus",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nDe que nação era Ebede-Meleque, que intercedeu por Jeremias?\nResposta: Moabita\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #gospel",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #jesus #fe",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #deus #biblia #desafiobiblico",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nDe que nação era Ebede-Meleque, que intercedeu por Jeremias?\nResposta: Moabita\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nDe que nação era Ebede-Meleque, que intercedeu por Jeremias?\nResposta: Moabita\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #cristao",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jeremias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.15,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-5-quiz",
+   "date": "2026-12-21",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-21T13:21",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-21T08:23:13+00:00",
+   "source": "bank",
+   "bank_id": "q1085",
+   "model": null,
+   "content": {
+    "ref": "Jeremias 35:6",
+    "ref_label": "Jeremias 35:6",
+    "question": "Quem ordenou aos recabitas que nunca bebessem vinho?",
+    "options": [
+     "Jazanias",
+     "Jonadabe, filho de Recabe",
+     "Hanã, filho de Jigdalias",
+     "Maaseias, filho de Salum"
+    ],
+    "answer": 1,
+    "evidence": "Jonadabe, filho de Recabe, nosso pai",
+    "passage": "Mas eles disseram: “Não beberemos vinho; pois Jonadabe, filho de Recabe, nosso pai, nos ordenou, dizendo: ‘Vocês não beberão vinho, nem vocês nem seus filhos, para sempre.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQuem ordenou aos recabitas que nunca bebessem vinho?\n\nA) Jazanias\nB) Jonadabe, filho de Recabe\nC) Hanã, filho de Jigdalias\nD) Maaseias, filho de Salum\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #fe #cristao #perguntasbiblicas #deus #evangelico #desafio #teste #conhecimentobiblico #jesus",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQuem ordenou aos recabitas que nunca bebessem vinho?\n\nA) Jazanias\nB) Jonadabe, filho de Recabe\nC) Hanã, filho de Jigdalias\nD) Maaseias, filho de Salum\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #deus",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #biblia #gospel #desafio",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #desafio #cristao #fe",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQuem ordenou aos recabitas que nunca bebessem vinho?\n\nA) Jazanias\nB) Jonadabe, filho de Recabe\nC) Hanã, filho de Jigdalias\nD) Maaseias, filho de Salum\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Quem ordenou aos recabitas que nunca bebessem vinho? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQuem ordenou aos recabitas que nunca bebessem vinho?\n\nA) Jazanias\nB) Jonadabe, filho de Recabe\nC) Hanã, filho de Jigdalias\nD) Maaseias, filho de Salum\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #palavradedeus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jeremias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-5-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-4-quiz",
+   "date": "2026-12-21",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-21T11:57",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-21T08:22:48+00:00",
+   "source": "bank",
+   "bank_id": "q539",
+   "model": null,
+   "content": {
+    "ref": "João 12:13",
+    "ref_label": "João 12:13",
+    "question": "O que o povo pegou para saudar Jesus ao entrar em Jerusalém?",
+    "options": [
+     "Mantos",
+     "Ramos de oliveira",
+     "Ramos de palmeiras",
+     "Flores"
+    ],
+    "answer": 2,
+    "evidence": "pegou ramos de palmeiras",
+    "passage": "pegou ramos de palmeiras e saiu ao seu encontro, e clamava: “Hosana! Bendito é o que vem em nome do Senhor, o Rei de Israel!”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nO que o povo pegou para saudar Jesus ao entrar em Jerusalém?\n\nA) Mantos\nB) Ramos de oliveira\nC) Ramos de palmeiras\nD) Flores\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #desafio #perguntasbiblicas #jesus #palavradedeus #deus #gospel #biblia #teste #cristao",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nO que o povo pegou para saudar Jesus ao entrar em Jerusalém?\n\nA) Mantos\nB) Ramos de oliveira\nC) Ramos de palmeiras\nD) Flores\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #fe #biblia",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #cristao #evangelico",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #fe #desafio #perguntasbiblicas",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nO que o povo pegou para saudar Jesus ao entrar em Jerusalém?\n\nA) Mantos\nB) Ramos de oliveira\nC) Ramos de palmeiras\nD) Flores\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "O que o povo pegou para saudar Jesus ao entrar em Jerusalém? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nO que o povo pegou para saudar Jesus ao entrar em Jerusalém?\n\nA) Mantos\nB) Ramos de oliveira\nC) Ramos de palmeiras\nD) Flores\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #cristao",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "joão"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.46,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-4-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-3-truefalse",
+   "date": "2026-12-21",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-21T10:09",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-21T08:22:22+00:00",
+   "source": "bank",
+   "bank_id": "q087",
+   "model": null,
+   "content": {
+    "ref": "Atos 16:14",
+    "ref_label": "Atos 16:14",
+    "question": "Lídia, que ouvia Paulo em Filipos, era vendedora de quê?",
+    "shown": "Púrpura",
+    "is_true": true,
+    "correct": "Púrpura",
+    "evidence": "vendedora de púrpura",
+    "passage": "Certa mulher chamada Lídia, vendedora de púrpura, da cidade de Tiatira, que adorava a Deus, nos ouvia. O Senhor abriu o seu coração para dar atenção às coisas que eram ditas por Paulo.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nLídia, que ouvia Paulo em Filipos, era vendedora de quê?\nResposta: Púrpura\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #jesus #conhecimentobiblico #fe #gospel #deus #cristao #palavradedeus #evangelico #desafiobiblico #perguntasbiblicas",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nLídia, que ouvia Paulo em Filipos, era vendedora de quê?\nResposta: Púrpura\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #cristao #fe",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #fe #deus",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nComente V ou F antes de ver a resposta 👇\n#verdadeirooufalso #quizbiblico #cristao #gospel #conhecimentobiblico",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nLídia, que ouvia Paulo em Filipos, era vendedora de quê?\nResposta: Púrpura\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nLídia, que ouvia Paulo em Filipos, era vendedora de quê?\nResposta: Púrpura\n\nVerdadeiro ou falso? Comente V ou F antes de ver a resposta 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #deus",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "atos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.96,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-2-quiz",
+   "date": "2026-12-21",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-21T08:07",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-21T08:22:02+00:00",
+   "source": "bank",
+   "bank_id": "q944",
+   "model": null,
+   "content": {
+    "ref": "Mateus 1:17",
+    "ref_label": "Mateus 1:17",
+    "question": "Segundo Mateus, quantas gerações houve de Abraão até Davi?",
+    "options": [
+     "Doze",
+     "Catorze",
+     "Sete",
+     "Quarenta e duas"
+    ],
+    "answer": 1,
+    "evidence": "são catorze gerações",
+    "passage": "De modo que todas as gerações, desde Abraão até Davi, são catorze gerações; de Davi até o exílio para a Babilônia, catorze gerações; e da deportação para a Babilônia até o Cristo, catorze gerações.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nSegundo Mateus, quantas gerações houve de Abraão até Davi?\n\nA) Doze\nB) Catorze\nC) Sete\nD) Quarenta e duas\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #jesus #deus #fe #teste #evangelico #biblia #conhecimentobiblico #perguntasbiblicas #desafio",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nSegundo Mateus, quantas gerações houve de Abraão até Davi?\n\nA) Doze\nB) Catorze\nC) Sete\nD) Quarenta e duas\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #teste",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #evangelico #jesus #teste",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nComente a letra: A, B, C ou D 👇\n#quizbiblico #desafiobiblico #fe #perguntasbiblicas #desafio",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nSegundo Mateus, quantas gerações houve de Abraão até Davi?\n\nA) Doze\nB) Catorze\nC) Sete\nD) Quarenta e duas\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Segundo Mateus, quantas gerações houve de Abraão até Davi? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nSegundo Mateus, quantas gerações houve de Abraão até Davi?\n\nA) Doze\nB) Catorze\nC) Sete\nD) Quarenta e duas\n\nComente a letra: A, B, C ou D 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #conhecimentobiblico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "mateus"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-2-quiz/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-21-1-verse",
+   "date": "2026-12-21",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-21T06:39",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-21T08:21:38+00:00",
+   "source": "bank",
+   "bank_id": "v058",
+   "model": null,
+   "content": {
+    "ref": "Romanos 10:9",
+    "ref_label": "Romanos 10:9",
+    "verse_text": "Que, se você confessar com a sua boca que Jesus é Senhor e crer em seu coração que Deus o ressuscitou dentre os mortos, você será salvo.",
+    "on_screen": "Confesse com a boca, creia no coração.",
+    "reflection": "A salvação é simples e profunda: reconhecer Jesus como Senhor e crer que Ele ressuscitou. Você já tomou essa decisão?",
+    "theme": "salvação",
+    "mood": "reflexao",
+    "tags": [
+     "salvacao",
+     "fe"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo sobre salvação: Romanos 10:9\n“Que, se você confessar com a sua boca que Jesus é Senhor e crer em seu coração que Deus o ressuscitou dentre os mortos, você será salvo.” (Romanos 10:9)\n\nA salvação não é complicada: basta reconhecer Jesus como Senhor e crer que Ele venceu a morte. Essa decisão transforma vidas e traz paz interior. Se ainda não tomou esse passo, que tal abrir seu coração agora? Compartilhe essa mensagem e ajude alguém a encontrar a verdade.\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculosobresalvacao #salvacao #fe #versiculododia #versiculo #biblia #cristao #palavradedeus #esperanca #oracao #gospel #reflexao",
+    "facebook": "Versículo sobre salvação: Romanos 10:9\n“Que, se você confessar com a sua boca que Jesus é Senhor e crer em seu coração que Deus o ressuscitou dentre os mortos, você será salvo.” (Romanos 10:9)\n\nA salvação não é complicada: basta reconhecer Jesus como Senhor e crer que Ele venceu a morte. Essa decisão transforma vidas e traz paz interior. Se ainda não tomou esse passo, que tal abrir seu coração agora? Compartilhe essa mensagem e ajude alguém a encontrar a verdade.\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculosobresalvacao #salvacao #fe #versiculododia",
+    "tiktok": "Versículo sobre salvação\nReconheça Jesus como Senhor e creia na ressurreição. Salve sua vida hoje!\n#versiculosobresalvacao #salvacao #fe #versiculododia #versiculo",
+    "kwai": "Versículo sobre salvação\nReconheça Jesus como Senhor e creia na ressurreição. Salve sua vida hoje!\n#versiculosobresalvacao #salvacao #fe #versiculododia #versiculo",
+    "whatsapp": "“Que, se você confessar com a sua boca que Jesus é Senhor e crer em seu coração que Deus o ressuscitou dentre os mortos, você será salvo.” (Romanos 10:9)\n\nA salvação não é complicada: basta reconhecer Jesus como Senhor e crer que Ele venceu a morte. Essa decisão transforma vidas e traz paz interior. Se ainda não tomou esse passo, que tal abrir seu coração agora? Compartilhe essa mensagem e ajude alguém a encontrar a verdade.\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo sobre salvação: Romanos 10:9 🙏 #shorts",
+     "description": "Versículo sobre salvação: Romanos 10:9\n“Que, se você confessar com a sua boca que Jesus é Senhor e crer em seu coração que Deus o ressuscitou dentre os mortos, você será salvo.” (Romanos 10:9)\n\nA salvação não é complicada: basta reconhecer Jesus como Senhor e crer que Ele venceu a morte. Essa decisão transforma vidas e traz paz interior. Se ainda não tomou esse passo, que tal abrir seu coração agora? Compartilhe essa mensagem e ajude alguém a encontrar a verdade.\n\nInscreva-se no canal e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculosobresalvacao #salvacao #fe",
+     "tags": [
+      "versículo sobre salvação",
+      "versículos sobre salvação",
+      "salvação",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "salvacao",
+      "fe",
+      "romanos"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-reflexao-2",
+    "title": "Lugar de Descanso",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Nada Além do Sangue",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 21.04,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-21/2026-12-21-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  }
+ ]
 }
