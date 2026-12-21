@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-20T23:12:33+00:00",
- "date": "2026-12-20",
+ "updated_at": "2026-12-21T03:09:55+00:00",
+ "date": "2026-12-21",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 1,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 434,
+   "fresh": 436,
    "days_left": null,
    "warn": false
   },
@@ -37,8 +37,8 @@
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 791,
-   "days_left": 98,
+   "fresh": 794,
+   "days_left": 99,
    "warn": false
   },
   {
@@ -49,229 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-20-9-quiz",
-   "date": "2026-12-20",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-20T20:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-20T23:05:53+00:00",
-    "instagram": "2026-12-20T23:06:22+00:00",
-    "facebook": null,
-    "stories": "2026-12-20T23:07:43+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/1ZucYxPuQl8",
-    "instagram": "https://www.instagram.com/reel/DhMCyZpMVll/",
-    "stories": "story 18006942563801059"
-   },
-   "title": "O que procedia do trono de Deus e do Cordeiro, claro como cristal?"
-  },
-  {
-   "id": "2026-12-20-8-truefalse",
-   "date": "2026-12-20",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-20T18:24",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-20T21:25:56+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-20T21:26:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/Slun6plHV00",
-    "stories": "story 18042254219894612"
-   },
-   "title": "No Salmo 91, sob o quê você encontrará refúgio?"
-  },
-  {
-   "id": "2026-12-20-7-quiz",
-   "date": "2026-12-20",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-20T17:01",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-20T20:05:42+00:00",
-    "stories": "2026-12-20T20:06:14+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2735922520195928",
-    "stories": "story 17921593506554138"
-   },
-   "title": "Por que Jesus não achou fruto na figueira?"
-  },
-  {
-   "id": "2026-12-20-6-truefalse",
-   "date": "2026-12-20",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-20T14:56",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-20T18:00:53+00:00",
-    "instagram": "2026-12-20T18:01:18+00:00",
-    "facebook": "2026-12-20T18:01:24+00:00",
-    "stories": "2026-12-20T18:01:56+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/NAzxYkFcvWc",
-    "instagram": "https://www.instagram.com/reel/DhLf4VMMMcL/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1191262796748935",
-    "stories": "story 18109273013368810"
-   },
-   "title": "O que Moisés tinha na mão quando Deus lhe perguntou?"
-  },
-  {
-   "id": "2026-12-20-5-quiz",
-   "date": "2026-12-20",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-20T13:32",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-20T16:36:07+00:00",
-    "stories": "2026-12-20T16:36:40+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1802177327543546",
-    "stories": "story 18123946645769218"
-   },
-   "title": "Quantas vezes Jesus disse que devemos perdoar?"
-  },
-  {
-   "id": "2026-12-20-4-quiz",
-   "date": "2026-12-20",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-20T11:53",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-20T14:55:44+00:00",
-    "instagram": "2026-12-20T14:56:19+00:00",
-    "facebook": "2026-12-20T14:56:24+00:00",
-    "stories": "2026-12-20T14:57:55+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/pMJMdKEPfcc",
-    "instagram": "https://www.instagram.com/reel/DhLKsUKMc3f/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1015697147850505",
-    "stories": "story 18124577348328284"
-   },
-   "title": "Quem Deus chamou de 'seu ungido' em Isaías 45?"
-  },
-  {
-   "id": "2026-12-20-3-truefalse",
-   "date": "2026-12-20",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-20T10:01",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-20T13:06:00+00:00",
-    "stories": "2026-12-20T13:06:44+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1699106911890309",
-    "stories": "story 18130282486930459"
-   },
-   "title": "Com o que Samuel ungiu Saul como líder?"
-  },
-  {
-   "id": "2026-12-20-2-quiz",
-   "date": "2026-12-20",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-20T08:08",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-20T11:10:44+00:00",
-    "instagram": null,
-    "facebook": "2026-12-20T11:10:50+00:00",
-    "stories": "2026-12-20T11:11:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/g1belzYwlMk",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2398526877638158",
-    "stories": "story 17953976478377659"
-   },
-   "title": "Quantas vezes ao dia Daniel se ajoelhava para orar?"
-  },
-  {
-   "id": "2026-12-20-1-verse",
-   "date": "2026-12-20",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-20T06:33",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-20T09:36:07+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18099008648183025"
-   },
-   "title": "Hebreus 13:15"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-24": {
    "key": "natal",
