@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T22:39:29+00:00",
+ "updated_at": "2026-12-21T23:11:34+00:00",
  "date": "2026-12-21",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-21-9-quiz",
+   "date": "2026-12-21",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-21T20:03",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-21T23:05:45+00:00",
+    "instagram": "2026-12-21T23:06:26+00:00",
+    "facebook": null,
+    "stories": "2026-12-21T23:07:00+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/MF6ePpwnqsU",
+    "instagram": "https://www.instagram.com/reel/DhOnkXPT3rV/",
+    "stories": "story 17956857417053384"
+   },
+   "title": "Qual expressão Salmo 95:2 convida a fazer?"
+  },
   {
    "id": "2026-12-21-8-truefalse",
    "date": "2026-12-21",
