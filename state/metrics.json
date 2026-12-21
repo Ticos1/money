@@ -1,22 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-21T13:17:41+00:00",
+ "updated_at": "2026-12-21T15:07:13+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-21-3-truefalse": {
-   "type": "truefalse",
+  "2026-12-21-4-quiz": {
+   "type": "quiz",
    "date": "2026-12-21",
-   "time": "10:00",
-   "title": "Lídia, que ouvia Paulo em Filipos, era vendedora de quê?",
-   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "time": "12:00",
+   "title": "O que o povo pegou para saudar Jesus ao entrar em Jerusalém?",
+   "hook": "Teste rápido: você acerta de primeira?",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1197744399459288"
+    "youtube": "https://youtube.com/shorts/QeJeCQBZ7AQ",
+    "instagram": "https://www.instagram.com/reel/DhNv5bMMFbO/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1873372533796746"
    },
-   "scheduled_at": "2026-12-21T13:09:00+00:00",
+   "scheduled_at": "2026-12-21T14:57:00+00:00",
    "published_at": {
-    "facebook": "2026-12-21T13:10:50+00:00"
+    "instagram": "2026-12-21T14:59:57+00:00",
+    "facebook": "2026-12-21T15:00:00+00:00",
+    "youtube": "2026-12-21T14:59:15+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -35,6 +51,67 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-21-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-21",
+   "time": "10:00",
+   "title": "Lídia, que ouvia Paulo em Filipos, era vendedora de quê?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1197744399459288"
+   },
+   "scheduled_at": "2026-12-21T13:09:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-21T13:10:50+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 146,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.3,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 468.8,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4340,
+     "post_video_view_time": 468766,
+     "blue_reels_play_count": 112,
+     "fb_reels_total_plays": 146,
+     "fb_reels_replay_count": 34,
      "post_video_followers": 0
     },
     "shares": null,
@@ -70,20 +147,20 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 235,
+    "views": 262,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 773.3,
+    "watch_time_s": 867.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4522,
-     "post_video_view_time": 773315,
-     "blue_reels_play_count": 176,
-     "fb_reels_total_plays": 235,
-     "fb_reels_replay_count": 59,
+     "post_video_avg_time_watched": 4494,
+     "post_video_view_time": 867375,
+     "blue_reels_play_count": 198,
+     "fb_reels_total_plays": 262,
+     "fb_reels_replay_count": 64,
      "post_video_followers": 0
     },
     "shares": null,
@@ -98,7 +175,7 @@
     }
    },
    "youtube": {
-    "views": 0,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -143,17 +220,17 @@
    "instagram": {
     "likes": 4,
     "comments": 0,
-    "reach": 38,
+    "reach": 40,
     "saved": 0,
     "shares": 0,
-    "views": 62,
+    "views": 67,
     "total_interactions": 4,
-    "avg_watch_s": 444.6,
-    "watch_time_s": 17785.1,
+    "avg_watch_s": 424.3,
+    "watch_time_s": 17819.2,
     "views_definition": "ig_views"
    },
    "youtube": {
-    "views": 67,
+    "views": 63,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -183,7 +260,7 @@
     "youtube": "2026-12-20T21:25:56+00:00"
    },
    "youtube": {
-    "views": 85,
+    "views": 88,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -214,20 +291,20 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 388,
+    "views": 391,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1459.2,
+    "watch_time_s": 1479.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4896,
-     "post_video_view_time": 1459157,
-     "blue_reels_play_count": 298,
-     "fb_reels_total_plays": 388,
-     "fb_reels_replay_count": 90,
+     "post_video_avg_time_watched": 4932,
+     "post_video_view_time": 1479881,
+     "blue_reels_play_count": 300,
+     "fb_reels_total_plays": 391,
+     "fb_reels_replay_count": 91,
      "post_video_followers": 0
     },
     "shares": null,
@@ -401,19 +478,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 320,
+    "views": 322,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1316.4,
+    "watch_time_s": 1321.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5824,
-     "post_video_view_time": 1316362,
-     "blue_reels_play_count": 226,
-     "fb_reels_total_plays": 320,
+     "post_video_avg_time_watched": 5819,
+     "post_video_view_time": 1321122,
+     "blue_reels_play_count": 228,
+     "fb_reels_total_plays": 322,
      "fb_reels_replay_count": 94,
      "post_video_followers": 0
     },
@@ -429,7 +506,7 @@
     }
    },
    "youtube": {
-    "views": 83,
+    "views": 84,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -462,19 +539,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 284,
+    "views": 286,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1183.3,
+    "watch_time_s": 1189.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
      "post_video_avg_time_watched": 5886,
-     "post_video_view_time": 1183254,
-     "blue_reels_play_count": 201,
-     "fb_reels_total_plays": 284,
+     "post_video_view_time": 1189052,
+     "blue_reels_play_count": 203,
+     "fb_reels_total_plays": 286,
      "fb_reels_replay_count": 83,
      "post_video_followers": 0
     },
@@ -539,7 +616,7 @@
     }
    },
    "youtube": {
-    "views": 89,
+    "views": 90,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -845,19 +922,19 @@
    "facebook": {
     "likes": 1,
     "comments": 1,
-    "views": 342,
+    "views": 343,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1361.4,
+    "watch_time_s": 1366.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5117,
-     "post_video_view_time": 1361382,
-     "blue_reels_play_count": 266,
-     "fb_reels_total_plays": 342,
+     "post_video_avg_time_watched": 5119,
+     "post_video_view_time": 1366820,
+     "blue_reels_play_count": 267,
+     "fb_reels_total_plays": 343,
      "fb_reels_replay_count": 76,
      "post_video_followers": 0
     },
