@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:18:26+00:00",
+ "updated_at": "2026-12-22T20:08:16+00:00",
  "date": "2026-12-22",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-22-7-quiz",
+   "date": "2026-12-22",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-22T16:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-22T20:00:59+00:00",
+    "stories": "2026-12-22T20:01:39+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1693832555732806",
+    "stories": "story 18108690545649339"
+   },
+   "title": "O que Jesus estava fazendo no barco durante a violenta tempestade?"
+  },
   {
    "id": "2026-12-22-6-truefalse",
    "date": "2026-12-22",
