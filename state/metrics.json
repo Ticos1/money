@@ -1,10 +1,21 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-22T06:43:39+00:00",
+ "updated_at": "2026-12-22T09:41:31+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-22-1-verse": {
+   "type": "verse",
+   "date": "2026-12-22",
+   "time": "06:30",
+   "title": "Tito 3:5",
+   "hook": "Legenda da IA",
+   "links": {},
+   "scheduled_at": "2026-12-22T09:31:00+00:00",
+   "published_at": {},
+   "metrics_status": {}
+  },
   "2026-12-21-9-quiz": {
    "type": "quiz",
    "date": "2026-12-21",
@@ -23,17 +34,17 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 11,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
-    "views": 13,
+    "views": 14,
     "total_interactions": 0,
-    "avg_watch_s": 3.3,
-    "watch_time_s": 39.4,
+    "avg_watch_s": 3.1,
+    "watch_time_s": 40.1,
     "views_definition": "ig_views"
    },
    "youtube": {
-    "views": 83,
+    "views": 89,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -157,20 +168,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 290,
+    "views": 292,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.9,
+    "avg_watch_s": 5.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1066.6,
+    "watch_time_s": 1079.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4915,
-     "post_video_view_time": 1066621,
-     "blue_reels_play_count": 217,
-     "fb_reels_total_plays": 290,
-     "fb_reels_replay_count": 73,
+     "post_video_avg_time_watched": 4953,
+     "post_video_view_time": 1079800,
+     "blue_reels_play_count": 218,
+     "fb_reels_total_plays": 292,
+     "fb_reels_replay_count": 74,
      "post_video_followers": 0
     },
     "shares": null,
@@ -185,7 +196,7 @@
     }
    },
    "youtube": {
-    "views": 142,
+    "views": 143,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -269,13 +280,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 19,
+    "reach": 20,
     "saved": 0,
     "shares": 0,
-    "views": 25,
+    "views": 27,
     "total_interactions": 0,
-    "avg_watch_s": 4.8,
-    "watch_time_s": 95.3,
+    "avg_watch_s": 5.0,
+    "watch_time_s": 104.9,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -391,20 +402,20 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 287,
+    "views": 289,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1056.3,
+    "watch_time_s": 1072.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4867,
-     "post_video_view_time": 1056311,
-     "blue_reels_play_count": 217,
-     "fb_reels_total_plays": 287,
-     "fb_reels_replay_count": 70,
+     "post_video_avg_time_watched": 4918,
+     "post_video_view_time": 1072263,
+     "blue_reels_play_count": 218,
+     "fb_reels_total_plays": 289,
+     "fb_reels_replay_count": 71,
      "post_video_followers": 0
     },
     "shares": null,
