@@ -37,7 +37,7 @@ Etapas grandes têm o detalhe em [STATUS-PROJETO.md](STATUS-PROJETO.md); aqui fi
   `reels_skip_rate` ainda não foi testada com a API real.
 - **Como conferir:** na primeira coleta depois do merge, comparar `skip_rate` com a "Taxa de reels pulados" do
   app do Instagram. O resultado deve sair cerca de 15 dias depois de o teste entrar no ar.
-- **Onde está:** branch `claude/focused-cori-gfooh0`; ainda não foi para a `main`.
+- **Onde está:** commit `8820c9d` (branch `claude/focused-cori-gfooh0`), já na `main` desde 22/12/2026.
 
 ## 20/12/2026: Facebook só nos 6 primeiros horários, fim do horário das 21:30 e convite para seguir
 
