@@ -338,7 +338,7 @@ O horário das 21:30 saiu porque só ia para o Facebook, onde não era distribu�
   baixada no painel, com um áudio em alta do próprio Instagram), desligue o Instagram em Configurações
   para não sair duplicado.
 - **YouTube**: tipos em `publishing.youtube_types` (quiz, Verdadeiro ou falso, Complete o versículo e o
-  vídeo longo) e horários em `publishing.youtube_times` (08:00, 12:00, 15:00, 18:30 e 20:00 =
+  vídeo longo) e horários em `publishing.youtube_times` (10:00, 12:00, 15:00, 18:30 e 20:00 =
   5 por dia, dentro da cota; aos sábados o vídeo longo ocupa uma das 5 vagas e o último Short do dia
   é pulado). Cada Short ganha um primeiro comentário do canal pedindo a resposta
   ("Comente a letra: A, B, C ou D"); **fixe-o no app do YouTube** (⋮ no comentário → Fixar), a API não
@@ -360,11 +360,11 @@ poucas interações, eles mandavam cortar o Você sabia?, que é o vídeo que as
 Rode a cada 2 ou 4 semanas.
 
 ### Formatos de vídeo
-Quiz, Complete o versículo e Verdadeiro ou falso mostram a pergunta já no primeiro quadro, pedem
-"Comente a letra: A, B, C ou D" (ou "V ou F") e duram de 8 a 12 s (`video.loop_max_seconds`), em loop.
+Quiz, Complete o versículo e Verdadeiro ou falso mostram a pergunta já no primeiro quadro, perguntam
+"Qual é a sua resposta?" (sem pedir comentário: a Meta reduz o alcance de quem pede) e duram de 8 a 12 s (`video.loop_max_seconds`), em loop.
 - **Desafio de quiz** — pergunta, 4 alternativas, contagem e resposta. Duas aberturas em teste A/B
   (`video.quiz_opening`: `ab`, `classica` ou `relogio`); na `relogio` o tempo corre desde o primeiro quadro,
-  as alternativas entram uma a uma e o pedido de comentário vem com a resposta.
+  as alternativas entram uma a uma e "Era essa a sua resposta?" vem com a resposta.
 - **Complete o versículo** — um versículo conhecido do banco com uma palavra escondida e 4 opções.
 - **Verdadeiro ou falso?** — uma pergunta do banco com uma resposta mostrada (certa ou errada); o vídeo revela.
 - **Você sabia?** — curiosidade bíblica revelada em partes.

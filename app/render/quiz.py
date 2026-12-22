@@ -1,5 +1,5 @@
 """Template "Desafio de quiz": gancho "SÓ 1% ACERTA", pergunta e alternativas já no primeiro quadro
-→ "Comente a letra" → contagem regressiva (3s) → resposta revelada → volta à pergunta sem marcação,
+→ "Qual é a sua resposta?" → contagem regressiva (3s) → resposta revelada → volta à pergunta sem marcação,
 para o vídeo (8 a 12 s) repetir sem emenda.
 Imagens: pergunta (1:1 e 4:5) + resposta (1:1 e 4:5) para carrossel."""
 from __future__ import annotations
@@ -155,7 +155,7 @@ def still_answer(size, item, pal, seed, handle) -> Image.Image:
 
 LOOP_MUSIC_FADES = {"fade_in": 0.3, "fade_out": 0.4}
 LOOP_TAIL = 0.6  # depois da resposta, a pergunta volta sem marcação e fecha igual ao primeiro quadro
-COMMENT_CTA = "Comente a letra: A, B, C ou D"
+COMMENT_CTA = "Qual é a sua resposta?"  # sem pedir comentário (ver captions.LETTER_CTA)
 
 
 def timeline(item: dict, max_s: float) -> dict:
@@ -282,7 +282,7 @@ def time_bar_layers(size, x: tuple[int, int], y: int, seconds: float, pal: desig
     return out
 
 
-ANSWER_CTA = "Acertou? Comente a sua letra"
+ANSWER_CTA = "Era essa a sua resposta?"
 
 
 def render_clock_video(item, pal, seed, handle, settings, out_dir: Path, work: Path) -> tuple[Path, float, float]:

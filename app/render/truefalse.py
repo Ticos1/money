@@ -1,5 +1,5 @@
 """Template "Verdadeiro ou falso?": pergunta do banco + uma resposta mostrada, já no primeiro quadro;
-"Comente: V ou F"; contagem regressiva de 3s; revela se é verdade e qual é a resposta certa e volta à
+"Qual é a sua resposta?"; contagem regressiva de 3s; revela se é verdade e qual é a resposta certa e volta à
 pergunta sem marcação (loop de 8 a 12 s). Vídeo 9:16 com música."""
 from __future__ import annotations
 
@@ -31,7 +31,7 @@ def _button(size, box, text, color, state="normal"):
     return img
 
 
-COMMENT_CTA = "Comente: V ou F"
+COMMENT_CTA = quiz.COMMENT_CTA
 
 
 def timeline(item: dict | None = None) -> dict:

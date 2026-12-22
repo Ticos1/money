@@ -283,9 +283,40 @@ def _ids_in(path: Path, field: str = "collection_id") -> set[str]:
     return out
 
 
+def _content_key(rec: dict) -> str:
+    """Tudo o que a linha informa, menos o que muda só porque o tempo passou."""
+    skip = ("collection_id", "collected_at", "collected_at_estimated", "age_hours")
+    return json.dumps({k: v for k, v in rec.items() if k not in skip}, sort_keys=True, ensure_ascii=False)
+
+
+def _read_day(path: Path) -> tuple[Counter, dict[tuple, str], str]:
+    """(linhas por coleta, última leitura de cada post × rede, horário da coleta mais nova) do arquivo."""
+    counts: Counter = Counter()
+    last: dict[tuple, str] = {}
+    newest = ""
+    if path.exists():
+        with path.open(encoding="utf-8") as fh:
+            for n, line in enumerate(fh, 1):
+                if not line.strip():
+                    continue
+                try:
+                    rec = json.loads(line)
+                    counts[rec["collection_id"]] += 1
+                    last[(rec["post_id"], rec["platform"])] = _content_key(rec)
+                    newest = max(newest, rec["collected_at"])
+                except (ValueError, KeyError, TypeError) as exc:
+                    raise HistoryError(f"{path}:{n}: linha inválida ({exc})") from exc
+    return counts, last, newest
+
+
 def write_collections(collections: list[tuple[dict, list[dict]]], root: Path | None = None) -> dict:
-    """Grava várias coletas (cada uma: índice + registros). Pula as que já estão no arquivo do dia.
-    Devolve contadores {"collections_new", "collections_skipped", "records_new"}."""
+    """Grava várias coletas (cada uma: índice + registros). Pula as que já estão gravadas.
+
+    Dentro do arquivo do dia, só entram as leituras que mudaram em relação à última linha do mesmo
+    post × rede; quantas ficaram iguais vai no índice ("unchanged"). A primeira coleta do dia entra
+    inteira, então cada arquivo se lê sozinho. Coleta mais velha que a última do arquivo (recuperada
+    do Git) também entra inteira.
+    Devolve {"collections_new", "collections_skipped", "records_new", "records_unchanged"}."""
     root = root or HISTORY_DIR
     by_file: dict[Path, list[tuple[dict, list[dict]]]] = defaultdict(list)
     for index, records in collections:
@@ -295,26 +326,35 @@ def write_collections(collections: list[tuple[dict, list[dict]]], root: Path | N
     stats = Counter()
     pending_index: list[dict] = []
     for path in sorted(by_file):
-        present = _ids_in(path)
+        present, last, newest = _read_day(path)
         lines = []
         for index, records in by_file[path]:
             cid = index["collection_id"]
-            if cid in present:
+            if cid in present or cid in indexed:
                 stats["collections_skipped"] += 1
+                stored = present[cid]
             else:
-                present.add(cid)
-                lines += [_dumps(r) for r in records]
+                in_order = index["collected_at"] > newest
+                new = [r for r in records
+                       if not in_order or last.get((r["post_id"], r["platform"])) != _content_key(r)]
+                for r in new:
+                    last[(r["post_id"], r["platform"])] = _content_key(r)
+                newest = max(newest, index["collected_at"])
+                stored = present[cid] = len(new)
+                lines += [_dumps(r) for r in new]
                 stats["collections_new"] += 1
-                stats["records_new"] += len(records)
+                stats["records_new"] += stored
+                stats["records_unchanged"] += len(records) - stored
             if cid not in indexed:  # inclui coleta gravada antes de uma falha no índice
                 indexed.add(cid)
-                pending_index.append(index)
+                pending_index.append({**index, "records": stored, "unchanged": len(records) - stored})
         if lines:
             _atomic_append(path, lines)
     if pending_index:
         pending_index.sort(key=lambda i: (i["collected_at"], i["collection_id"]))
         _atomic_append(index_path, [_dumps(i) for i in pending_index])
-    return {k: stats.get(k, 0) for k in ("collections_new", "collections_skipped", "records_new")}
+    return {k: stats.get(k, 0) for k in ("collections_new", "collections_skipped", "records_new",
+                                       "records_unchanged")}
 
 
 def append_metrics_file(path: Path, *, source: str = "live", source_commit: str | None = None,
@@ -447,7 +487,8 @@ def main(argv: list[str] | None = None) -> int:
             run = f"{run}/{os.environ['GITHUB_RUN_ATTEMPT']}"
         res = append_metrics_file(Path(args.file), source=args.source, source_commit=args.commit,
                                   source_run=run)
-        what = "já estava no histórico" if res["collections_skipped"] else f"{res['records_new']} registro(s) novos"
+        what = "já estava no histórico" if res["collections_skipped"] else (
+            f"{res['records_new']} registro(s) novos, {res['records_unchanged']} sem mudança")
         print(f"histórico de métricas: coleta {res['collection_id']} ({res['collected_at']}): {what}")
         return 0
     if args.cmd == "verify":

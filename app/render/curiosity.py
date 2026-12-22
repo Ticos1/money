@@ -98,7 +98,7 @@ def render_video(item: dict, pal: design.Palette, seed: int, handle: str, settin
     cta = _canvas(size)
     design.text_block(cta, ["Você já sabia?"], design.font("serif_bold", 104), 130, size[0] // 2, 700,
                       fill=pal.accent + (255,))
-    fnt, lines, lh = design.fit("Comente SIM ou NÃO e compartilhe com quem ama a Palavra", "sans_bold",
+    fnt, lines, lh = design.fit("Você já sabia? Compartilhe com quem ama a Palavra", "sans_bold",
                                 800, 260, 54, 40)
     design.text_block(cta, lines, fnt, lh, size[0] // 2, 900)
     layers.append(video.layer(cta, tl["main_out"], total, fade_in=0.5))

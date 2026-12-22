@@ -61,7 +61,7 @@ Se a IA falhar ou o limite grátis acabar, o sistema usa o banco **automaticamen
 
 | Versículo do dia | Desafio de quiz |
 |---|---|
-| **Imagem** 9:16, 4:5 e 1:1: versículo + referência + seu @ (reflexão vai na legenda). Para voltar a ter vídeo: `video.video_types` = `["quiz", "verse"]` em `config/settings.json` | "SÓ 1% ACERTA" + pergunta + 4 alternativas já no primeiro quadro → "Comente a letra" → contagem 3…1 → resposta revelada → volta à pergunta (vídeo de 8 a 12 s em loop, sem tela final) |
+| **Imagem** 9:16, 4:5 e 1:1: versículo + referência + seu @ (reflexão vai na legenda). Para voltar a ter vídeo: `video.video_types` = `["quiz", "verse"]` em `config/settings.json` | "SÓ 1% ACERTA" + pergunta + 4 alternativas já no primeiro quadro → "Qual é a sua resposta?" → contagem 3…1 → resposta revelada → volta à pergunta (vídeo de 8 a 12 s em loop, sem tela final) |
 
 ---
 

@@ -94,6 +94,16 @@ def _chapter_ref(data: dict, book: str, chapter: int) -> str:
     return f"{bible.BOOK_NAMES[book]} {chapter}:{verse.replace(' ', '')}"
 
 
+# "Qual palavra do versículo 17 descreve...?": só responde quem está com o texto aberto
+NEEDS_TEXT = re.compile(r"\bvers[íi]culos?\b|\bpassagem\b|\b(?:qual|quais|que)(?: é| foi| são)?(?: a| as| o| os)? "
+                        r"(?:palavras?|express(?:ão|ões)|frases?|termos?)\b", re.I)
+
+
+def depends_on_text(question: str) -> bool:
+    """Pergunta que só faz sentido com o texto na mão. Citar livro e capítulo pode ("Em Marcos 6...")."""
+    return bool(NEEDS_TEXT.search(question))
+
+
 def _groq_quiz(groq: GroqClient, avoid_refs: list[str], chapter: tuple[str, int]) -> dict:
     book, ch = chapter
     user = (
@@ -103,6 +113,9 @@ def _groq_quiz(groq: GroqClient, avoid_refs: list[str], chapter: tuple[str, int]
         "deve ser uma palavra ou expressão curta copiada LITERALMENTE desse versículo (nome, número "
         "por extenso, lugar ou objeto). As 3 alternativas erradas devem ser plausíveis, mas NÃO podem "
         "aparecer em nenhum lugar do capítulo.\n"
+        "Pergunte sobre personagens, lugares, números, objetos ou acontecimentos, de um jeito que se entenda "
+        "sem ler o capítulo: diga de quem ou de que história se trata. NÃO pergunte 'qual palavra', 'qual "
+        "expressão' ou 'qual frase' e NÃO cite número de versículo.\n"
         "Pergunta com até 120 caracteres; alternativas com até 40.\n"
         "Responda neste formato JSON:\n"
         '{"question": "...", "options": ["A", "B", "C", "D"], "answer": 0, '
@@ -115,6 +128,8 @@ def _groq_quiz(groq: GroqClient, avoid_refs: list[str], chapter: tuple[str, int]
         answer = "ABCD".index(answer.strip().upper())
     if not isinstance(answer, int) or not 0 <= answer < len(options):
         raise validate.ContentError("resposta inválida")
+    if depends_on_text(str(data.get("question", ""))):
+        raise validate.ContentError("a pergunta depende do texto bíblico aberto")
     return {
         "id": f"g-{fingerprint(str(data.get('question')))}",
         "question": str(data.get("question", "")).strip(),

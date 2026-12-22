@@ -21,8 +21,8 @@ state/metrics_history/
 
 - **Pasta por mês, arquivo por dia.** Cada coleta grava cerca de 1.000 linhas e há cerca de 14
   coletas por dia (≈ 5 MB/dia). Um arquivo por mês (`AAAA-MM.jsonl`) passaria de 100 MB, o limite
-  por arquivo do GitHub, e o push das métricas passaria a falhar. Por dia, o maior arquivo até agora
-  tem 6,4 MB.
+  por arquivo do GitHub, e o push das métricas passaria a falhar. O maior arquivo diário chegou a ~14 MB;
+  gravando só o que muda (desde 22/12/2026), fica em ~3 MB.
 - O dia do arquivo é a **data da coleta** (UTC), não a data de publicação.
 
 ### Linha de observação (`AAAA-MM/AAAA-MM-DD.jsonl`)
@@ -72,7 +72,7 @@ posts publicados (junte por `post_id`).
 `collection_id`, `collected_at`, `collected_at_source` (`updated_at` ou `commit_time`),
 `collected_at_estimated`, `metrics_schema` (esquema 2), `source` (`live` = coleta do workflow; `git_backfill` = reconstruída do Git),
 `source_commit` (commit de onde a versão foi lida, nas reconstruídas), `source_run`
-(`GITHUB_RUN_ID/tentativa`, nas coletas ao vivo), `file`, `posts`, `records`, `notes` (avisos da coleta).
+(`GITHUB_RUN_ID/tentativa`, nas coletas ao vivo), `file`, `posts`, `records`, `unchanged` (desde 22/12/2026), `notes` (avisos da coleta).
 
 ## Regras
 
@@ -81,8 +81,12 @@ posts publicados (junte por `post_id`).
   distingue zero de "não veio" (`docs/METRICAS.md`); as linhas antigas não são corrigidas.
 - **Sem duplicação.** A mesma coleta (mesmo `collection_id`) nunca entra duas vezes: nem em novas
   tentativas do workflow, nem ao reconstruir do Git uma coleta que já entrou ao vivo.
-- **Números iguais também contam.** Coleta nova com os mesmos números é outra observação (outro
-  `collected_at`, outra idade).
+- **Só o que mudou (desde 22/12/2026).** Dentro do arquivo do dia, a leitura igual à última linha do mesmo
+  post × rede não é gravada de novo: vale a última linha. O índice registra toda coleta, com `records`
+  (linhas gravadas) e `unchanged` (leituras iguais). A primeira coleta do dia entra inteira, então cada arquivo
+  se lê sozinho. Coleta recuperada do Git mais velha que a última do arquivo também entra inteira. Até
+  21/12/2026 toda leitura foi gravada, mesmo igual. Limite: se um post some da coleta no meio do dia, isso não
+  se distingue de "sem mudança" (falha de rede não é esse caso: ela muda a situação e é gravada).
 - **Gravação atômica.** O arquivo novo é escrito ao lado e trocado de uma vez (`os.replace`), então
   uma falha no meio não deixa linha pela metade. Se o índice falhar depois dos registros, a próxima
   gravação completa o índice sem duplicar os registros. Um arquivo com a última linha incompleta

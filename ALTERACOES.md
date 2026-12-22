@@ -11,13 +11,45 @@ Etapas grandes têm o detalhe em [STATUS-PROJETO.md](STATUS-PROJETO.md); aqui fi
 
 ---
 
+## 22/12/2026: chamada sem pedir comentário, YouTube com mais V ou F, filtro da IA e histórico enxuto
+
+- **O que mudou:**
+  1. **Fim do "Comente a letra: A, B, C ou D"** nas legendas e nos vídeos (quiz, Verdadeiro ou falso, "Complete o
+     versículo", "Em qual livro está?" e "Você sabia?"). Agora é "Qual é a sua resposta?"; na abertura com relógio, a frase
+     junto da resposta passa a ser "Era essa a sua resposta?". O primeiro comentário do canal no YouTube não mudou
+     (a regra é da Meta).
+  2. **YouTube:** entra o Verdadeiro ou falso das 10:00 e sai o quiz das 08:00 (`publishing.youtube_times`).
+     Continuam 5 por dia: 3 V ou F e 2 quizzes.
+  3. **Perguntas da IA:** são recusadas as que só se respondem com o texto aberto ("qual palavra", "qual expressão",
+     "qual frase", "no versículo 17"), e o pedido à IA explica isso. Recusada duas vezes, entra uma do banco.
+     Citar livro e capítulo continua valendo.
+  4. **Histórico de métricas:** dentro do dia, só são gravadas as leituras que mudaram; o índice guarda quantas
+     ficaram iguais (`unchanged`). A primeira coleta de cada dia entra inteira. Nada do que já estava gravado mudou.
+- **Por quê:**
+  1. As views do Facebook caíram cerca de 70% a partir de 14/11/2026, sem mudança no projeto nessa data: o melhor vídeo do
+     dia passou de 1.300 a 2.300 views (com 48 h) para 280 a 500, com tempo assistido e curtidas por view iguais.
+     A Meta reduz o alcance de quem pede comentário repetidamente. **É uma suspeita, não uma causa confirmada.**
+  2. No YouTube, a mediana do V ou F é ~140 views, contra ~80 do quiz (17/11 a 20/12).
+  3. 40 das 66 perguntas de IA desde 01/11 citavam versículo, capítulo ou "qual palavra/expressão". No Instagram, quizzes
+     assim tiveram mediana de 36 views, contra 73 dos outros (amostra pequena).
+  4. O histórico tinha 329 MB, crescia ~13 MB por dia, e 87% das linhas repetiam a leitura anterior.
+- **Arquivos:** `app/captions.py`, `app/content.py`, `app/metrics_history.py`, `app/render/quiz.py`,
+  `app/render/truefalse.py`, `app/render/curiosity.py`, `config/settings.json`, `tests/test_improvements.py` (novo),
+  `tests/test_metrics_history.py`, `docs/HISTORICO-METRICAS.md`, `docs/PUBLICACAO.md`, `README.md`,
+  `STATUS-PROJETO.md`, este arquivo.
+- **Testes:** 236 passando (`python -m unittest`). Com as 15 coletas reais de 20/12, o arquivo do dia caiu de 12,9 para
+  2,8 MB e todas as leituras originais foram reconstruídas sem diferença. `metrics_history verify`: íntegro.
+- **Como conferir:** Facebook, se voltam vídeos com mais de 600 views em 1 a 2 semanas (antes de 14/11 eram ~17 por
+  semana; depois, quase nenhum).
+- **Onde está:** branch `claude/focused-cori-gfooh0` e `main`, em 22/12/2026.
+
 ## 22/12/2026: teste A/B da abertura do vídeo de quiz (relógio desde o início)
 
 - **O que mudou:**
   1. **Nova abertura do Desafio de quiz ("relogio")**: chamada "SÓ 5 SEGUNDOS!" (6 ou 7 em perguntas longas),
      relógio e barra de tempo correndo desde o primeiro quadro, alternativas entrando uma a uma até 1,4 s e
      resposta aos 5 a 7 s. O pedido de comentário sai do início e aparece junto da resposta ("Acertou?
-     Comente a sua letra"). O vídeo fica com 7,6 a 9,6 s.
+     Comente a sua letra"; trocado no mesmo dia, ver a entrada acima). O vídeo fica com 7,6 a 9,6 s.
   2. **Teste A/B** (`video.quiz_opening: "ab"`, `app/openings.py`): metade dos quizzes com cada abertura. Cada
      horário alterna de um dia para o outro, e Facebook e Instagram recebem as duas versões todo dia. `"classica"`
      ou `"relogio"` encerram o teste.

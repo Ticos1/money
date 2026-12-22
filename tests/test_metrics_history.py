@@ -122,13 +122,42 @@ class RecordTests(TempHistory):
         self.assertEqual(len(list(mh.iter_records(self.root, start="2026-12-01"))), 3)
         self.assertEqual(len(list(mh.iter_records(self.root, post_id="q1", platform="youtube"))), 2)
 
-    def test_unchanged_numbers_are_still_a_new_observation(self):
+    def _index(self):
+        return [json.loads(x) for x in (self.root / mh.INDEX_NAME).read_text(encoding="utf-8").splitlines()]
+
+    def test_unchanged_numbers_are_not_repeated_in_the_same_day(self):
+        changed = {**QUIZ, "youtube": {"views": 150, "likes": 3, "comments": 0}}
         self.write(metrics("2026-12-01T12:00:00+00:00", q1=QUIZ))
-        self.write(metrics("2026-12-01T15:00:00+00:00", q1=QUIZ))
+        res = self.write(metrics("2026-12-01T15:00:00+00:00", q1=changed))
+        self.assertEqual((res["records_new"], res["records_unchanged"]), (1, 2))  # só o YouTube mudou
         yt = list(mh.iter_records(self.root, platform="youtube"))
-        self.assertEqual([r["collected_at"][11:16] for r in yt], ["12:00", "15:00"])
-        self.assertEqual(yt[0]["metrics"], yt[1]["metrics"])
-        self.assertEqual(yt[1]["age_hours"] - yt[0]["age_hours"], 3.0)
+        self.assertEqual([r["metrics"]["views"] for r in yt], [144, 150])
+        self.assertEqual([(i["records"], i["unchanged"]) for i in self._index()], [(3, 0), (1, 2)])
+        # voltou ao valor de antes: é mudança em relação à última linha, então entra
+        self.write(metrics("2026-12-01T18:00:00+00:00", q1=QUIZ))
+        self.assertEqual([r["metrics"]["views"] for r in mh.iter_records(self.root, platform="youtube")],
+                         [144, 150, 144])
+        self.assertEqual(mh.verify(self.root), [])
+
+    def test_collection_without_changes_stays_in_the_index_once(self):
+        self.write(metrics("2026-12-01T12:00:00+00:00", q1=QUIZ))
+        for _ in range(2):  # a repetição do workflow não duplica
+            self.write(metrics("2026-12-01T15:00:00+00:00", q1=QUIZ))
+        self.assertEqual([(i["collected_at"][11:16], i["records"]) for i in self._index()],
+                         [("12:00", 3), ("15:00", 0)])
+        self.assertEqual(mh.verify(self.root), [])
+
+    def test_each_day_file_starts_complete(self):
+        self.write(metrics("2026-12-01T12:00:00+00:00", q1=QUIZ))
+        self.assertEqual(self.write(metrics("2026-12-02T12:00:00+00:00", q1=QUIZ))["records_new"], 3)
+
+    def test_status_change_is_recorded_and_late_collection_is_complete(self):
+        self.write(metrics("2026-12-01T12:00:00+00:00", q1=QUIZ))
+        failed = {**QUIZ, "metrics_status": {"youtube": "api_error"}}
+        self.assertEqual(self.write(metrics("2026-12-01T15:00:00+00:00", q1=failed))["records_new"], 1)
+        # coleta antiga recuperada do Git depois: não dá para comparar com a última linha
+        self.assertEqual(self.write(metrics("2026-12-01T09:00:00+00:00", q1=QUIZ))["records_new"], 3)
+        self.assertEqual(mh.verify(self.root), [])
 
 
 class IdempotencyAndFailureTests(TempHistory):
@@ -137,7 +166,8 @@ class IdempotencyAndFailureTests(TempHistory):
         first = self.write(data)
         second = self.write(json.loads(json.dumps(data)))  # mesmo conteúdo (outra formatação)
         self.assertEqual(first["collections_new"], 1)
-        self.assertEqual(second, {"collections_new": 0, "collections_skipped": 1, "records_new": 0})
+        self.assertEqual(second, {"collections_new": 0, "collections_skipped": 1, "records_new": 0,
+                                  "records_unchanged": 0})
         self.assertEqual(len(self.records()), 5)
         self.assertEqual(mh.verify(self.root), [])
 
@@ -157,8 +187,8 @@ class IdempotencyAndFailureTests(TempHistory):
                 self.write(metrics("2026-12-01T18:00:00+00:00", q1=QUIZ))
         self.assertEqual(path.read_bytes(), before)
         self.assertEqual([p.name for p in path.parent.iterdir()], [path.name])  # sem temporário perdido
-        self.write(metrics("2026-12-01T18:00:00+00:00", q1=QUIZ))
-        self.assertEqual(len(self.records()), 6)
+        self.write(metrics("2026-12-01T18:00:00+00:00", q1=QUIZ, v1=VERSE))
+        self.assertEqual(len(self.records()), 5)
         self.assertEqual(mh.verify(self.root), [])
 
     def test_failure_after_records_before_index_is_repaired_without_duplicates(self):

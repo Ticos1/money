@@ -47,14 +47,15 @@ CURIOSITY_HOOKS = [
     "Essa você provavelmente nunca ouviu",
 ]
 CURIOSITY_CTAS = [
-    "Você já sabia? Comente SIM ou NÃO.",
+    "Você já sabia disso?",
     "Salve para lembrar e compartilhe com quem ama a Palavra.",
     "Compartilhe com quem vai gostar de saber disso.",
 ]
-# formatos de pergunta: o mesmo pedido de comentário do vídeo ("Comente a letra"), sempre
-LETTER_CTA = "Comente a letra: A, B, C ou D 👇"
+# formatos de pergunta: só perguntam, sem pedir comentário. A Meta reduz o alcance de quem pede
+# comentário repetidamente ("engagement bait"), e isso rendia só ~36 comentários por mês.
+LETTER_CTA = "Qual é a sua resposta: A, B, C ou D? 👇"
 FILL_CTAS = [LETTER_CTA]
-TF_CTAS = ["Comente V ou F antes de ver a resposta 👇"]
+TF_CTAS = ["Qual é a sua resposta? 👇"]
 BOOK_CTAS = [LETTER_CTA]
 QUIZ_CTAS = [LETTER_CTA]
 

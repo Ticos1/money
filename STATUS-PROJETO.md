@@ -15,6 +15,7 @@ O registro de todas as alterações, uma por entrada, fica em [ALTERACOES.md](AL
 | Ajuste de ganchos (20/12/2026) | ✅ feito | Aposentados os 2 ganchos mais fracos do teste A/B (ver abaixo) |
 | Facebook 6 por dia + grade de 9 (20/12/2026) | ✅ feito | Ver [ALTERACOES.md](ALTERACOES.md) |
 | Teste A/B da abertura do quiz (22/12/2026) | 🧪 em teste, na `main` desde 22/12/2026 (commit `8820c9d`) | Relógio desde o início x abertura atual, ver [ALTERACOES.md](ALTERACOES.md) |
+| Chamada neutra, YouTube com mais V ou F, filtro da IA e histórico enxuto (22/12/2026) | ✅ feito | Suspeita: queda do Facebook desde 14/11 por pedir comentário. Ver [ALTERACOES.md](ALTERACOES.md) |
 | 5. em diante | ⏸ não autorizadas | Ver "Preparado para a Etapa 5" abaixo |
 
 ## Ajuste de ganchos (20/12/2026)
