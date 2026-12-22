@@ -1,24 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-22T16:54:45+00:00",
+ "updated_at": "2026-12-22T18:18:21+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-22-5-quiz": {
-   "type": "quiz",
+  "2026-12-22-6-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-22",
-   "time": "13:30",
-   "title": "Qual tribo não recebeu herança territorial segundo Josué 13?",
-   "hook": "Pergunta bíblica que poucos acertam",
-   "opening": "classica",
-   "video_s": 9.28,
+   "time": "15:00",
+   "title": "De qual cidade eram Filipe, André e Pedro?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/4654017461584703"
+    "youtube": "https://youtube.com/shorts/-IIx3krXyQE",
+    "instagram": "https://www.instagram.com/reel/DhQqtEcP8X1/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1139507335806041"
    },
-   "scheduled_at": "2026-12-22T16:40:00+00:00",
+   "scheduled_at": "2026-12-22T18:06:00+00:00",
    "published_at": {
-    "facebook": "2026-12-22T16:40:53+00:00"
+    "instagram": "2026-12-22T18:12:07+00:00",
+    "facebook": "2026-12-22T18:12:12+00:00",
+    "youtube": "2026-12-22T18:10:54+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +51,69 @@
      "blue_reels_play_count": 1,
      "fb_reels_total_plays": 1,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-22-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-22",
+   "time": "13:30",
+   "title": "Qual tribo não recebeu herança territorial segundo Josué 13?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "opening": "classica",
+   "video_s": 9.28,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/4654017461584703"
+   },
+   "scheduled_at": "2026-12-22T16:40:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-22T16:40:53+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 130,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 7.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 76.6,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 6960,
+     "post_video_view_time": 76564,
+     "blue_reels_play_count": 98,
+     "fb_reels_total_plays": 130,
+     "fb_reels_replay_count": 32,
      "post_video_followers": 0
     },
     "shares": null,
@@ -76,33 +153,33 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 0,
+    "views": 6,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
+    "avg_watch_s": 5.0,
+    "watch_time_s": 10.0,
     "views_definition": "ig_views",
-    "skip_rate": 0
+    "skip_rate": 40
    },
    "facebook": {
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
-    "views": 88,
+    "views": 293,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.5,
+    "avg_watch_s": 4.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 212.7,
+    "watch_time_s": 991.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3486,
-     "post_video_view_time": 212694,
-     "blue_reels_play_count": 67,
-     "fb_reels_total_plays": 88,
-     "fb_reels_replay_count": 21,
+     "post_video_avg_time_watched": 4656,
+     "post_video_view_time": 991929,
+     "blue_reels_play_count": 214,
+     "fb_reels_total_plays": 293,
+     "fb_reels_replay_count": 79,
      "post_video_followers": 0
     },
     "shares": null,
@@ -117,7 +194,7 @@
     }
    },
    "youtube": {
-    "views": 12,
+    "views": 43,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -156,13 +233,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 28.5,
+    "avg_watch_s": 22.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 85.5,
+    "watch_time_s": 91.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 28492,
-     "post_video_view_time": 85477,
+     "post_video_avg_time_watched": 22784,
+     "post_video_view_time": 91136,
      "blue_reels_play_count": 4,
      "fb_reels_total_plays": 8,
      "fb_reels_replay_count": 4,
@@ -214,19 +291,19 @@
    "facebook": {
     "likes": 5,
     "comments": 0,
-    "views": 289,
+    "views": 290,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1416.1,
+    "watch_time_s": 1418.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6808,
-     "post_video_view_time": 1416099,
-     "blue_reels_play_count": 209,
-     "fb_reels_total_plays": 289,
+     "post_video_avg_time_watched": 6752,
+     "post_video_view_time": 1418031,
+     "blue_reels_play_count": 210,
+     "fb_reels_total_plays": 290,
      "fb_reels_replay_count": 80,
      "post_video_followers": 0
     },
@@ -274,13 +351,13 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 12,
+    "reach": 14,
     "saved": 0,
     "shares": 0,
-    "views": 14,
+    "views": 16,
     "total_interactions": 0,
-    "avg_watch_s": 3.1,
-    "watch_time_s": 40.1,
+    "avg_watch_s": 2.9,
+    "watch_time_s": 40.8,
     "views_definition": "ig_views"
    },
    "youtube": {
@@ -345,19 +422,19 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 282,
+    "views": 283,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1209.0,
+    "watch_time_s": 1215.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5520,
-     "post_video_view_time": 1209036,
-     "blue_reels_play_count": 219,
-     "fb_reels_total_plays": 282,
+     "post_video_avg_time_watched": 5523,
+     "post_video_view_time": 1215265,
+     "blue_reels_play_count": 220,
+     "fb_reels_total_plays": 283,
      "fb_reels_replay_count": 63,
      "post_video_followers": 0
     },
@@ -408,19 +485,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 311,
+    "views": 312,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1179.9,
+    "watch_time_s": 1181.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5107,
-     "post_video_view_time": 1179936,
-     "blue_reels_play_count": 231,
-     "fb_reels_total_plays": 311,
+     "post_video_avg_time_watched": 5090,
+     "post_video_view_time": 1180963,
+     "blue_reels_play_count": 232,
+     "fb_reels_total_plays": 312,
      "fb_reels_replay_count": 80,
      "post_video_followers": 0
     },
@@ -532,20 +609,20 @@
    "facebook": {
     "likes": 4,
     "comments": 0,
-    "views": 376,
+    "views": 382,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1435.2,
+    "watch_time_s": 1450.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5035,
-     "post_video_view_time": 1435242,
-     "blue_reels_play_count": 286,
-     "fb_reels_total_plays": 376,
-     "fb_reels_replay_count": 90,
+     "post_video_avg_time_watched": 5017,
+     "post_video_view_time": 1450132,
+     "blue_reels_play_count": 291,
+     "fb_reels_total_plays": 382,
+     "fb_reels_replay_count": 91,
      "post_video_followers": 0
     },
     "shares": null,
@@ -560,7 +637,7 @@
     }
    },
    "youtube": {
-    "views": 53,
+    "views": 57,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -593,19 +670,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 296,
+    "views": 298,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1290.6,
+    "watch_time_s": 1292.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6145,
-     "post_video_view_time": 1290586,
-     "blue_reels_play_count": 211,
-     "fb_reels_total_plays": 296,
+     "post_video_avg_time_watched": 6096,
+     "post_video_view_time": 1292389,
+     "blue_reels_play_count": 213,
+     "fb_reels_total_plays": 298,
      "fb_reels_replay_count": 85,
      "post_video_followers": 0
     },
