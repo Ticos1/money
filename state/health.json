@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-22T02:22:41+00:00",
- "date": "2026-12-21",
+ "updated_at": "2026-12-22T06:43:44+00:00",
+ "date": "2026-12-22",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 436,
+   "fresh": 437,
    "days_left": null,
    "warn": false
   },
@@ -37,7 +37,7 @@
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 787,
+   "fresh": 790,
    "days_left": 98,
    "warn": false
   },
@@ -49,229 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-21-9-quiz",
-   "date": "2026-12-21",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-21T20:03",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-21T23:05:45+00:00",
-    "instagram": "2026-12-21T23:06:26+00:00",
-    "facebook": null,
-    "stories": "2026-12-21T23:07:00+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/MF6ePpwnqsU",
-    "instagram": "https://www.instagram.com/reel/DhOnkXPT3rV/",
-    "stories": "story 17956857417053384"
-   },
-   "title": "Qual expressão Salmo 95:2 convida a fazer?"
-  },
-  {
-   "id": "2026-12-21-8-truefalse",
-   "date": "2026-12-21",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-21T18:22",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-21T21:25:51+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-21T21:26:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/Ba094TefSiA",
-    "stories": "story 17994478314091482"
-   },
-   "title": "Quem olhou pela janela e desprezou Davi por dançar diante do SENHOR?"
-  },
-  {
-   "id": "2026-12-21-7-quiz",
-   "date": "2026-12-21",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-21T16:53",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-21T19:55:48+00:00",
-    "stories": "2026-12-21T19:56:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1813408503219318",
-    "stories": "story 18125027008750852"
-   },
-   "title": "Onde os israelitas deveriam passar o sangue do cordeiro?"
-  },
-  {
-   "id": "2026-12-21-6-truefalse",
-   "date": "2026-12-21",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-21T15:03",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-21T18:06:00+00:00",
-    "instagram": "2026-12-21T18:07:32+00:00",
-    "facebook": "2026-12-21T18:07:37+00:00",
-    "stories": "2026-12-21T18:08:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/0tIJZuXGS8k",
-    "instagram": "https://www.instagram.com/reel/DhOFX0kpQjQ/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2401522217354903",
-    "stories": "story 17986547717962527"
-   },
-   "title": "De que nação era Ebede-Meleque, que intercedeu por Jeremias?"
-  },
-  {
-   "id": "2026-12-21-5-quiz",
-   "date": "2026-12-21",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-21T13:21",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-21T16:25:52+00:00",
-    "stories": "2026-12-21T16:26:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2125633548075114",
-    "stories": "story 17920083939488446"
-   },
-   "title": "Quem ordenou aos recabitas que nunca bebessem vinho?"
-  },
-  {
-   "id": "2026-12-21-4-quiz",
-   "date": "2026-12-21",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-21T11:57",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-21T14:59:15+00:00",
-    "instagram": "2026-12-21T14:59:57+00:00",
-    "facebook": "2026-12-21T15:00:00+00:00",
-    "stories": "2026-12-21T15:01:05+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/QeJeCQBZ7AQ",
-    "instagram": "https://www.instagram.com/reel/DhNv5bMMFbO/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1873372533796746",
-    "stories": "story 18044302235896420"
-   },
-   "title": "O que o povo pegou para saudar Jesus ao entrar em Jerusalém?"
-  },
-  {
-   "id": "2026-12-21-3-truefalse",
-   "date": "2026-12-21",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-21T10:09",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-21T13:10:50+00:00",
-    "stories": "2026-12-21T13:11:25+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1197744399459288",
-    "stories": "story 18110140709548105"
-   },
-   "title": "Lídia, que ouvia Paulo em Filipos, era vendedora de quê?"
-  },
-  {
-   "id": "2026-12-21-2-quiz",
-   "date": "2026-12-21",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-21T08:07",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-21T11:10:46+00:00",
-    "instagram": null,
-    "facebook": "2026-12-21T11:10:50+00:00",
-    "stories": "2026-12-21T11:11:21+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/qPsy5JEKLfs",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1485883079664539",
-    "stories": "story 18186774106432807"
-   },
-   "title": "Segundo Mateus, quantas gerações houve de Abraão até Davi?"
-  },
-  {
-   "id": "2026-12-21-1-verse",
-   "date": "2026-12-21",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-21T06:39",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-21T09:41:19+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18119577386132597"
-   },
-   "title": "Romanos 10:9"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-24": {
    "key": "natal",
