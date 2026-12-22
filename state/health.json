@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T16:46:53+00:00",
+ "updated_at": "2026-12-22T18:18:26+00:00",
  "date": "2026-12-22",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-22-6-truefalse",
+   "date": "2026-12-22",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-22T15:06",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-22T18:10:54+00:00",
+    "instagram": "2026-12-22T18:12:07+00:00",
+    "facebook": "2026-12-22T18:12:12+00:00",
+    "stories": "2026-12-22T18:13:00+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/-IIx3krXyQE",
+    "instagram": "https://www.instagram.com/reel/DhQqtEcP8X1/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1139507335806041",
+    "stories": "story 17901427245415898"
+   },
+   "title": "De qual cidade eram Filipe, André e Pedro?"
+  },
   {
    "id": "2026-12-22-5-quiz",
    "date": "2026-12-22",
