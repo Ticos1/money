@@ -29,11 +29,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import statistics
 import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import captions, config
+from . import captions, config, openings
 
 TYPE_NAME = {"verse": "Versículo do dia", "quiz": "Desafio de quiz", "curiosity": "Você sabia?",
              "fill": "Complete o versículo", "truefalse": "Verdadeiro ou falso", "book": "Em qual livro está?",
@@ -45,6 +46,8 @@ MIN_TOTAL_VIEWS = 3000   # visualizações no período, somando as redes
 CUT_BELOW = 0.5     # prende menos da metade da média: cortar
 FOCUS_ABOVE = 1.3   # prende 30% acima da média: concentrar
 MIN_POSTS_PER_HOOK = 10  # teste A/B: abaixo disso o gancho fica "em teste" (3 ou 4 posts é acaso)
+MIN_POSTS_PER_OPENING = 14  # teste da abertura do quiz: por versão e por rede
+OPENING_GAP = 1.15         # diferença mínima para dizer que uma abertura venceu
 HOOK_GAP = 0.6           # o pior gancho rende até 60% do melhor: vale trocar
 
 
@@ -200,6 +203,70 @@ def hooks_text(result: dict[str, list[dict]], days: int = 28) -> list[str]:
                     else "" if h["posts"] >= MIN_POSTS_PER_HOOK else " _(em teste)_")
             lines.append(f"| {h['hook']}{mark} | {h['posts']} | {_fmt_time(h['watch'])} | {_fmt(h['engagement'])} |")
         lines.append("")
+    return lines
+
+
+def _median(values) -> float | None:
+    nums = [x for x in (_n(v) for v in values) if x is not None]
+    return statistics.median(nums) if nums else None
+
+
+def opening_analysis(metrics: dict, today: date, days: int = 28) -> dict[str, dict[str, dict]]:
+    """Teste A/B da abertura do quiz (app/openings.py), por rede e por versão. Usa a mediana: a API às
+    vezes devolve um tempo médio absurdo (232 s por view num vídeo de 9 s). Como as versões têm
+    durações diferentes, compara a parte assistida do vídeo (%), não os segundos. Os posts de hoje
+    ficam de fora: ainda não tiveram tempo de rodar."""
+    rows = [r for r in _window(metrics, today, days)
+            if r.get("opening") in openings.NAMES and r["date"] < today.isoformat()]
+    out: dict[str, dict[str, dict]] = {}
+    for net in NETS:
+        for name in openings.NAMES:
+            group = [(r[net], _n(r.get("video_s"))) for r in rows
+                     if r["opening"] == name and _n((r.get(net) or {}).get("views")) is not None]
+            if not group:
+                continue
+            watched = _median(100 * d["avg_watch_s"] / s for d, s in group
+                              if s and d["views"] and _n(d.get("avg_watch_s")) is not None)
+            out.setdefault(net, {})[name] = {
+                "posts": len(group), "views": _median(d["views"] for d, _ in group),
+                "watched": None if watched is None else round(watched),
+                "skip": _median(d.get("skip_rate") for d, _ in group)}
+    return out
+
+
+def _opening_verdict(old: dict | None, new: dict | None) -> str:
+    if not old or not new or min(old["posts"], new["posts"]) < MIN_POSTS_PER_OPENING:
+        return f"em teste (mínimo de {MIN_POSTS_PER_OPENING} posts por versão)."
+
+    def wins(a: dict, b: dict) -> bool:
+        """a vence b: passa com folga em views ou na parte assistida, sem perder na outra."""
+        pairs = [(a[k], b[k]) for k in ("views", "watched") if a[k] is not None and b[k] is not None]
+        return any(x > y * OPENING_GAP for x, y in pairs) and all(x * OPENING_GAP >= y for x, y in pairs)
+
+    if wins(new, old):
+        return "**Vence a abertura com relógio.**"
+    if wins(old, new):
+        return "**Vence a abertura atual.**"
+    return "Sem diferença clara."
+
+
+def opening_text(metrics: dict, today: date, days: int = 28) -> list[str]:
+    result = opening_analysis(metrics, today, days)
+    if not result:
+        return []
+    lines = ["", f"### Abertura do vídeo de quiz (teste A/B, últimos {days} dias)", "",
+             "| Rede | Abertura | Posts | Views (mediana) | Parte do vídeo assistida | Reels pulados |",
+             "|---|---|---|---|---|---|"]
+    names = {"facebook": "Facebook", "instagram": "Instagram", "youtube": "YouTube"}
+    for net, by in result.items():
+        for name, r in by.items():
+            pct = ["—" if r[k] is None else f"{r[k]:g}%" for k in ("watched", "skip")]
+            lines.append(f"| {names[net]} | {openings.NAMES[name]} | {r['posts']} | {r['views']:g} | {pct[0]} | {pct[1]} |")
+    lines.append("")
+    lines += [f"- {names[net]}: {_opening_verdict(by.get(openings.CLASSICA), by.get(openings.RELOGIO))}"
+              for net, by in result.items()]
+    lines += ["", "Para encerrar o teste, troque `video.quiz_opening` em `config/settings.json` de `ab` para "
+              "`relogio` ou `classica`."]
     return lines
 
 
@@ -383,6 +450,7 @@ def build(metrics: dict, today: date, mention: str = "") -> str | None:
         yt = _n((r.get("youtube") or {}).get("views"))
         what = f"{yt} visualizações até agora" if yt is not None else "visualizações ainda indisponíveis"
         lines += ["", f"### Vídeo longo\n\n**{r.get('title')}**: {what}."]
+    lines += opening_text(metrics, today)
     lines += hooks_text(hook_analysis(metrics, today))
     if settings:
         lines += _adapt_lines(metrics, today, settings)

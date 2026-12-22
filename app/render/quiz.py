@@ -9,6 +9,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
+from .. import openings
 from . import design, video
 
 LETTERS = "ABCD"
@@ -257,11 +258,86 @@ def render_video(item, pal, seed, handle, settings, out_dir: Path, work: Path, h
     return out, total, max(0.0, tl["count_in"] - 0.5)
 
 
+def clock_timeline(item: dict) -> dict:
+    """Abertura "relogio": 5 a 7 s para responder, contados desde o primeiro quadro."""
+    chars = len(item["question"]) + sum(len(o) for o in item["options"])
+    count = min(7, max(5, round(chars / 22 + 2)))
+    end_in = count + 2.0
+    return {"opts_in": [0.3 + 0.3 * i for i in range(4)], "count_in": 0.0, "count": count,
+            "reveal": float(count), "end_in": end_in, "total": round(end_in + LOOP_TAIL, 2)}
+
+
+def time_bar_layers(size, x: tuple[int, int], y: int, seconds: float, pal: design.Palette,
+                    parts: int = 22) -> list[video.Layer]:
+    """Barra que esvazia da direita para a esquerda: cada pedaço some na sua vez. Os pedaços têm
+    largura par e se sobrepõem um pouco, senão o vídeo mostra riscos entre eles."""
+    x0, x1 = x
+    step = (x1 - x0) // parts // 2 * 2
+    out = []
+    for j in range(parts):
+        img = _canvas(size)
+        ImageDraw.Draw(img).rectangle((x0 + j * step, y, x0 + (j + 1) * step + 1, y + 16),
+                                      fill=pal.accent + (255,))
+        out.append(video.layer(img, 0, seconds * (parts - j) / parts, fade_in=0, fade_out=0, slide=0))
+    return out
+
+
+ANSWER_CTA = "Acertou? Comente a sua letra"
+
+
+def render_clock_video(item, pal, seed, handle, settings, out_dir: Path, work: Path) -> tuple[Path, float, float]:
+    """Versão "relogio" do teste A/B (app/openings.py): nada fica parado nos primeiros segundos."""
+    size = (1080, 1920)
+    w, h = size
+    L = LAYOUTS[size]
+    tl = clock_timeline(item)
+    total, reveal, end_in = tl["total"], tl["reveal"], tl["end_in"]
+    layers = loop_layers(size, pal, seed, total)
+    first = dict(fade_in=0, slide=0)
+    layers.append(video.layer(hook_layer(size, f"SÓ {tl['count']} SEGUNDOS!", pal), 0, total, **first))
+    geo = _geometry(size, item)
+    layers.append(video.layer(_question_layer(size, item, geo), 0, total, **first))
+    for i in range(4):
+        layers.append(video.layer(_option_layer(size, item, geo, i, pal), tl["opts_in"][i], end_in,
+                                  fade_in=0.2, fade_out=0.3, slide=60))
+        state = "correct" if i == item["answer"] else "dim"
+        layers.append(video.layer(_option_layer(size, item, geo, i, pal, state), reveal, end_in,
+                                  fade_in=0.2, fade_out=0.3, slide=0))
+
+    bar_y = geo["end"] + 24
+    cy = min(geo["end"] + 180, max(L["wm_y"] - 130, bar_y + 104))  # texto longo: relógio logo abaixo da barra
+    bar = time_bar_layers(size, L["card_x"], bar_y, reveal, pal)
+    clock = countdown_layers(size, tl, cy, pal)
+    clock[0].fade_in = 0  # o relógio já está no primeiro quadro
+    layers += bar + clock
+    # no fim a barra cheia e o relógio voltam, para emendar com o primeiro quadro
+    full = _canvas(size)
+    for lyr in (*bar, clock[0]):
+        full.alpha_composite(lyr.image, (lyr.x, lyr.y))
+    layers.append(video.layer(full, end_in - 0.1, total, fade_in=0.3, slide=0))
+
+    ans = _canvas(size)
+    y = min(cy - 70, L["wm_y"] - 210)
+    y = design.text_block(ans, [f"RESPOSTA: {LETTERS[item['answer']]}"], design.font("sans_black", 58), 70,
+                          w // 2, y, fill=pal.accent + (255,))
+    y = design.text_block(ans, [item["ref_label"]], design.font("sans_bold", 40), 52, w // 2, y)
+    design.text_block(ans, [ANSWER_CTA], design.font("sans_black", 40), 52, w // 2, y + 6)
+    layers.append(video.layer(ans, reveal + 0.1, end_in, fade_in=0.25, fade_out=0.3))
+
+    wm = _canvas(size)
+    design.watermark(wm, handle, L["wm_y"], L["wm_size"])
+    layers.append(video.layer(wm, 0.0, total, fade_in=0, slide=0))
+    out = out_dir / "video_sem_musica.mp4"
+    video.compose(design.background(*size, pal, seed), layers, total, out, work)
+    return out, total, reveal - 0.5
+
+
 def render(item: dict, settings: dict, out_dir: Path, seed: int, track_path: Path,
            rng: random.Random, work: Path) -> dict:
     handle = settings.get("brand", {}).get("handle", "")
     pal = design.palette_for("desafio", seed)
-    silent, total, poster_at = render_video(item, pal, seed, handle, settings, out_dir, work)
+    make = render_clock_video if item.get("opening") == openings.RELOGIO else render_video
+    silent, total, poster_at = make(item, pal, seed, handle, settings, out_dir, work)
     with_music = out_dir / "video_com_musica.mp4"
     video.add_music(silent, track_path, total, settings.get("video", {}).get("music_volume", 0.16),
                     with_music, rng, **LOOP_MUSIC_FADES)

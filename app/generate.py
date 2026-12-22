@@ -23,7 +23,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import captions, compilation, config, content, derived, music, publish, repost, state, validate
+from . import captions, compilation, config, content, derived, music, openings, publish, repost, state, validate
 from .groq_client import GroqClient
 from .render import cover
 from .render import book as book_render
@@ -39,7 +39,7 @@ CONTENT_FIELDS = {
     "verse": ["ref", "skip_prefix", "ref_label", "verse_text", "on_screen", "reflection", "theme",
               "mood", "tags", "application"],
     "quiz": ["ref", "ref_label", "question", "options", "answer", "evidence", "passage", "difficulty",
-             "tags"],
+             "tags", "opening"],
     "curiosity": ["ref", "ref_label", "title", "text", "evidence", "passage", "tags"],
     "fill": ["ref", "ref_label", "verse_text", "question", "options", "answer", "answer_word", "tags"],
     "book": ["ref", "ref_label", "question", "options", "answer", "book_name", "tags"],
@@ -133,6 +133,8 @@ def build(args) -> dict:
         for section, values in used_updates.items():
             used.setdefault(section, {}).update(values)
             patch["used"].setdefault(section, {}).update(values)
+        if kind == "quiz":  # teste A/B da abertura do vídeo
+            item = {**item, "opening": openings.choose(settings, today, idx)}
         post = _make_post(kind, item, post_id, day, idx, slot["time"], old, settings, groq, media_root,
                           recent_tracks, rng, log, now)
         patch["posts"].append(post)
@@ -197,6 +199,7 @@ def _make_post(kind: str, item: dict, post_id: str, day: str, idx: int, slot_tim
                  if track else None,
         "gospel_suggestions": music.gospel_suggestions(mood, item.get("tags", []), rng),
         "media": media,
+        **({"video_s": media["duration"]} if item.get("opening") else {}),  # "media" não vai para o histórico
         "published": {p: None for p in state.PLATFORMS},
         "log": log,
         "error": None,
@@ -330,6 +333,7 @@ def rerender(args) -> dict:
                     version)
     post = {**post, "content": {k: item[k] for k in CONTENT_FIELDS[kind] if k in item},
             "media": media, "error": None, "needs_render": False,
+            **({"video_s": media["duration"]} if item.get("opening") else {}),
             "music": {k: track.get(k, "") for k in ("id", "title", "source", "license", "url")}
                      if track else None}
     patch["posts"].append(post)

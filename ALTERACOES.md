@@ -11,6 +11,34 @@ Etapas grandes têm o detalhe em [STATUS-PROJETO.md](STATUS-PROJETO.md); aqui fi
 
 ---
 
+## 22/12/2026: teste A/B da abertura do vídeo de quiz (relógio desde o início)
+
+- **O que mudou:**
+  1. **Nova abertura do Desafio de quiz ("relogio")**: chamada "SÓ 5 SEGUNDOS!" (6 ou 7 em perguntas longas),
+     relógio e barra de tempo correndo desde o primeiro quadro, alternativas entrando uma a uma até 1,4 s e
+     resposta aos 5 a 7 s. O pedido de comentário sai do início e aparece junto da resposta ("Acertou?
+     Comente a sua letra"). O vídeo fica com 7,6 a 9,6 s.
+  2. **Teste A/B** (`video.quiz_opening: "ab"`, `app/openings.py`): metade dos quizzes com cada abertura. Cada
+     horário alterna de um dia para o outro, e Facebook e Instagram recebem as duas versões todo dia. `"classica"`
+     ou `"relogio"` encerram o teste.
+  3. **Métricas**: os posts do teste guardam `opening`, `video_s` (duração) e, no Instagram, `skip_rate` (taxa
+     de reels pulados nos 3 primeiros segundos, métrica `reels_skip_rate` da Meta). Ela é pedida à parte: se
+     falhar, só gera um aviso.
+  4. **Resumo semanal**: seção nova "Abertura do vídeo de quiz", por rede, com mediana de views, parte do
+     vídeo assistida e reels pulados. Só dá veredito com 14 posts por versão na rede.
+- **Por quê:** o quiz ficava parado na tela até a contagem (em média 4 s). O tempo médio assistido era de 4,6 s no
+  Instagram e 4,9 s no Facebook: só 4 de 68 reels e 5 de 155 vídeos tinham média que chegava à resposta.
+- **Não mudou:** Verdadeiro ou falso, versículo, "Complete o versículo", legendas, horários, imagens e capa do YouTube.
+- **Limite do teste:** chamada, ritmo e duração mudam juntos; ele diz qual versão ganha, não qual detalhe.
+- **Arquivos:** `app/openings.py` (novo), `app/render/quiz.py`, `app/generate.py`, `app/metrics.py`,
+  `app/report.py`, `config/settings.json`, `tests/test_openings.py` (novo), `docs/METRICAS.md`,
+  `docs/PUBLICACAO.md`, `README.md`, `STATUS-PROJETO.md`, este arquivo.
+- **Testes:** 229 passando (`python -m unittest`); vídeos com texto curto e longo renderizados e conferidos.
+  `reels_skip_rate` ainda não foi testada com a API real.
+- **Como conferir:** na primeira coleta depois do merge, comparar `skip_rate` com a "Taxa de reels pulados" do
+  app do Instagram. O resultado deve sair cerca de 15 dias depois de o teste entrar no ar.
+- **Onde está:** branch `claude/focused-cori-gfooh0`; ainda não foi para a `main`.
+
 ## 20/12/2026: Facebook só nos 6 primeiros horários, fim do horário das 21:30 e convite para seguir
 
 - **O que mudou:**

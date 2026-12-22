@@ -53,6 +53,9 @@ IG_INSIGHTS = {
     "FEED": "reach,saved,shares,total_interactions",
 }
 IG_WATCH = {"ig_reels_avg_watch_time": "avg_watch_s", "ig_reels_video_view_total_time": "watch_time_s"}  # ms
+# % de quem pulou nos 3 primeiros segundos. Pedido à parte e só para os posts do teste de abertura
+# (app/openings.py): métrica nova da Meta ("em desenvolvimento"), não pode derrubar as outras.
+IG_SKIP_RATE = "reels_skip_rate"
 IG_BASE_FIELDS = ("likes", "comments")
 # campos esperados por tipo de mídia, além de curtidas e comentários
 IG_INSIGHT_FIELDS = {kind: tuple(IG_WATCH.get(m, m) for m in names.split(","))
@@ -242,10 +245,12 @@ def fb_video_insights(video_id: str, token: str) -> dict:
 
 
 def collect_meta(token: str, page_id: str | None, notes: list[str],
-                 video_ids: set[str] | None = None, failures: dict | None = None) -> tuple[dict, dict]:
+                 video_ids: set[str] | None = None, failures: dict | None = None,
+                 skip_links: set[str] | None = None) -> tuple[dict, dict]:
     """Devolve ({permalink_ig: métricas}, {id_fb: métricas}). Para os vídeos em video_ids
     (os publicados pelo sistema) busca também visualizações e tempo médio assistido.
-    `failures` recebe o motivo quando uma rede inteira não pôde ser lida ({"instagram": ...})."""
+    `failures` recebe o motivo quando uma rede inteira não pôde ser lida ({"instagram": ...}).
+    `skip_links`: permalinks do Instagram que também recebem a taxa de reels pulados."""
     from .publishers.meta import GRAPH, MetaAccount
 
     failures = {} if failures is None else failures
@@ -285,6 +290,8 @@ def collect_meta(token: str, page_id: str | None, notes: list[str],
         if failed:
             notes.append(f"Instagram: a Meta não devolveu algumas métricas de {len(set(failed))} post(s) "
                          f"(erro: {failed[-1][:120]})")
+        if not insights_denied:
+            add_skip_rates(ig, media, skip_links or set(), acc.page_token, notes)
     else:
         failures["instagram"] = NOT_COLLECTED
     fb_values: dict[str, dict] = {}
@@ -461,6 +468,31 @@ def published_times(post: dict, nets=METRIC_NETS) -> dict:
     return out
 
 
+def _opening(post: dict) -> str | None:
+    """Abertura do vídeo no teste A/B do quiz (None nos posts de fora do teste)."""
+    return (post.get("content") or {}).get("opening")
+
+
+def add_skip_rates(rows: dict[str, dict], media: list[dict], links: set[str], token: str,
+                   notes: list[str]) -> None:
+    """Taxa de reels pulados dos posts em `links`. Na primeira falha para e avisa: o resto da
+    coleta não depende dela."""
+    from .publishers.meta import GRAPH
+
+    for m in media:
+        link = m.get("permalink", "").rstrip("/")
+        if link not in links or m.get("media_product_type") != "REELS":
+            continue
+        try:
+            items = _get(f"{GRAPH}/{m['id']}/insights", metric=IG_SKIP_RATE, access_token=token).get("data") or []
+        except PublishError as exc:
+            notes.append(f"Instagram: taxa de reels pulados indisponível (erro: {str(exc)[:120]})")
+            return
+        value = _num(((items[0].get("values") or [{}])[0]).get("value")) if items else None
+        if value is not None:
+            rows[link]["skip_rate"] = value
+
+
 def collect(today: date) -> dict:
     notes: list[str] = []
     failures: dict = {}
@@ -473,7 +505,9 @@ def collect(today: date) -> dict:
     if os.environ.get("META_ACCESS_TOKEN"):
         try:
             ig, fb = collect_meta(os.environ["META_ACCESS_TOKEN"], os.environ.get("META_PAGE_ID") or None,
-                                  notes, fb_videos, failures)
+                                  notes, fb_videos, failures,
+                                  {p["publish_links"]["instagram"].rstrip("/") for p in posts
+                                   if _opening(p) and p["publish_links"].get("instagram")})
         except PublishError as exc:
             notes.append(f"Meta: {str(exc)[:160]}")
             failures.setdefault("instagram", _error_status(exc))
@@ -494,6 +528,7 @@ def collect(today: date) -> dict:
         links = p["publish_links"]
         row = {"type": p.get("type"), "date": p.get("date"), "time": p.get("time"), "title": _title(p),
                "hook": captions.hook_of(p),
+               **({"opening": opening, "video_s": p.get("video_s")} if (opening := _opening(p)) else {}),
                **({"repost_of": p["repost_of"]} if p.get("repost_of") else {}),
                "links": {k: v for k, v in links.items() if str(v).startswith("http")},
                "scheduled_at": scheduled_utc(p, tz), "published_at": published_times(p)}

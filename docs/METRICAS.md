@@ -47,6 +47,7 @@ Campos esperados por rede:
 | Rede | Campos |
 |---|---|
 | Instagram (Reels) | likes, comments, reach, saved, shares, views, total_interactions, avg_watch_s, watch_time_s |
+| Instagram (Reels do teste de abertura do quiz) | os de cima + `skip_rate` (% de visualizações puladas nos 3 primeiros segundos, `reels_skip_rate`; ausente se a API não informar) |
 | Instagram (imagem/carrossel, FEED) | likes, comments, reach, saved, shares, total_interactions (+ views `not_collected`, avg_watch_s/watch_time_s `not_applicable`) |
 | Facebook (post de imagem/link) | likes (reações), comments, shares |
 | Facebook (vídeo publicado pelo sistema) | likes, comments, views, views_3s, viewers, complete_views, avg_watch_s, watch_time_s (+ shares `not_collected`) |

@@ -362,7 +362,9 @@ Rode a cada 2 ou 4 semanas.
 ### Formatos de vídeo
 Quiz, Complete o versículo e Verdadeiro ou falso mostram a pergunta já no primeiro quadro, pedem
 "Comente a letra: A, B, C ou D" (ou "V ou F") e duram de 8 a 12 s (`video.loop_max_seconds`), em loop.
-- **Desafio de quiz** — pergunta, 4 alternativas, contagem e resposta.
+- **Desafio de quiz** — pergunta, 4 alternativas, contagem e resposta. Duas aberturas em teste A/B
+  (`video.quiz_opening`: `ab`, `classica` ou `relogio`); na `relogio` o tempo corre desde o primeiro quadro,
+  as alternativas entram uma a uma e o pedido de comentário vem com a resposta.
 - **Complete o versículo** — um versículo conhecido do banco com uma palavra escondida e 4 opções.
 - **Verdadeiro ou falso?** — uma pergunta do banco com uma resposta mostrada (certa ou errada); o vídeo revela.
 - **Você sabia?** — curiosidade bíblica revelada em partes.
