@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T13:08:44+00:00",
+ "updated_at": "2026-12-22T15:15:47+00:00",
  "date": "2026-12-22",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-22-4-quiz",
+   "date": "2026-12-22",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-22T12:03",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-22T15:05:53+00:00",
+    "instagram": "2026-12-22T15:06:28+00:00",
+    "facebook": "2026-12-22T15:06:34+00:00",
+    "stories": "2026-12-22T15:07:06+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/OwE_1tkM5Ko",
+    "instagram": "https://www.instagram.com/reel/DhQVcSGvS_b/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1522320126490906",
+    "stories": "story 18401568907164868"
+   },
+   "title": "Quantos homens o rei viu andando soltos no meio do fogo?"
+  },
   {
    "id": "2026-12-22-3-truefalse",
    "date": "2026-12-22",
