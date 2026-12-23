@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-23T20:15:54+00:00",
+ "updated_at": "2026-12-23T21:43:05+00:00",
  "date": "2026-12-23",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-23-8-truefalse",
+   "date": "2026-12-23",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-23T18:31",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-23T21:35:55+00:00",
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-23T21:36:28+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/4bM7uJq5pys",
+    "stories": "story 17984471967149456"
+   },
+   "title": "Neemias recusou descer até seus inimigos dizendo que estava realizando uma..."
+  },
   {
    "id": "2026-12-23-7-quiz",
    "date": "2026-12-23",
