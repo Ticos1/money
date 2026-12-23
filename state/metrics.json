@@ -1,24 +1,24 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-23T11:11:32+00:00",
+ "updated_at": "2026-12-23T13:04:02+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-23-2-quiz": {
-   "type": "quiz",
+  "2026-12-23-3-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-23",
-   "time": "08:00",
-   "title": "Qual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?",
-   "hook": "Teste rápido: você acerta de primeira?",
-   "opening": "relogio",
-   "video_s": 9.6,
+   "time": "10:00",
+   "title": "Quais dois homens profetizaram no acampamento, longe da Tenda?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1216361254409029"
+    "youtube": "https://youtube.com/shorts/65wDA2ys8Ig",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1749394103380631"
    },
-   "scheduled_at": "2026-12-23T11:02:00+00:00",
+   "scheduled_at": "2026-12-23T12:51:00+00:00",
    "published_at": {
-    "facebook": "2026-12-23T11:05:54+00:00"
+    "facebook": "2026-12-23T12:56:00+00:00",
+    "youtube": "2026-12-23T12:55:54+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +37,68 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-23-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-23",
+   "time": "08:00",
+   "title": "Qual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "opening": "relogio",
+   "video_s": 9.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1216361254409029"
+   },
+   "scheduled_at": "2026-12-23T11:02:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-23T11:05:54+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 113,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.4,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 368.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4381,
+     "post_video_view_time": 368026,
+     "blue_reels_play_count": 92,
+     "fb_reels_total_plays": 113,
+     "fb_reels_replay_count": 21,
      "post_video_followers": 0
     },
     "shares": null,
@@ -338,33 +400,33 @@
    "instagram": {
     "likes": 1,
     "comments": 0,
-    "reach": 117,
+    "reach": 118,
     "saved": 1,
     "shares": 0,
-    "views": 158,
+    "views": 159,
     "total_interactions": 2,
-    "avg_watch_s": 5.2,
-    "watch_time_s": 597.6,
+    "avg_watch_s": 5.1,
+    "watch_time_s": 598.1,
     "views_definition": "ig_views",
-    "skip_rate": 56.9
+    "skip_rate": 57.3
    },
    "facebook": {
     "likes": 4,
     "comments": 0,
-    "views": 316,
+    "views": 319,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1086.2,
+    "watch_time_s": 1096.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4743,
-     "post_video_view_time": 1086208,
-     "blue_reels_play_count": 230,
-     "fb_reels_total_plays": 316,
-     "fb_reels_replay_count": 86,
+     "post_video_avg_time_watched": 4725,
+     "post_video_view_time": 1096243,
+     "blue_reels_play_count": 232,
+     "fb_reels_total_plays": 319,
+     "fb_reels_replay_count": 87,
      "post_video_followers": 0
     },
     "shares": null,
@@ -476,20 +538,20 @@
    "facebook": {
     "likes": 5,
     "comments": 0,
-    "views": 294,
+    "views": 298,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1427.3,
+    "watch_time_s": 1447.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6669,
-     "post_video_view_time": 1427346,
-     "blue_reels_play_count": 214,
-     "fb_reels_total_plays": 294,
-     "fb_reels_replay_count": 80,
+     "post_video_avg_time_watched": 6699,
+     "post_video_view_time": 1447094,
+     "blue_reels_play_count": 216,
+     "fb_reels_total_plays": 298,
+     "fb_reels_replay_count": 82,
      "post_video_followers": 0
     },
     "shares": null,
