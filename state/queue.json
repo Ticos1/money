@@ -1,3 +1,910 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-23-9-quiz",
+   "date": "2026-12-23",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-23T20:00",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-23T08:24:50+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Cânticos 5:5",
+    "ref_label": "Cânticos 5:5",
+    "question": "Qual perfume o amado derrama nas maçanetas da fechadura?",
+    "options": [
+     "mirra",
+     "incenso",
+     "óleos",
+     "arruda"
+    ],
+    "answer": 0,
+    "evidence": "mirra",
+    "passage": "Eu me levantei para abrir para o meu amado. Minhas mãos gotejavam mirra, meus dedos, mirra líquida, nas maçanetas da fechadura.",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual perfume o amado derrama nas maçanetas da fechadura?\n\nA) mirra\nB) incenso\nC) óleos\nD) arruda\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #palavradedeus #perguntasbiblicas #cristao #conhecimentobiblico #evangelico #jesus #gospel #fe #teste #deus",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual perfume o amado derrama nas maçanetas da fechadura?\n\nA) mirra\nB) incenso\nC) óleos\nD) arruda\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #jesus",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #evangelico #cristao",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #jesus #palavradedeus #fe",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual perfume o amado derrama nas maçanetas da fechadura?\n\nA) mirra\nB) incenso\nC) óleos\nD) arruda\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Qual perfume o amado derrama nas maçanetas da fechadura? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual perfume o amado derrama nas maçanetas da fechadura?\n\nA) mirra\nB) incenso\nC) óleos\nD) arruda\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #deus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "cânticos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-9-quiz/",
+    "version": 1
+   },
+   "video_s": 8.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-8-truefalse",
+   "date": "2026-12-23",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-23T18:31",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-23T08:24:29+00:00",
+   "source": "bank",
+   "bank_id": "q1030",
+   "model": null,
+   "content": {
+    "ref": "Neemias 6:3",
+    "ref_label": "Neemias 6:3",
+    "question": "Neemias recusou descer até seus inimigos dizendo que estava realizando uma...",
+    "shown": "Grande obra",
+    "is_true": true,
+    "correct": "Grande obra",
+    "evidence": "Estou realizando uma grande obra",
+    "passage": "Eu lhes enviei mensageiros, dizendo: “Estou realizando uma grande obra, de modo que não posso descer. Por que a obra pararia enquanto eu a deixo e desço até vocês?”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nNeemias recusou descer até seus inimigos dizendo que estava realizando uma...\nResposta: Grande obra\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #gospel #palavradedeus #deus #fe #evangelico #conhecimentobiblico #jesus #desafiobiblico #cristao #biblia",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nNeemias recusou descer até seus inimigos dizendo que estava realizando uma...\nResposta: Grande obra\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #palavradedeus #fe",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #deus #perguntasbiblicas #evangelico",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #evangelico #palavradedeus #desafiobiblico",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nNeemias recusou descer até seus inimigos dizendo que estava realizando uma...\nResposta: Grande obra\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nNeemias recusou descer até seus inimigos dizendo que estava realizando uma...\nResposta: Grande obra\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #gospel",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "neemias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.1,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-7-quiz",
+   "date": "2026-12-23",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-23T17:07",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-23T08:24:09+00:00",
+   "source": "bank",
+   "bank_id": "q098",
+   "model": null,
+   "content": {
+    "ref": "Gênesis 5:32",
+    "ref_label": "Gênesis 5:32",
+    "question": "Quais eram os três filhos de Noé?",
+    "options": [
+     "Sem, Cam e Jafé",
+     "Caim, Abel e Sete",
+     "Rúben, Levi e Judá",
+     "Isaque, Ismael e Ló"
+    ],
+    "answer": 0,
+    "evidence": "Sem, Cam e Jafé",
+    "passage": "Noé tinha quinhentos anos de idade, e então Noé gerou a Sem, Cam e Jafé.",
+    "difficulty": "facil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nQuais eram os três filhos de Noé?\n\nA) Sem, Cam e Jafé\nB) Caim, Abel e Sete\nC) Rúben, Levi e Judá\nD) Isaque, Ismael e Ló\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #biblia #gospel #jesus #perguntasbiblicas #fe #conhecimentobiblico #evangelico #desafio #palavradedeus",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nQuais eram os três filhos de Noé?\n\nA) Sem, Cam e Jafé\nB) Caim, Abel e Sete\nC) Rúben, Levi e Judá\nD) Isaque, Ismael e Ló\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #palavradedeus",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #palavradedeus #perguntasbiblicas #biblia",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #evangelico #conhecimentobiblico #deus",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nQuais eram os três filhos de Noé?\n\nA) Sem, Cam e Jafé\nB) Caim, Abel e Sete\nC) Rúben, Levi e Judá\nD) Isaque, Ismael e Ló\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Quais eram os três filhos de Noé? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nQuais eram os três filhos de Noé?\n\nA) Sem, Cam e Jafé\nB) Caim, Abel e Sete\nC) Rúben, Levi e Judá\nD) Isaque, Ismael e Ló\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #palavradedeus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "gênesis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.24,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-7-quiz/",
+    "version": 1
+   },
+   "video_s": 10.24,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-6-truefalse",
+   "date": "2026-12-23",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-23T15:08",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-23T08:23:47+00:00",
+   "source": "bank",
+   "bank_id": "q807",
+   "model": null,
+   "content": {
+    "ref": "Isaías 6:6",
+    "ref_label": "Isaías 6:6",
+    "question": "O que o serafim trouxe na mão, tirado do altar, até Isaías?",
+    "shown": "Uma brasa viva",
+    "is_true": true,
+    "correct": "Uma brasa viva",
+    "evidence": "trazendo uma brasa viva na mão",
+    "passage": "Então um dos serafins voou até mim, trazendo uma brasa viva na mão, que ele havia tirado do altar com uma tenaz.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que o serafim trouxe na mão, tirado do altar, até Isaías?\nResposta: Uma brasa viva\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #cristao #biblia #deus #perguntasbiblicas #fe #jesus #desafiobiblico #gospel #evangelico",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que o serafim trouxe na mão, tirado do altar, até Isaías?\nResposta: Uma brasa viva\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #desafiobiblico #fe",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #desafiobiblico #perguntasbiblicas",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #biblia #gospel",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nO que o serafim trouxe na mão, tirado do altar, até Isaías?\nResposta: Uma brasa viva\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que o serafim trouxe na mão, tirado do altar, até Isaías?\nResposta: Uma brasa viva\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #desafiobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "isaías"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.42,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-5-quiz",
+   "date": "2026-12-23",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-23T13:40",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-23T08:23:29+00:00",
+   "source": "bank",
+   "bank_id": "q839",
+   "model": null,
+   "content": {
+    "ref": "Sofonias 3:17",
+    "ref_label": "Sofonias 3:17",
+    "question": "Segundo Sofonias, como o SENHOR se alegrará por seu povo?",
+    "options": [
+     "Com trombetas",
+     "Com danças",
+     "Com cânticos",
+     "Com banquetes"
+    ],
+    "answer": 2,
+    "evidence": "Ele se alegrará por você com cânticos",
+    "passage": "O SENHOR, seu Deus, está no meio de você. Ele é poderoso e salvará você. Ele se alegrará por você com grande alegria; em seu amor, ele a acalmará. Ele se alegrará por você com cânticos.”",
+    "difficulty": "medio",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nSegundo Sofonias, como o SENHOR se alegrará por seu povo?\n\nA) Com trombetas\nB) Com danças\nC) Com cânticos\nD) Com banquetes\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #fe #teste #perguntasbiblicas #cristao #evangelico #deus #desafio #biblia #palavradedeus",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nSegundo Sofonias, como o SENHOR se alegrará por seu povo?\n\nA) Com trombetas\nB) Com danças\nC) Com cânticos\nD) Com banquetes\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #biblia",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #biblia #teste",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #teste #jesus",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nSegundo Sofonias, como o SENHOR se alegrará por seu povo?\n\nA) Com trombetas\nB) Com danças\nC) Com cânticos\nD) Com banquetes\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Segundo Sofonias, como o SENHOR se alegrará por seu povo? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nSegundo Sofonias, como o SENHOR se alegrará por seu povo?\n\nA) Com trombetas\nB) Com danças\nC) Com cânticos\nD) Com banquetes\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #fe",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "sofonias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-5-quiz/",
+    "version": 1
+   },
+   "video_s": 9.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-4-quiz",
+   "date": "2026-12-23",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-23T12:08",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-23T08:23:05+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Jeremias 27:6",
+    "ref_label": "Jeremias 27:6",
+    "question": "Qual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?",
+    "options": [
+     "Nabucodonosor",
+     "Ciro",
+     "Balaão",
+     "Ezequias"
+    ],
+    "answer": 0,
+    "evidence": "Nabucodonosor",
+    "passage": "Agora eu entreguei todas estas terras nas mãos de Nabucodonosor, rei da Babilônia, meu servo. Também lhe dei os animais do campo para o servirem.",
+    "difficulty": "facil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #evangelico #perguntasbiblicas #deus #jesus #desafio #teste #biblia #palavradedeus #conhecimentobiblico #gospel",
+    "facebook": "Desafio bíblico do dia 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #palavradedeus",
+    "tiktok": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #fe #cristao",
+    "kwai": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #jesus #deus #evangelico",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jeremias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.15,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-4-quiz/",
+    "version": 1
+   },
+   "video_s": 10.15,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-3-truefalse",
+   "date": "2026-12-23",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-23T09:51",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-23T08:22:44+00:00",
+   "source": "bank",
+   "bank_id": "q989",
+   "model": null,
+   "content": {
+    "ref": "Números 11:27",
+    "ref_label": "Números 11:27",
+    "question": "Quais dois homens profetizaram no acampamento, longe da Tenda?",
+    "shown": "Nadabe e Abiú",
+    "is_true": false,
+    "correct": "Eldade e Medade",
+    "evidence": "Eldade e Medade estão profetizando",
+    "passage": "Um jovem correu, e contou a Moisés, e disse: “Eldade e Medade estão profetizando no acampamento!”",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuais dois homens profetizaram no acampamento, longe da Tenda?\nResposta: Nadabe e Abiú\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #gospel #biblia #jesus #perguntasbiblicas #palavradedeus #evangelico #cristao #deus #fe",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuais dois homens profetizaram no acampamento, longe da Tenda?\nResposta: Nadabe e Abiú\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #cristao",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #evangelico #desafiobiblico #cristao",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #fe #deus",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nQuais dois homens profetizaram no acampamento, longe da Tenda?\nResposta: Nadabe e Abiú\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQuais dois homens profetizaram no acampamento, longe da Tenda?\nResposta: Nadabe e Abiú\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #fe",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "números"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.51,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-2-quiz",
+   "date": "2026-12-23",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-23T08:02",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-23T08:22:25+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Deuteronômio 26:2",
+    "ref_label": "Deuteronômio 26:2",
+    "question": "Qual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?",
+    "options": [
+     "cesto",
+     "arca",
+     "incenso",
+     "tabernáculo"
+    ],
+    "answer": 0,
+    "evidence": "cesto",
+    "passage": "você pegará das primícias de todos os frutos da terra, que colher da sua terra que o SENHOR, o seu Deus, lhe dá. Você as colocará em um cesto e irá ao lugar que o SENHOR, o seu Deus, escolher para ali fazer habitar o seu nome.",
+    "difficulty": "medio",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nQual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?\n\nA) cesto\nB) arca\nC) incenso\nD) tabernáculo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #jesus #conhecimentobiblico #gospel #evangelico #fe #palavradedeus #desafio #deus #cristao",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nQual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?\n\nA) cesto\nB) arca\nC) incenso\nD) tabernáculo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #perguntasbiblicas",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #palavradedeus #evangelico #gospel",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #biblia #evangelico #fe",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nQual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?\n\nA) cesto\nB) arca\nC) incenso\nD) tabernáculo\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: só 1% acerta essa pergunta 🤔 #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nQual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?\n\nA) cesto\nB) arca\nC) incenso\nD) tabernáculo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #teste",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "deuteronômio"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-2-quiz/",
+    "version": 1
+   },
+   "video_s": 9.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-23-1-verse",
+   "date": "2026-12-23",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-23T06:20",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-23T08:22:00+00:00",
+   "source": "bank",
+   "bank_id": "v147",
+   "model": null,
+   "content": {
+    "ref": "Lucas 12:7",
+    "ref_label": "Lucas 12:7",
+    "verse_text": "Mas até os cabelos da cabeça de vocês estão todos contados. Portanto, não tenham medo. Vocês valem mais do que muitos pardais.",
+    "on_screen": "Não tenha medo. Você vale muito para Deus.",
+    "reflection": "Até os cabelos da sua cabeça estão contados. Se Deus cuida dos pardais, quanto mais de você!",
+    "theme": "valor",
+    "mood": "alegria",
+    "tags": [
+     "valor",
+     "cuidado"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo sobre identidade em Cristo: Lucas 12:7\n“Mas até os cabelos da cabeça de vocês estão todos contados. Portanto, não tenham medo. Vocês valem mais do que muitos pardais.” (Lucas 12:7)\n\nMesmo os menores detalhes da sua vida são conhecidos por Ele. Se o Senhor cuida dos pardais, cuida de você com ainda mais amor. Não deixe o medo dominar, confie na proteção divina que está sempre presente. Salve este post para lembrar que você é precioso aos olhos de Deus.\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculosobreidentidadeemcristo #valor #cuidado #versiculododia #versiculo #palavradedeus #fe #evangelico #deus #jesus #esperanca #gospel",
+    "facebook": "Versículo sobre identidade em Cristo: Lucas 12:7\n“Mas até os cabelos da cabeça de vocês estão todos contados. Portanto, não tenham medo. Vocês valem mais do que muitos pardais.” (Lucas 12:7)\n\nMesmo os menores detalhes da sua vida são conhecidos por Ele. Se o Senhor cuida dos pardais, cuida de você com ainda mais amor. Não deixe o medo dominar, confie na proteção divina que está sempre presente. Salve este post para lembrar que você é precioso aos olhos de Deus.\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculosobreidentidadeemcristo #valor #cuidado #versiculododia",
+    "tiktok": "Versículo sobre identidade em Cristo\nDeus conta cada fio do seu cabelo. Você vale muito! Salve e compartilhe.\n#versiculosobreidentidadeemcristo #valor #cuidado #versiculododia #versiculo",
+    "kwai": "Versículo sobre identidade em Cristo\nDeus conta cada fio do seu cabelo. Você vale muito! Salve e compartilhe.\n#versiculosobreidentidadeemcristo #valor #cuidado #versiculododia #versiculo",
+    "whatsapp": "“Mas até os cabelos da cabeça de vocês estão todos contados. Portanto, não tenham medo. Vocês valem mais do que muitos pardais.” (Lucas 12:7)\n\nMesmo os menores detalhes da sua vida são conhecidos por Ele. Se o Senhor cuida dos pardais, cuida de você com ainda mais amor. Não deixe o medo dominar, confie na proteção divina que está sempre presente. Salve este post para lembrar que você é precioso aos olhos de Deus.\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo sobre identidade em Cristo: Lucas 12:7 🙏 #shorts",
+     "description": "Versículo sobre identidade em Cristo: Lucas 12:7\n“Mas até os cabelos da cabeça de vocês estão todos contados. Portanto, não tenham medo. Vocês valem mais do que muitos pardais.” (Lucas 12:7)\n\nMesmo os menores detalhes da sua vida são conhecidos por Ele. Se o Senhor cuida dos pardais, cuida de você com ainda mais amor. Não deixe o medo dominar, confie na proteção divina que está sempre presente. Salve este post para lembrar que você é precioso aos olhos de Deus.\n\nInscreva-se no canal e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculosobreidentidadeemcristo #valor #cuidado",
+     "tags": [
+      "versículo sobre identidade em Cristo",
+      "versículos sobre identidade em Cristo",
+      "valor",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "cuidado",
+      "lucas"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-alegria-1",
+    "title": "Manhã de Graça",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 20.63,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-23/2026-12-23-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  }
+ ]
 }
