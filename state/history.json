@@ -1,6 +1,104 @@
 {
  "posts": [
   {
+   "id": "2026-12-23-4-quiz",
+   "date": "2026-12-23",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-23T12:08",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-23T08:23:05+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Jeremias 27:6",
+    "ref_label": "Jeremias 27:6",
+    "question": "Qual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?",
+    "options": [
+     "Nabucodonosor",
+     "Ciro",
+     "Balaão",
+     "Ezequias"
+    ],
+    "answer": 0,
+    "evidence": "Nabucodonosor",
+    "passage": "Agora eu entreguei todas estas terras nas mãos de Nabucodonosor, rei da Babilônia, meu servo. Também lhe dei os animais do campo para o servirem.",
+    "difficulty": "facil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #evangelico #perguntasbiblicas #deus #jesus #desafio #teste #biblia #palavradedeus #conhecimentobiblico #gospel",
+    "facebook": "Desafio bíblico do dia 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #palavradedeus",
+    "tiktok": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #fe #cristao",
+    "kwai": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #jesus #deus #evangelico",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nQual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?\n\nA) Nabucodonosor\nB) Ciro\nC) Balaão\nD) Ezequias\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jeremias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "video_s": 10.15,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-23T15:10:57+00:00",
+    "instagram": "2026-12-23T15:11:31+00:00",
+    "facebook": "2026-12-23T15:11:34+00:00",
+    "stories": "2026-12-23T15:12:07+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/UmZ3XIggVtw",
+    "instagram": "https://www.instagram.com/reel/DhS60Y8BbUG/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1193882709797635",
+    "stories": "story 18115462865305569"
+   }
+  },
+  {
    "id": "2026-12-23-3-truefalse",
    "date": "2026-12-23",
    "slot": 3,
