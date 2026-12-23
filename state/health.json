@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-23T16:47:20+00:00",
+ "updated_at": "2026-12-23T18:15:44+00:00",
  "date": "2026-12-23",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-23-6-truefalse",
+   "date": "2026-12-23",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-23T15:08",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-23T18:10:59+00:00",
+    "instagram": "2026-12-23T18:11:36+00:00",
+    "facebook": "2026-12-23T18:11:41+00:00",
+    "stories": "2026-12-23T18:12:21+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/j9hw220NiAw",
+    "instagram": "https://www.instagram.com/reel/DhTPa-zPXm4/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2269871810238068",
+    "stories": "story 18106996961448583"
+   },
+   "title": "O que o serafim trouxe na mão, tirado do altar, até Isaías?"
+  },
   {
    "id": "2026-12-23-5-quiz",
    "date": "2026-12-23",
