@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:05:20+00:00",
+ "updated_at": "2026-12-24T09:48:45+00:00",
  "date": "2026-12-24",
  "paused": false,
  "problems": [],
@@ -49,7 +49,31 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-12-24-1-verse",
+   "date": "2026-12-24",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-24T06:36",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-24T09:41:35+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 18156639115537608"
+   },
+   "title": "Lucas 2:11"
+  }
+ ],
  "specials": {
   "2026-12-24": {
    "key": "natal",
