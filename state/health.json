@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-24T01:29:23+00:00",
- "date": "2026-12-23",
+ "updated_at": "2026-12-24T09:05:20+00:00",
+ "date": "2026-12-24",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 4,
+  "used": 1,
   "max": 20,
   "enabled": true
  },
@@ -16,262 +16,40 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 491,
-   "days_left": 491,
+   "fresh": 487,
+   "days_left": 487,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 434,
+   "fresh": 433,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 599,
-   "days_left": 74,
+   "fresh": 590,
+   "days_left": 73,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 781,
+   "fresh": 780,
    "days_left": 97,
    "warn": false
   },
   {
    "kind": "curiosity",
    "per_day": 0,
-   "fresh": 202,
+   "fresh": 200,
    "days_left": null,
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-23-9-quiz",
-   "date": "2026-12-23",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-23T20:00",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-23T23:00:53+00:00",
-    "instagram": "2026-12-23T23:01:28+00:00",
-    "facebook": null,
-    "stories": "2026-12-23T23:01:59+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/FwzKcR24sF4",
-    "instagram": "https://www.instagram.com/reel/DhTwmsWhhm9/",
-    "stories": "story 18117525629183169"
-   },
-   "title": "Qual perfume o amado derrama nas maçanetas da fechadura?"
-  },
-  {
-   "id": "2026-12-23-8-truefalse",
-   "date": "2026-12-23",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-23T18:31",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-23T21:35:55+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-23T21:36:28+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/4bM7uJq5pys",
-    "stories": "story 17984471967149456"
-   },
-   "title": "Neemias recusou descer até seus inimigos dizendo que estava realizando uma..."
-  },
-  {
-   "id": "2026-12-23-7-quiz",
-   "date": "2026-12-23",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-23T17:07",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-23T20:10:55+00:00",
-    "stories": "2026-12-23T20:11:29+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1495375406138448",
-    "stories": "story 18121907138020315"
-   },
-   "title": "Quais eram os três filhos de Noé?"
-  },
-  {
-   "id": "2026-12-23-6-truefalse",
-   "date": "2026-12-23",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-23T15:08",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-23T18:10:59+00:00",
-    "instagram": "2026-12-23T18:11:36+00:00",
-    "facebook": "2026-12-23T18:11:41+00:00",
-    "stories": "2026-12-23T18:12:21+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/j9hw220NiAw",
-    "instagram": "https://www.instagram.com/reel/DhTPa-zPXm4/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2269871810238068",
-    "stories": "story 18106996961448583"
-   },
-   "title": "O que o serafim trouxe na mão, tirado do altar, até Isaías?"
-  },
-  {
-   "id": "2026-12-23-5-quiz",
-   "date": "2026-12-23",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-23T13:40",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-23T16:40:59+00:00",
-    "stories": "2026-12-23T16:41:38+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/30007248025567235",
-    "stories": "story 17913325299606230"
-   },
-   "title": "Segundo Sofonias, como o SENHOR se alegrará por seu povo?"
-  },
-  {
-   "id": "2026-12-23-4-quiz",
-   "date": "2026-12-23",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-23T12:08",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-23T15:10:57+00:00",
-    "instagram": "2026-12-23T15:11:31+00:00",
-    "facebook": "2026-12-23T15:11:34+00:00",
-    "stories": "2026-12-23T15:12:07+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/UmZ3XIggVtw",
-    "instagram": "https://www.instagram.com/reel/DhS60Y8BbUG/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1193882709797635",
-    "stories": "story 18115462865305569"
-   },
-   "title": "Qual rei da Babilônia recebeu a terra conforme a mensagem a Jeremias?"
-  },
-  {
-   "id": "2026-12-23-3-truefalse",
-   "date": "2026-12-23",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-23T09:51",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-23T12:55:54+00:00",
-    "instagram": null,
-    "facebook": "2026-12-23T12:56:00+00:00",
-    "stories": "2026-12-23T12:56:35+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/65wDA2ys8Ig",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1749394103380631",
-    "stories": "story 18119789441236079"
-   },
-   "title": "Quais dois homens profetizaram no acampamento, longe da Tenda?"
-  },
-  {
-   "id": "2026-12-23-2-quiz",
-   "date": "2026-12-23",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-23T08:02",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-23T11:05:54+00:00",
-    "stories": "2026-12-23T11:06:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1216361254409029",
-    "stories": "story 18068106620526273"
-   },
-   "title": "Qual objeto o israelita deve colocar as primícias ao chegar ao lugar escolhido por Deus?"
-  },
-  {
-   "id": "2026-12-23-1-verse",
-   "date": "2026-12-23",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-23T06:20",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-23T09:21:43+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 17913427023672150"
-   },
-   "title": "Lucas 12:7"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-24": {
    "key": "natal",
@@ -282,6 +60,11 @@
    "key": "natal",
    "name": "Natal",
    "hook": "Feliz Natal! 🎄 Jesus é o motivo da festa."
+  },
+  "2026-12-31": {
+   "key": "anonovo",
+   "name": "Ano Novo",
+   "hook": "Feliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus."
   }
  }
 }
