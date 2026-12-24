@@ -1,10 +1,21 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-24T09:05:11+00:00",
+ "updated_at": "2026-12-24T09:48:39+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-24-1-verse": {
+   "type": "verse",
+   "date": "2026-12-24",
+   "time": "06:30",
+   "title": "Lucas 2:11",
+   "hook": "Legenda da IA",
+   "links": {},
+   "scheduled_at": "2026-12-24T09:36:00+00:00",
+   "published_at": {},
+   "metrics_status": {}
+  },
   "2026-12-23-9-quiz": {
    "type": "quiz",
    "date": "2026-12-23",
@@ -99,7 +110,7 @@
    "facebook": {
     "likes": 5,
     "comments": 0,
-    "views": 278,
+    "views": 279,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -110,8 +121,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 6205,
      "post_video_view_time": 1253419,
-     "blue_reels_play_count": 202,
-     "fb_reels_total_plays": 278,
+     "blue_reels_play_count": 203,
+     "fb_reels_total_plays": 279,
      "fb_reels_replay_count": 76,
      "post_video_followers": 0
     },
@@ -281,17 +292,17 @@
     "reach": 71,
     "saved": 0,
     "shares": 0,
-    "views": 82,
+    "views": 85,
     "total_interactions": 1,
     "avg_watch_s": 3.7,
     "watch_time_s": 267.2,
     "views_definition": "ig_views",
-    "skip_rate": 68.1
+    "skip_rate": 66.2
    },
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 305,
+    "views": 306,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -302,8 +313,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 6163,
      "post_video_view_time": 1362222,
-     "blue_reels_play_count": 221,
-     "fb_reels_total_plays": 305,
+     "blue_reels_play_count": 222,
+     "fb_reels_total_plays": 306,
      "fb_reels_replay_count": 84,
      "post_video_followers": 0
     },
