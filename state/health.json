@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T16:26:42+00:00",
+ "updated_at": "2026-12-24T17:58:11+00:00",
  "date": "2026-12-24",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-24-6-truefalse",
+   "date": "2026-12-24",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-24T14:50",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-24T17:50:47+00:00",
+    "instagram": "2026-12-24T17:51:21+00:00",
+    "facebook": "2026-12-24T17:51:26+00:00",
+    "stories": "2026-12-24T17:52:00+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/ye_gJ8_4SqE",
+    "instagram": "https://www.instagram.com/reel/DhVx6ABhMz9/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1956974578604998",
+    "stories": "story 18115646981243539"
+   },
+   "title": "Para qual cidade Filipe desceu para anunciar o Cristo?"
+  },
   {
    "id": "2026-12-24-5-quiz",
    "date": "2026-12-24",
