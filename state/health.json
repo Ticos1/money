@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T13:14:07+00:00",
+ "updated_at": "2026-12-24T15:10:19+00:00",
  "date": "2026-12-24",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-24-4-quiz",
+   "date": "2026-12-24",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-24T11:59",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-24T15:01:01+00:00",
+    "instagram": "2026-12-24T15:02:35+00:00",
+    "facebook": "2026-12-24T15:02:39+00:00",
+    "stories": "2026-12-24T15:03:11+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/2TZyuSBwWFQ",
+    "instagram": "https://www.instagram.com/reel/DhVelc4yEJI/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1184938063915965",
+    "stories": "story 18123953224995303"
+   },
+   "title": "Qual destes é um nome do Messias anunciado em Isaías 9:6?"
+  },
   {
    "id": "2026-12-24-3-truefalse",
    "date": "2026-12-24",
