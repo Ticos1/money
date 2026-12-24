@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:58:11+00:00",
+ "updated_at": "2026-12-24T20:09:07+00:00",
  "date": "2026-12-24",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-24-7-quiz",
+   "date": "2026-12-24",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-24T16:56",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-24T20:00:56+00:00",
+    "stories": "2026-12-24T20:01:29+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/27764441226587361",
+    "stories": "story 18114147302251251"
+   },
+   "title": "Complete a frase de Josué: “Eu e a minha casa ___ ao SENHOR.”"
+  },
   {
    "id": "2026-12-24-6-truefalse",
    "date": "2026-12-24",
