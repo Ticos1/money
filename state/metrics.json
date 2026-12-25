@@ -1,24 +1,41 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-25T13:18:01+00:00",
+ "updated_at": "2026-12-25T15:11:21+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-25-3-truefalse": {
-   "type": "truefalse",
+  "2026-12-25-4-quiz": {
+   "type": "quiz",
    "date": "2026-12-25",
-   "time": "10:00",
-   "title": "Que nome Samuel deu à pedra que colocou entre Mispá e Sem?",
-   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "time": "12:00",
+   "title": "Com que animal o servo sofredor é comparado ao ser levado ao matadouro?",
+   "hook": "Desafio bíblico do dia",
+   "opening": "classica",
+   "video_s": 10.55,
    "links": {
-    "youtube": "https://youtube.com/shorts/cErK_IEstss",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1196256392839146"
+    "youtube": "https://youtube.com/shorts/EjyGZlz8eT4",
+    "instagram": "https://www.instagram.com/reel/DhYD1S_h9U5/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1140314925706716"
    },
-   "scheduled_at": "2026-12-25T13:09:00+00:00",
+   "scheduled_at": "2026-12-25T15:03:00+00:00",
    "published_at": {
-    "facebook": "2026-12-25T13:10:55+00:00",
-    "youtube": "2026-12-25T13:10:52+00:00"
+    "instagram": "2026-12-25T15:06:29+00:00",
+    "facebook": "2026-12-25T15:06:35+00:00",
+    "youtube": "2026-12-25T15:05:54+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views",
+    "skip_rate": 0
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +54,69 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-25-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "title": "Que nome Samuel deu à pedra que colocou entre Mispá e Sem?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "youtube": "https://youtube.com/shorts/cErK_IEstss",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1196256392839146"
+   },
+   "scheduled_at": "2026-12-25T13:09:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-25T13:10:55+00:00",
+    "youtube": "2026-12-25T13:10:52+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 11,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 16.2,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 64.6,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 16161,
+     "post_video_view_time": 64646,
+     "blue_reels_play_count": 5,
+     "fb_reels_total_plays": 11,
+     "fb_reels_replay_count": 6,
      "post_video_followers": 0
     },
     "shares": null,
@@ -91,11 +171,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 2.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 540.2,
+    "watch_time_s": 540.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 2919,
-     "post_video_view_time": 540167,
+     "post_video_avg_time_watched": 2906,
+     "post_video_view_time": 540583,
      "blue_reels_play_count": 186,
      "fb_reels_total_plays": 227,
      "fb_reels_replay_count": 41,
@@ -147,18 +227,18 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 80,
+    "reach": 87,
     "saved": 0,
     "shares": 0,
-    "views": 107,
+    "views": 113,
     "total_interactions": 0,
     "avg_watch_s": 4.7,
-    "watch_time_s": 377.5,
+    "watch_time_s": 411.7,
     "views_definition": "ig_views",
-    "skip_rate": 48.8
+    "skip_rate": 52.9
    },
    "youtube": {
-    "views": 68,
+    "views": 70,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -188,7 +268,7 @@
     "youtube": "2026-12-24T21:30:48+00:00"
    },
    "youtube": {
-    "views": 141,
+    "views": 140,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -288,13 +368,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.6,
+    "avg_watch_s": 3.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 10.7,
+    "watch_time_s": 12.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3572,
-     "post_video_view_time": 10717,
+     "post_video_avg_time_watched": 3189,
+     "post_video_view_time": 12759,
      "blue_reels_play_count": 4,
      "fb_reels_total_plays": 4,
      "fb_reels_replay_count": 0,
@@ -312,7 +392,7 @@
     }
    },
    "youtube": {
-    "views": 168,
+    "views": 178,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -346,21 +426,21 @@
    },
    "facebook": {
     "likes": 2,
-    "comments": 0,
-    "views": 270,
+    "comments": 2,
+    "views": 275,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.5,
+    "avg_watch_s": 5.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1125.9,
+    "watch_time_s": 1166.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5492,
-     "post_video_view_time": 1125940,
-     "blue_reels_play_count": 205,
-     "fb_reels_total_plays": 270,
-     "fb_reels_replay_count": 65,
+     "post_video_avg_time_watched": 5661,
+     "post_video_view_time": 1166184,
+     "blue_reels_play_count": 206,
+     "fb_reels_total_plays": 275,
+     "fb_reels_replay_count": 69,
      "post_video_followers": 0
     },
     "shares": null,
@@ -476,20 +556,20 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 262,
+    "views": 264,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 917.3,
+    "watch_time_s": 928.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4656,
-     "post_video_view_time": 917297,
-     "blue_reels_play_count": 197,
-     "fb_reels_total_plays": 262,
-     "fb_reels_replay_count": 65,
+     "post_video_avg_time_watched": 4689,
+     "post_video_view_time": 928490,
+     "blue_reels_play_count": 198,
+     "fb_reels_total_plays": 264,
+     "fb_reels_replay_count": 66,
      "post_video_followers": 0
     },
     "shares": null,
@@ -504,7 +584,7 @@
     }
    },
    "youtube": {
-    "views": 56,
+    "views": 58,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -538,19 +618,19 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 277,
+    "views": 279,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1111.7,
+    "watch_time_s": 1115.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5170,
-     "post_video_view_time": 1111663,
-     "blue_reels_play_count": 215,
-     "fb_reels_total_plays": 277,
+     "post_video_avg_time_watched": 5163,
+     "post_video_view_time": 1115253,
+     "blue_reels_play_count": 217,
+     "fb_reels_total_plays": 279,
      "fb_reels_replay_count": 62,
      "post_video_followers": 0
     },
@@ -611,7 +691,7 @@
     "skip_rate": 52.5
    },
    "youtube": {
-    "views": 87,
+    "views": 89,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -765,7 +845,7 @@
     }
    },
    "youtube": {
-    "views": 118,
+    "views": 119,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -1762,20 +1842,20 @@
    "facebook": {
     "likes": 4,
     "comments": 0,
-    "views": 399,
+    "views": 401,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1532.9,
+    "watch_time_s": 1533.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5042,
-     "post_video_view_time": 1532907,
-     "blue_reels_play_count": 304,
-     "fb_reels_total_plays": 399,
-     "fb_reels_replay_count": 95,
+     "post_video_avg_time_watched": 5028,
+     "post_video_view_time": 1533792,
+     "blue_reels_play_count": 305,
+     "fb_reels_total_plays": 401,
+     "fb_reels_replay_count": 96,
      "post_video_followers": 0
     },
     "shares": null,
