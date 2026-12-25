@@ -1,3 +1,917 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-25-9-quiz",
+   "date": "2026-12-25",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-25T20:06",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-25T08:25:25+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Ezequiel 17:12",
+    "ref_label": "Ezequiel 17:12",
+    "question": "Qual cidade foi mencionada como destino dos príncipes cativos?",
+    "options": [
+     "Babilônia",
+     "Nínive",
+     "Assur",
+     "Jericó"
+    ],
+    "answer": 0,
+    "evidence": "Babilônia",
+    "passage": "“Diga agora à casa rebelde: ‘Vocês não sabem o que estas coisas significam?’ Diga a eles: ‘Eis que o rei da Babilônia veio a Jerusalém, pegou o seu rei e os seus príncipes, e os levou consigo para a Babilônia.",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nQual cidade foi mencionada como destino dos príncipes cativos?\n\nA) Babilônia\nB) Nínive\nC) Assur\nD) Jericó\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #conhecimentobiblico #cristao #evangelico #desafio #biblia #gospel #fe #palavradedeus #teste",
+    "facebook": "Desafio bíblico do dia 🤔\n\nQual cidade foi mencionada como destino dos príncipes cativos?\n\nA) Babilônia\nB) Nínive\nC) Assur\nD) Jericó\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #palavradedeus #fe",
+    "tiktok": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #deus #gospel #jesus",
+    "kwai": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #deus #cristao #palavradedeus",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nQual cidade foi mencionada como destino dos príncipes cativos?\n\nA) Babilônia\nB) Nínive\nC) Assur\nD) Jericó\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual cidade foi mencionada como destino dos príncipes cativos? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nQual cidade foi mencionada como destino dos príncipes cativos?\n\nA) Babilônia\nB) Nínive\nC) Assur\nD) Jericó\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #evangelico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "ezequiel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-9-quiz/",
+    "version": 1
+   },
+   "video_s": 8.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: Groq tentativa 1 descartada: a pergunta depende do texto bíblico aberto",
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-8-truefalse",
+   "date": "2026-12-25",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-25T18:28",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-25T08:24:55+00:00",
+   "source": "bank",
+   "bank_id": "q695",
+   "model": null,
+   "content": {
+    "ref": "Números 33:39",
+    "ref_label": "Números 33:39",
+    "question": "Com quantos anos Arão morreu no monte Hor?",
+    "shown": "123 anos",
+    "is_true": true,
+    "correct": "123 anos",
+    "evidence": "cento e vinte e três anos de idade",
+    "passage": "Arão tinha cento e vinte e três anos de idade quando morreu no monte Hor.",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nCom quantos anos Arão morreu no monte Hor?\nResposta: 123 anos\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #gospel #palavradedeus #deus #cristao #jesus #perguntasbiblicas #desafiobiblico #biblia #conhecimentobiblico #fe",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nCom quantos anos Arão morreu no monte Hor?\nResposta: 123 anos\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #cristao #deus",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #gospel #fe #desafiobiblico",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #fe #jesus #evangelico",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nCom quantos anos Arão morreu no monte Hor?\nResposta: 123 anos\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Com quantos anos Arão morreu no monte Hor? #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nCom quantos anos Arão morreu no monte Hor?\nResposta: 123 anos\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #desafiobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "números"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-7-quiz",
+   "date": "2026-12-25",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-25T16:54",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-25T08:24:32+00:00",
+   "source": "bank",
+   "bank_id": "q964",
+   "model": null,
+   "content": {
+    "ref": "Gênesis 29:17",
+    "ref_label": "Gênesis 29:17",
+    "question": "Como eram descritos os olhos de Lia?",
+    "options": [
+     "Azuis",
+     "Brilhantes",
+     "Fracos",
+     "Escuros"
+    ],
+    "answer": 2,
+    "evidence": "Os olhos de Lia eram fracos",
+    "passage": "Os olhos de Lia eram fracos, mas Raquel era bela de porte e atraente.",
+    "difficulty": "facil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nComo eram descritos os olhos de Lia?\n\nA) Azuis\nB) Brilhantes\nC) Fracos\nD) Escuros\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #palavradedeus #conhecimentobiblico #desafio #deus #perguntasbiblicas #teste #gospel #evangelico #cristao",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nComo eram descritos os olhos de Lia?\n\nA) Azuis\nB) Brilhantes\nC) Fracos\nD) Escuros\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #cristao",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #deus #fe #conhecimentobiblico",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #palavradedeus #cristao #jesus",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nComo eram descritos os olhos de Lia?\n\nA) Azuis\nB) Brilhantes\nC) Fracos\nD) Escuros\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Como eram descritos os olhos de Lia? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nComo eram descritos os olhos de Lia?\n\nA) Azuis\nB) Brilhantes\nC) Fracos\nD) Escuros\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #gospel",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "gênesis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.51,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-7-quiz/",
+    "version": 1
+   },
+   "video_s": 8.51,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-6-truefalse",
+   "date": "2026-12-25",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-25T14:50",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-25T08:24:07+00:00",
+   "source": "bank",
+   "bank_id": "q1172",
+   "model": null,
+   "content": {
+    "ref": "Apocalipse 1:20",
+    "ref_label": "Apocalipse 1:20",
+    "question": "Segundo Apocalipse 1, o que são as sete estrelas na mão direita de Jesus?",
+    "shown": "Os sete selos",
+    "is_true": false,
+    "correct": "Os anjos das sete igrejas",
+    "evidence": "As sete estrelas são os anjos das sete igrejas",
+    "passage": "O mistério das sete estrelas que você viu em minha mão direita, e dos sete candelabros de ouro é este: As sete estrelas são os anjos das sete igrejas. Os sete candelabros são sete igrejas.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo Apocalipse 1, o que são as sete estrelas na mão direita de Jesus?\nResposta: Os sete selos\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #gospel #cristao #biblia #evangelico #fe #palavradedeus #desafiobiblico #jesus #conhecimentobiblico #perguntasbiblicas",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo Apocalipse 1, o que são as sete estrelas na mão direita de Jesus?\nResposta: Os sete selos\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #deus #jesus",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #desafiobiblico #gospel #palavradedeus",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #desafiobiblico #biblia #gospel",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nSegundo Apocalipse 1, o que são as sete estrelas na mão direita de Jesus?\nResposta: Os sete selos\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo Apocalipse 1, o que são as sete estrelas na mão direita de Jesus?\nResposta: Os sete selos\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #evangelico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "apocalipse"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.01,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-5-quiz",
+   "date": "2026-12-25",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-25T13:30",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-25T08:23:41+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Josué 12:9",
+    "ref_label": "Josué 12:9",
+    "question": "Qual rei de cidade foi derrotado por Josué conforme listado?",
+    "options": [
+     "Jericó",
+     "Samaria",
+     "Gaza",
+     "Bete‑Shemesh"
+    ],
+    "answer": 0,
+    "evidence": "Jericó",
+    "passage": "o rei de Jericó, um; o rei de Ai, que está ao lado de Betel, um;",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nQual rei de cidade foi derrotado por Josué conforme listado?\n\nA) Jericó\nB) Samaria\nC) Gaza\nD) Bete‑Shemesh\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #palavradedeus #evangelico #cristao #deus #perguntasbiblicas #gospel #fe #biblia #teste #desafio",
+    "facebook": "Desafio bíblico do dia 🤔\n\nQual rei de cidade foi derrotado por Josué conforme listado?\n\nA) Jericó\nB) Samaria\nC) Gaza\nD) Bete‑Shemesh\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #gospel #conhecimentobiblico",
+    "tiktok": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #fe #deus #gospel",
+    "kwai": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #palavradedeus #cristao #perguntasbiblicas",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nQual rei de cidade foi derrotado por Josué conforme listado?\n\nA) Jericó\nB) Samaria\nC) Gaza\nD) Bete‑Shemesh\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual rei de cidade foi derrotado por Josué conforme listado? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nQual rei de cidade foi derrotado por Josué conforme listado?\n\nA) Jericó\nB) Samaria\nC) Gaza\nD) Bete‑Shemesh\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #palavradedeus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "josué"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-5-quiz/",
+    "version": 1
+   },
+   "video_s": 8.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: Groq tentativa 1 descartada: alternativa errada 'Ouro' também aparece no texto (ambígua)",
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-4-quiz",
+   "date": "2026-12-25",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-25T12:03",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-25T08:23:12+00:00",
+   "source": "bank",
+   "bank_id": "q450",
+   "model": null,
+   "content": {
+    "ref": "Isaías 53:7",
+    "ref_label": "Isaías 53:7",
+    "question": "Com que animal o servo sofredor é comparado ao ser levado ao matadouro?",
+    "options": [
+     "Um cabrito",
+     "Uma pomba",
+     "Um touro",
+     "Um cordeiro"
+    ],
+    "answer": 3,
+    "evidence": "Como um cordeiro que é levado ao matadouro",
+    "passage": "Ele foi oprimido, contudo, quando foi afligido, não abriu a boca. Como um cordeiro que é levado ao matadouro, e como uma ovelha que diante de seus tosquiadores fica calada, assim ele não abriu a boca.",
+    "difficulty": "medio",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nCom que animal o servo sofredor é comparado ao ser levado ao matadouro?\n\nA) Um cabrito\nB) Uma pomba\nC) Um touro\nD) Um cordeiro\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #biblia #desafio #gospel #teste #cristao #fe #deus #perguntasbiblicas #evangelico",
+    "facebook": "Desafio bíblico do dia 🤔\n\nCom que animal o servo sofredor é comparado ao ser levado ao matadouro?\n\nA) Um cabrito\nB) Uma pomba\nC) Um touro\nD) Um cordeiro\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #fe #biblia",
+    "tiktok": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #perguntasbiblicas #cristao",
+    "kwai": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #deus #conhecimentobiblico",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nCom que animal o servo sofredor é comparado ao ser levado ao matadouro?\n\nA) Um cabrito\nB) Uma pomba\nC) Um touro\nD) Um cordeiro\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico (nível médio): você acerta essa? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nCom que animal o servo sofredor é comparado ao ser levado ao matadouro?\n\nA) Um cabrito\nB) Uma pomba\nC) Um touro\nD) Um cordeiro\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #conhecimentobiblico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "isaías"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Grandes Coisas",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.55,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-4-quiz/",
+    "version": 1
+   },
+   "video_s": 10.55,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-3-truefalse",
+   "date": "2026-12-25",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-25T10:09",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-25T08:22:42+00:00",
+   "source": "bank",
+   "bank_id": "q375",
+   "model": null,
+   "content": {
+    "ref": "1 Samuel 7:12",
+    "ref_label": "1 Samuel 7:12",
+    "question": "Que nome Samuel deu à pedra que colocou entre Mispá e Sem?",
+    "shown": "Ebenézer",
+    "is_true": true,
+    "correct": "Ebenézer",
+    "evidence": "lhe deu o nome de Ebenézer",
+    "passage": "Então Samuel pegou uma pedra, colocou-a entre Mispá e Sem, e lhe deu o nome de Ebenézer, dizendo: “Até aqui o SENHOR nos ajudou.”",
+    "difficulty": "dificil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQue nome Samuel deu à pedra que colocou entre Mispá e Sem?\nResposta: Ebenézer\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #jesus #fe #cristao #palavradedeus #perguntasbiblicas #conhecimentobiblico #gospel #deus #desafiobiblico #evangelico",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQue nome Samuel deu à pedra que colocou entre Mispá e Sem?\nResposta: Ebenézer\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #cristao",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #biblia #palavradedeus",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #biblia #conhecimentobiblico #cristao",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nQue nome Samuel deu à pedra que colocou entre Mispá e Sem?\nResposta: Ebenézer\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nQue nome Samuel deu à pedra que colocou entre Mispá e Sem?\nResposta: Ebenézer\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #fe",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "1 samuel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.1,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-2-quiz",
+   "date": "2026-12-25",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-25T08:09",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-25T08:22:18+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Apocalipse 14:1",
+    "ref_label": "Apocalipse 14:1",
+    "question": "Quantos selados estavam com o Cordeiro em Sião?",
+    "options": [
+     "Cento e quarenta e quatro mil",
+     "Duzentos mil",
+     "Setenta mil",
+     "Cinquenta mil"
+    ],
+    "answer": 0,
+    "evidence": "Cento e quarenta e quatro mil",
+    "passage": "Olhei, e eis o Cordeiro em pé sobre o monte Sião, e com ele cento e quarenta e quatro mil, que tinham o nome dele e o nome de seu Pai escritos em suas testas.",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos selados estavam com o Cordeiro em Sião?\n\nA) Cento e quarenta e quatro mil\nB) Duzentos mil\nC) Setenta mil\nD) Cinquenta mil\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #palavradedeus #perguntasbiblicas #evangelico #gospel #fe #teste #cristao #jesus #biblia",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos selados estavam com o Cordeiro em Sião?\n\nA) Cento e quarenta e quatro mil\nB) Duzentos mil\nC) Setenta mil\nD) Cinquenta mil\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #cristao",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #desafio #palavradedeus #cristao",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #deus #conhecimentobiblico #jesus",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQuantos selados estavam com o Cordeiro em Sião?\n\nA) Cento e quarenta e quatro mil\nB) Duzentos mil\nC) Setenta mil\nD) Cinquenta mil\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Quantos selados estavam com o Cordeiro em Sião? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQuantos selados estavam com o Cordeiro em Sião?\n\nA) Cento e quarenta e quatro mil\nB) Duzentos mil\nC) Setenta mil\nD) Cinquenta mil\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #deus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "apocalipse"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Algo Novo",
+     "artist": "Kemuel e Lukas Agustinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-2-quiz/",
+    "version": 1
+   },
+   "video_s": 9.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null
+  },
+  {
+   "id": "2026-12-25-1-verse",
+   "date": "2026-12-25",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-25T06:35",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-25T08:21:46+00:00",
+   "source": "bank",
+   "bank_id": "v410",
+   "model": null,
+   "content": {
+    "ref": "Lucas 2:10",
+    "ref_label": "Lucas 2:10",
+    "verse_text": "O anjo lhes disse: Não tenham medo, pois eis que lhes trago uma boa notícia de grande alegria, que será para todo o povo.",
+    "on_screen": "Não tenham medo: uma notícia de grande alegria!",
+    "reflection": "Os pastores eram gente simples, e foram os primeiros a ouvir que o Salvador tinha nascido. A boa notícia de Jesus é para todo o povo, inclusive para você.",
+    "theme": "alegria",
+    "mood": "alegria",
+    "tags": [
+     "alegria",
+     "jesus",
+     "natal",
+     "medo"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de alegria: Lucas 2:10\nFeliz Natal! 🎄 Jesus é o motivo da festa.\n\n“O anjo lhes disse: Não tenham medo, pois eis que lhes trago uma boa notícia de grande alegria, que será para todo o povo.” (Lucas 2:10)\n\nHoje celebramos a mensagem que mudou a história: um anjo anunciou alegria ao mundo. Assim como os pastores simples foram os primeiros a receber essa boa nova, você também é convidado a experimentar a paz que vem de Jesus. Compartilhe essa esperança e deixe-a tocar o coração de quem precisa.\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodealegria #alegria #jesus #natal #medo #versiculododia #versiculo #biblia #oracao #gospel #evangelico #reflexao",
+    "facebook": "Versículo de alegria: Lucas 2:10\nFeliz Natal! 🎄 Jesus é o motivo da festa.\n\n“O anjo lhes disse: Não tenham medo, pois eis que lhes trago uma boa notícia de grande alegria, que será para todo o povo.” (Lucas 2:10)\n\nHoje celebramos a mensagem que mudou a história: um anjo anunciou alegria ao mundo. Assim como os pastores simples foram os primeiros a receber essa boa nova, você também é convidado a experimentar a paz que vem de Jesus. Compartilhe essa esperança e deixe-a tocar o coração de quem precisa.\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculodealegria #alegria #jesus #natal",
+    "tiktok": "Versículo de alegria\nFeliz Natal! 🎄 Jesus é o motivo da festa.\nA boa notícia chegou para todos. Compartilhe a esperança!\n#versiculodealegria #alegria #jesus #natal #medo",
+    "kwai": "Versículo de alegria\nFeliz Natal! 🎄 Jesus é o motivo da festa.\nA boa notícia chegou para todos. Compartilhe a esperança!\n#versiculodealegria #alegria #jesus #natal #medo",
+    "whatsapp": "Feliz Natal! 🎄 Jesus é o motivo da festa.\n\n“O anjo lhes disse: Não tenham medo, pois eis que lhes trago uma boa notícia de grande alegria, que será para todo o povo.” (Lucas 2:10)\n\nHoje celebramos a mensagem que mudou a história: um anjo anunciou alegria ao mundo. Assim como os pastores simples foram os primeiros a receber essa boa nova, você também é convidado a experimentar a paz que vem de Jesus. Compartilhe essa esperança e deixe-a tocar o coração de quem precisa.\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de alegria: Lucas 2:10 🙏 #shorts",
+     "description": "Versículo de alegria: Lucas 2:10\nFeliz Natal! 🎄 Jesus é o motivo da festa.\n\n“O anjo lhes disse: Não tenham medo, pois eis que lhes trago uma boa notícia de grande alegria, que será para todo o povo.” (Lucas 2:10)\n\nHoje celebramos a mensagem que mudou a história: um anjo anunciou alegria ao mundo. Assim como os pastores simples foram os primeiros a receber essa boa nova, você também é convidado a experimentar a paz que vem de Jesus. Compartilhe essa esperança e deixe-a tocar o coração de quem precisa.\n\nInscreva-se no canal e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculodealegria #alegria #jesus",
+     "tags": [
+      "versículo de alegria",
+      "versículos de alegria",
+      "alegria",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "natal",
+      "medo",
+      "lucas"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-alegria-2",
+    "title": "Celebrar",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Oh Quão Lindo Esse Nome É",
+     "artist": "Ana Nóbrega"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 20.66,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-25/2026-12-25-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "verse: data especial (Natal), conteúdo temático"
+   ],
+   "error": null
+  }
+ ]
 }
