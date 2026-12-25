@@ -1,10 +1,59 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-25T10:25:25+00:00",
+ "updated_at": "2026-12-25T11:17:03+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-25-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-25",
+   "time": "08:00",
+   "title": "Quantos selados estavam com o Cordeiro em Sião?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "opening": "relogio",
+   "video_s": 9.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1859302955302931"
+   },
+   "scheduled_at": "2026-12-25T11:09:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-25T11:10:50+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
   "2026-12-25-1-verse": {
    "type": "verse",
    "date": "2026-12-25",
@@ -39,15 +88,15 @@
     "reach": 74,
     "saved": 0,
     "shares": 0,
-    "views": 95,
+    "views": 97,
     "total_interactions": 0,
     "avg_watch_s": 4.7,
     "watch_time_s": 350.1,
     "views_definition": "ig_views",
-    "skip_rate": 51.4
+    "skip_rate": 50
    },
    "youtube": {
-    "views": 63,
+    "views": 64,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -77,7 +126,7 @@
     "youtube": "2026-12-24T21:30:48+00:00"
    },
    "youtube": {
-    "views": 135,
+    "views": 138,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -201,7 +250,7 @@
     }
    },
    "youtube": {
-    "views": 160,
+    "views": 164,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -330,7 +379,7 @@
     }
    },
    "youtube": {
-    "views": 49,
+    "views": 50,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -393,7 +442,7 @@
     }
    },
    "youtube": {
-    "views": 52,
+    "views": 53,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
