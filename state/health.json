@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T13:18:05+00:00",
+ "updated_at": "2026-12-25T15:11:25+00:00",
  "date": "2026-12-25",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-25-4-quiz",
+   "date": "2026-12-25",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-25T12:03",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-25T15:05:54+00:00",
+    "instagram": "2026-12-25T15:06:29+00:00",
+    "facebook": "2026-12-25T15:06:35+00:00",
+    "stories": "2026-12-25T15:07:08+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/EjyGZlz8eT4",
+    "instagram": "https://www.instagram.com/reel/DhYD1S_h9U5/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1140314925706716",
+    "stories": "story 18026304725949805"
+   },
+   "title": "Com que animal o servo sofredor é comparado ao ser levado ao matadouro?"
+  },
   {
    "id": "2026-12-25-3-truefalse",
    "date": "2026-12-25",
