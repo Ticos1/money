@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T20:01:44+00:00",
+ "updated_at": "2026-12-25T21:37:10+00:00",
  "date": "2026-12-25",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-25-8-truefalse",
+   "date": "2026-12-25",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-25T18:28",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-25T21:30:50+00:00",
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-25T21:31:24+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/DborMtWSTzc",
+    "stories": "story 18436664944157553"
+   },
+   "title": "Com quantos anos Arão morreu no monte Hor?"
+  },
   {
    "id": "2026-12-25-7-quiz",
    "date": "2026-12-25",
