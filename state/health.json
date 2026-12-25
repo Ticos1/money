@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:56:39+00:00",
+ "updated_at": "2026-12-25T20:01:44+00:00",
  "date": "2026-12-25",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-25-7-quiz",
+   "date": "2026-12-25",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-25T16:54",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-25T19:55:51+00:00",
+    "stories": "2026-12-25T19:56:24+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/3029167140754309",
+    "stories": "story 18119390465130482"
+   },
+   "title": "Como eram descritos os olhos de Lia?"
+  },
   {
    "id": "2026-12-25-6-truefalse",
    "date": "2026-12-25",
