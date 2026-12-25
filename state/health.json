@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T21:37:10+00:00",
+ "updated_at": "2026-12-25T23:16:10+00:00",
  "date": "2026-12-25",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-25-9-quiz",
+   "date": "2026-12-25",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-25T20:06",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-25T23:10:50+00:00",
+    "instagram": "2026-12-25T23:11:24+00:00",
+    "facebook": null,
+    "stories": "2026-12-25T23:11:56+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/ltvOvXQauBk",
+    "instagram": "https://www.instagram.com/reel/DhY7VHxBnS9/",
+    "stories": "story 18141884459501043"
+   },
+   "title": "Qual cidade foi mencionada como destino dos príncipes cativos?"
+  },
   {
    "id": "2026-12-25-8-truefalse",
    "date": "2026-12-25",
