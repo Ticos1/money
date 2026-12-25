@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-25T16:39:52+00:00",
+ "updated_at": "2026-12-25T17:56:39+00:00",
  "date": "2026-12-25",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-25-6-truefalse",
+   "date": "2026-12-25",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-25T14:50",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-25T17:50:52+00:00",
+    "instagram": "2026-12-25T17:51:26+00:00",
+    "facebook": "2026-12-25T17:51:32+00:00",
+    "stories": "2026-12-25T17:52:06+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/oLi5ZSCXoeM",
+    "instagram": "https://www.instagram.com/reel/DhYWtbCBx1o/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/4783484718538329",
+    "stories": "story 17960753328332371"
+   },
+   "title": "Segundo Apocalipse 1, o que são as sete estrelas na mão direita de Jesus?"
+  },
   {
    "id": "2026-12-25-5-quiz",
    "date": "2026-12-25",
