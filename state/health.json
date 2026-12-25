@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-25T01:21:16+00:00",
- "date": "2026-12-24",
+ "updated_at": "2026-12-25T09:07:02+00:00",
+ "date": "2026-12-25",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 1,
+  "used": 6,
   "max": 20,
   "enabled": true
  },
@@ -16,28 +16,28 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 487,
-   "days_left": 487,
+   "fresh": 486,
+   "days_left": 486,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 433,
+   "fresh": 432,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 590,
+   "fresh": 586,
    "days_left": 73,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 780,
+   "fresh": 778,
    "days_left": 97,
    "warn": false
   },
@@ -49,241 +49,19 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-24-9-quiz",
-   "date": "2026-12-24",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-24T19:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-24T23:00:54+00:00",
-    "instagram": "2026-12-24T23:01:28+00:00",
-    "facebook": null,
-    "stories": "2026-12-24T23:02:00+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/efX8qMy9VSc",
-    "instagram": "https://www.instagram.com/reel/DhWVZXOqFXD/",
-    "stories": "story 18132665483512269"
-   },
-   "title": "Quem lavou as mãos diante da multidão no julgamento de Jesus?"
-  },
-  {
-   "id": "2026-12-24-8-truefalse",
-   "date": "2026-12-24",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-24T18:28",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-24T21:30:48+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-24T21:31:52+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/quyblL22aCE",
-    "stories": "story 18101543504146913"
-   },
-   "title": "Pela fé, quem ofereceu a Deus um sacrifício mais excelente do que Caim?"
-  },
-  {
-   "id": "2026-12-24-7-quiz",
-   "date": "2026-12-24",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-24T16:56",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-24T20:00:56+00:00",
-    "stories": "2026-12-24T20:01:29+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/27764441226587361",
-    "stories": "story 18114147302251251"
-   },
-   "title": "Complete a frase de Josué: “Eu e a minha casa ___ ao SENHOR.”"
-  },
-  {
-   "id": "2026-12-24-6-truefalse",
-   "date": "2026-12-24",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-24T14:50",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-24T17:50:47+00:00",
-    "instagram": "2026-12-24T17:51:21+00:00",
-    "facebook": "2026-12-24T17:51:26+00:00",
-    "stories": "2026-12-24T17:52:00+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/ye_gJ8_4SqE",
-    "instagram": "https://www.instagram.com/reel/DhVx6ABhMz9/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1956974578604998",
-    "stories": "story 18115646981243539"
-   },
-   "title": "Para qual cidade Filipe desceu para anunciar o Cristo?"
-  },
-  {
-   "id": "2026-12-24-5-quiz",
-   "date": "2026-12-24",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-24T13:20",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-24T16:20:55+00:00",
-    "stories": "2026-12-24T16:21:37+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1113705575058710",
-    "stories": "story 18186333232427040"
-   },
-   "title": "Quais presentes os magos ofereceram a Jesus?"
-  },
-  {
-   "id": "2026-12-24-4-quiz",
-   "date": "2026-12-24",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-24T11:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-24T15:01:01+00:00",
-    "instagram": "2026-12-24T15:02:35+00:00",
-    "facebook": "2026-12-24T15:02:39+00:00",
-    "stories": "2026-12-24T15:03:11+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/2TZyuSBwWFQ",
-    "instagram": "https://www.instagram.com/reel/DhVelc4yEJI/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1184938063915965",
-    "stories": "story 18123953224995303"
-   },
-   "title": "Qual destes é um nome do Messias anunciado em Isaías 9:6?"
-  },
-  {
-   "id": "2026-12-24-3-truefalse",
-   "date": "2026-12-24",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-24T10:05",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-24T13:06:00+00:00",
-    "instagram": null,
-    "facebook": "2026-12-24T13:06:05+00:00",
-    "stories": "2026-12-24T13:06:47+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/LB-aEPoYc1E",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2107535780180287",
-    "stories": "story 18125584726997394"
-   },
-   "title": "Por quanto tempo o dragão foi amarrado?"
-  },
-  {
-   "id": "2026-12-24-2-quiz",
-   "date": "2026-12-24",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-24T08:04",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-24T11:05:53+00:00",
-    "stories": "2026-12-24T11:06:49+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1760113669171110",
-    "stories": "story 18165150193514566"
-   },
-   "title": "O que significa Emanuel, segundo Mateus 1:23?"
-  },
-  {
-   "id": "2026-12-24-1-verse",
-   "date": "2026-12-24",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-24T06:36",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-24T09:41:35+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18156639115537608"
-   },
-   "title": "Lucas 2:11"
-  }
- ],
+ "today_done": [],
  "specials": {
-  "2026-12-24": {
-   "key": "natal",
-   "name": "Natal",
-   "hook": "Feliz Natal! 🎄 Jesus é o motivo da festa."
-  },
   "2026-12-25": {
    "key": "natal",
    "name": "Natal",
    "hook": "Feliz Natal! 🎄 Jesus é o motivo da festa."
   },
   "2026-12-31": {
+   "key": "anonovo",
+   "name": "Ano Novo",
+   "hook": "Feliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus."
+  },
+  "2027-01-01": {
    "key": "anonovo",
    "name": "Ano Novo",
    "hook": "Feliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus."
