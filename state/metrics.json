@@ -1,24 +1,24 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-25T11:17:03+00:00",
+ "updated_at": "2026-12-25T13:18:01+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-25-2-quiz": {
-   "type": "quiz",
+  "2026-12-25-3-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-25",
-   "time": "08:00",
-   "title": "Quantos selados estavam com o Cordeiro em Sião?",
-   "hook": "Você conhece mesmo a Bíblia? Prove!",
-   "opening": "relogio",
-   "video_s": 9.6,
+   "time": "10:00",
+   "title": "Que nome Samuel deu à pedra que colocou entre Mispá e Sem?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1859302955302931"
+    "youtube": "https://youtube.com/shorts/cErK_IEstss",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1196256392839146"
    },
-   "scheduled_at": "2026-12-25T11:09:00+00:00",
+   "scheduled_at": "2026-12-25T13:09:00+00:00",
    "published_at": {
-    "facebook": "2026-12-25T11:10:50+00:00"
+    "facebook": "2026-12-25T13:10:55+00:00",
+    "youtube": "2026-12-25T13:10:52+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +37,68 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-25-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-25",
+   "time": "08:00",
+   "title": "Quantos selados estavam com o Cordeiro em Sião?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "opening": "relogio",
+   "video_s": 9.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1859302955302931"
+   },
+   "scheduled_at": "2026-12-25T11:09:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-25T11:10:50+00:00"
+   },
+   "facebook": {
+    "likes": 3,
+    "comments": 0,
+    "views": 227,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 2.9,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 540.2,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 2919,
+     "post_video_view_time": 540167,
+     "blue_reels_play_count": 186,
+     "fb_reels_total_plays": 227,
+     "fb_reels_replay_count": 41,
      "post_video_followers": 0
     },
     "shares": null,
@@ -85,18 +147,18 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 74,
+    "reach": 80,
     "saved": 0,
     "shares": 0,
-    "views": 97,
+    "views": 107,
     "total_interactions": 0,
     "avg_watch_s": 4.7,
-    "watch_time_s": 350.1,
+    "watch_time_s": 377.5,
     "views_definition": "ig_views",
-    "skip_rate": 50
+    "skip_rate": 48.8
    },
    "youtube": {
-    "views": 64,
+    "views": 68,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -126,7 +188,7 @@
     "youtube": "2026-12-24T21:30:48+00:00"
    },
    "youtube": {
-    "views": 138,
+    "views": 141,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -159,19 +221,19 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 288,
+    "views": 289,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.7,
+    "avg_watch_s": 3.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 869.5,
+    "watch_time_s": 870.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3653,
-     "post_video_view_time": 869456,
-     "blue_reels_play_count": 238,
-     "fb_reels_total_plays": 288,
+     "post_video_avg_time_watched": 3641,
+     "post_video_view_time": 870338,
+     "blue_reels_play_count": 239,
+     "fb_reels_total_plays": 289,
      "fb_reels_replay_count": 50,
      "post_video_followers": 0
     },
@@ -222,7 +284,7 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 3,
+    "views": 4,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -233,8 +295,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 3572,
      "post_video_view_time": 10717,
-     "blue_reels_play_count": 3,
-     "fb_reels_total_plays": 3,
+     "blue_reels_play_count": 4,
+     "fb_reels_total_plays": 4,
      "fb_reels_replay_count": 0,
      "post_video_followers": 0
     },
@@ -250,7 +312,7 @@
     }
    },
    "youtube": {
-    "views": 164,
+    "views": 168,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -351,19 +413,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 251,
+    "views": 252,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 882.7,
+    "watch_time_s": 883.7,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4413,
-     "post_video_view_time": 882740,
-     "blue_reels_play_count": 200,
-     "fb_reels_total_plays": 251,
+     "post_video_avg_time_watched": 4396,
+     "post_video_view_time": 883728,
+     "blue_reels_play_count": 201,
+     "fb_reels_total_plays": 252,
      "fb_reels_replay_count": 51,
      "post_video_followers": 0
     },
@@ -379,7 +441,7 @@
     }
    },
    "youtube": {
-    "views": 50,
+    "views": 53,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -442,7 +504,7 @@
     }
    },
    "youtube": {
-    "views": 53,
+    "views": 56,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -549,7 +611,7 @@
     "skip_rate": 52.5
    },
    "youtube": {
-    "views": 86,
+    "views": 87,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -5937,7 +5999,7 @@
     }
    },
    "youtube": {
-    "views": 294,
+    "views": 295,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
