@@ -1,24 +1,41 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-26T13:17:55+00:00",
+ "updated_at": "2026-12-26T15:11:05+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-26-3-truefalse": {
-   "type": "truefalse",
+  "2026-12-26-4-quiz": {
+   "type": "quiz",
    "date": "2026-12-26",
-   "time": "10:00",
-   "title": "Quantas almas da casa de Jacó foram para o Egito?",
-   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "time": "12:00",
+   "title": "Por quanto tempo os jovens seriam nutridos antes de se apresentarem ao rei?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "opening": "relogio",
+   "video_s": 9.6,
    "links": {
-    "youtube": "https://youtube.com/shorts/UxjRNPy3Ie4",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1219997853717584"
+    "youtube": "https://youtube.com/shorts/J__YcoBo8H4",
+    "instagram": "https://www.instagram.com/reel/DhaoDaeBfvq/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1046665935158893"
    },
-   "scheduled_at": "2026-12-26T13:08:00+00:00",
+   "scheduled_at": "2026-12-26T15:00:00+00:00",
    "published_at": {
-    "facebook": "2026-12-26T13:10:57+00:00",
-    "youtube": "2026-12-26T13:10:51+00:00"
+    "instagram": "2026-12-26T15:01:21+00:00",
+    "facebook": "2026-12-26T15:01:25+00:00",
+    "youtube": "2026-12-26T15:00:52+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views",
+    "skip_rate": 0
    },
    "facebook": {
     "likes": 0,
@@ -63,6 +80,69 @@
     }
    },
    "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-26-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-26",
+   "time": "10:00",
+   "title": "Quantas almas da casa de Jacó foram para o Egito?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "youtube": "https://youtube.com/shorts/UxjRNPy3Ie4",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1219997853717584"
+   },
+   "scheduled_at": "2026-12-26T13:08:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-26T13:10:57+00:00",
+    "youtube": "2026-12-26T13:10:51+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 2,
+    "views": 276,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.2,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 910.1,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4193,
+     "post_video_view_time": 910073,
+     "blue_reels_play_count": 217,
+     "fb_reels_total_plays": 276,
+     "fb_reels_replay_count": 59,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 36,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
     "facebook": "available",
     "youtube": "available"
    }
@@ -85,20 +165,20 @@
    "facebook": {
     "likes": 0,
     "comments": 2,
-    "views": 312,
+    "views": 372,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 6.3,
+    "avg_watch_s": 7.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1401.4,
+    "watch_time_s": 1871.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6256,
-     "post_video_view_time": 1401370,
-     "blue_reels_play_count": 228,
-     "fb_reels_total_plays": 312,
-     "fb_reels_replay_count": 84,
+     "post_video_avg_time_watched": 7011,
+     "post_video_view_time": 1871939,
+     "blue_reels_play_count": 271,
+     "fb_reels_total_plays": 372,
+     "fb_reels_replay_count": 101,
      "post_video_followers": 0
     },
     "shares": null,
@@ -221,19 +301,19 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 277,
+    "views": 282,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.2,
+    "avg_watch_s": 4.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 920.0,
+    "watch_time_s": 932.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4163,
-     "post_video_view_time": 920035,
-     "blue_reels_play_count": 221,
-     "fb_reels_total_plays": 277,
+     "post_video_avg_time_watched": 4124,
+     "post_video_view_time": 932210,
+     "blue_reels_play_count": 226,
+     "fb_reels_total_plays": 282,
      "fb_reels_replay_count": 56,
      "post_video_followers": 0
     },
@@ -284,19 +364,19 @@
    "facebook": {
     "likes": 6,
     "comments": 1,
-    "views": 491,
+    "views": 493,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 2114.7,
+    "watch_time_s": 2118.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5857,
-     "post_video_view_time": 2114674,
-     "blue_reels_play_count": 361,
-     "fb_reels_total_plays": 491,
+     "post_video_avg_time_watched": 5851,
+     "post_video_view_time": 2118334,
+     "blue_reels_play_count": 363,
+     "fb_reels_total_plays": 493,
      "fb_reels_replay_count": 130,
      "post_video_followers": 0
     },
@@ -441,7 +521,7 @@
     }
    },
    "youtube": {
-    "views": 134,
+    "views": 132,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -504,7 +584,7 @@
     }
    },
    "youtube": {
-    "views": 87,
+    "views": 84,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -611,7 +691,7 @@
     "skip_rate": 53.1
    },
    "youtube": {
-    "views": 117,
+    "views": 116,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -641,7 +721,7 @@
     "youtube": "2026-12-24T21:30:48+00:00"
    },
    "youtube": {
-    "views": 219,
+    "views": 218,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -894,7 +974,7 @@
     }
    },
    "youtube": {
-    "views": 65,
+    "views": 62,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -1380,21 +1460,21 @@
     "youtube": "2026-12-23T12:55:54+00:00"
    },
    "facebook": {
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
-    "views": 546,
+    "views": 548,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 6.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 2634.5,
+    "watch_time_s": 2642.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6914,
-     "post_video_view_time": 2634482,
-     "blue_reels_play_count": 381,
-     "fb_reels_total_plays": 546,
+     "post_video_avg_time_watched": 6899,
+     "post_video_view_time": 2642580,
+     "blue_reels_play_count": 383,
+     "fb_reels_total_plays": 548,
      "fb_reels_replay_count": 165,
      "post_video_followers": 0
     },
@@ -1444,19 +1524,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 237,
+    "views": 238,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.3,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 821.2,
+    "watch_time_s": 822.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4322,
-     "post_video_view_time": 821225,
-     "blue_reels_play_count": 190,
-     "fb_reels_total_plays": 237,
+     "post_video_avg_time_watched": 4306,
+     "post_video_view_time": 822615,
+     "blue_reels_play_count": 191,
+     "fb_reels_total_plays": 238,
      "fb_reels_replay_count": 47,
      "post_video_followers": 0
     },
@@ -6452,7 +6532,7 @@
     }
    },
    "youtube": {
-    "views": 295,
+    "views": 297,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
