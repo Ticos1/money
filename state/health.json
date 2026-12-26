@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-26T13:17:58+00:00",
+ "updated_at": "2026-12-26T15:11:09+00:00",
  "date": "2026-12-26",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-26-4-quiz",
+   "date": "2026-12-26",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-26T12:00",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-26T15:00:52+00:00",
+    "instagram": "2026-12-26T15:01:21+00:00",
+    "facebook": "2026-12-26T15:01:25+00:00",
+    "stories": "2026-12-26T15:02:40+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/J__YcoBo8H4",
+    "instagram": "https://www.instagram.com/reel/DhaoDaeBfvq/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1046665935158893",
+    "stories": "story 17889812496626862"
+   },
+   "title": "Por quanto tempo os jovens seriam nutridos antes de se apresentarem ao rei?"
+  },
   {
    "id": "2026-12-26-3-truefalse",
    "date": "2026-12-26",
