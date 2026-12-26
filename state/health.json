@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:47:56+00:00",
+ "updated_at": "2026-12-26T23:03:02+00:00",
  "date": "2026-12-26",
  "paused": false,
  "problems": [],
@@ -72,6 +72,33 @@
     "youtube": "https://youtu.be/a3lj1tIY3BU"
    },
    "title": "QUIZ BÍBLICO: 39 perguntas (só 1% acerta todas!) | 10 min"
+  },
+  {
+   "id": "2026-12-26-9-quiz",
+   "date": "2026-12-26",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-26T19:54",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": "2026-12-26T22:56:18+00:00",
+    "facebook": null,
+    "stories": "2026-12-26T22:57:00+00:00",
+    "whatsapp": null
+   },
+   "publish_skipped": {
+    "youtube": "pulado: limite de 5 vídeos por dia no YouTube (cota da API)"
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "instagram": "https://www.instagram.com/reel/DhbeZJ-ySYF/",
+    "stories": "story 18125760053054779"
+   },
+   "title": "Qual nome do patriarca mencionado como exemplo de duas alianças?"
   },
   {
    "id": "2026-12-26-8-truefalse",
