@@ -1,10 +1,59 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-26T09:56:49+00:00",
+ "updated_at": "2026-12-26T11:07:40+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-26-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-26",
+   "time": "08:00",
+   "title": "Quem foi feito um pouco menor que os anjos e coroado de glória e honra?",
+   "hook": "Desafio bíblico do dia",
+   "opening": "classica",
+   "video_s": 9.83,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1753369882869087"
+   },
+   "scheduled_at": "2026-12-26T10:58:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-26T11:00:57+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 1,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 1,
+     "fb_reels_total_plays": 1,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
   "2026-12-26-1-verse": {
    "type": "verse",
    "date": "2026-12-26",
@@ -110,20 +159,20 @@
    "facebook": {
     "likes": 3,
     "comments": 0,
-    "views": 264,
+    "views": 269,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.1,
+    "avg_watch_s": 4.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 864.2,
+    "watch_time_s": 897.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4095,
-     "post_video_view_time": 864169,
-     "blue_reels_play_count": 211,
-     "fb_reels_total_plays": 264,
-     "fb_reels_replay_count": 53,
+     "post_video_avg_time_watched": 4211,
+     "post_video_view_time": 897141,
+     "blue_reels_play_count": 214,
+     "fb_reels_total_plays": 269,
+     "fb_reels_replay_count": 55,
      "post_video_followers": 0
     },
     "shares": null,
@@ -171,22 +220,22 @@
     "views_definition": "ig_views"
    },
    "facebook": {
-    "likes": 5,
+    "likes": 6,
     "comments": 1,
-    "views": 458,
+    "views": 478,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.5,
+    "avg_watch_s": 5.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1857.8,
+    "watch_time_s": 2006.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5512,
-     "post_video_view_time": 1857794,
-     "blue_reels_play_count": 339,
-     "fb_reels_total_plays": 458,
-     "fb_reels_replay_count": 119,
+     "post_video_avg_time_watched": 5797,
+     "post_video_view_time": 2006100,
+     "blue_reels_play_count": 349,
+     "fb_reels_total_plays": 478,
+     "fb_reels_replay_count": 129,
      "post_video_followers": 0
     },
     "shares": null,
@@ -201,7 +250,7 @@
     }
    },
    "youtube": {
-    "views": 71,
+    "views": 72,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -393,7 +442,7 @@
     }
    },
    "youtube": {
-    "views": 84,
+    "views": 85,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -530,7 +579,7 @@
     "youtube": "2026-12-24T21:30:48+00:00"
    },
    "youtube": {
-    "views": 217,
+    "views": 218,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
