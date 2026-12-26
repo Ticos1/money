@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-26T09:37:06+00:00",
+ "updated_at": "2026-12-26T09:56:49+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -36,15 +36,15 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 101,
+    "reach": 102,
     "saved": 0,
     "shares": 0,
     "views": 132,
     "total_interactions": 0,
-    "avg_watch_s": 4.1,
-    "watch_time_s": 423.2,
+    "avg_watch_s": 4.0,
+    "watch_time_s": 424.7,
     "views_definition": "ig_views",
-    "skip_rate": 61.9
+    "skip_rate": 62.9
    },
    "youtube": {
     "views": 163,
@@ -116,11 +116,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 861.4,
+    "watch_time_s": 864.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4121,
-     "post_video_view_time": 861351,
+     "post_video_avg_time_watched": 4095,
+     "post_video_view_time": 864169,
      "blue_reels_play_count": 211,
      "fb_reels_total_plays": 264,
      "fb_reels_replay_count": 53,
@@ -173,19 +173,19 @@
    "facebook": {
     "likes": 5,
     "comments": 1,
-    "views": 456,
+    "views": 458,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1824.1,
+    "watch_time_s": 1857.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5461,
-     "post_video_view_time": 1824120,
-     "blue_reels_play_count": 337,
-     "fb_reels_total_plays": 456,
+     "post_video_avg_time_watched": 5512,
+     "post_video_view_time": 1857794,
+     "blue_reels_play_count": 339,
+     "fb_reels_total_plays": 458,
      "fb_reels_replay_count": 119,
      "post_video_followers": 0
     },
@@ -530,7 +530,7 @@
     "youtube": "2026-12-24T21:30:48+00:00"
    },
    "youtube": {
-    "views": 215,
+    "views": 217,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
