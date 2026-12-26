@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-26T01:10:31+00:00",
- "date": "2026-12-25",
+ "updated_at": "2026-12-26T09:03:45+00:00",
+ "date": "2026-12-26",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 6,
+  "used": 3,
   "max": 20,
   "enabled": true
  },
@@ -16,8 +16,8 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 486,
-   "days_left": 486,
+   "fresh": 485,
+   "days_left": 485,
    "warn": false
   },
   {
@@ -30,15 +30,15 @@
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 586,
-   "days_left": 73,
+   "fresh": 577,
+   "days_left": 72,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 778,
-   "days_left": 97,
+   "fresh": 770,
+   "days_left": 96,
    "warn": false
   },
   {
@@ -49,235 +49,8 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-25-9-quiz",
-   "date": "2026-12-25",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-25T20:06",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-25T23:10:50+00:00",
-    "instagram": "2026-12-25T23:11:24+00:00",
-    "facebook": null,
-    "stories": "2026-12-25T23:11:56+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/ltvOvXQauBk",
-    "instagram": "https://www.instagram.com/reel/DhY7VHxBnS9/",
-    "stories": "story 18141884459501043"
-   },
-   "title": "Qual cidade foi mencionada como destino dos príncipes cativos?"
-  },
-  {
-   "id": "2026-12-25-8-truefalse",
-   "date": "2026-12-25",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-25T18:28",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-25T21:30:50+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-25T21:31:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/DborMtWSTzc",
-    "stories": "story 18436664944157553"
-   },
-   "title": "Com quantos anos Arão morreu no monte Hor?"
-  },
-  {
-   "id": "2026-12-25-7-quiz",
-   "date": "2026-12-25",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-25T16:54",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-25T19:55:51+00:00",
-    "stories": "2026-12-25T19:56:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/3029167140754309",
-    "stories": "story 18119390465130482"
-   },
-   "title": "Como eram descritos os olhos de Lia?"
-  },
-  {
-   "id": "2026-12-25-6-truefalse",
-   "date": "2026-12-25",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-25T14:50",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-25T17:50:52+00:00",
-    "instagram": "2026-12-25T17:51:26+00:00",
-    "facebook": "2026-12-25T17:51:32+00:00",
-    "stories": "2026-12-25T17:52:06+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/oLi5ZSCXoeM",
-    "instagram": "https://www.instagram.com/reel/DhYWtbCBx1o/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/4783484718538329",
-    "stories": "story 17960753328332371"
-   },
-   "title": "Segundo Apocalipse 1, o que são as sete estrelas na mão direita de Jesus?"
-  },
-  {
-   "id": "2026-12-25-5-quiz",
-   "date": "2026-12-25",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-25T13:30",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-25T16:30:53+00:00",
-    "stories": "2026-12-25T16:32:00+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1187112787009402",
-    "stories": "story 18140315404733847"
-   },
-   "title": "Qual rei de cidade foi derrotado por Josué conforme listado?"
-  },
-  {
-   "id": "2026-12-25-4-quiz",
-   "date": "2026-12-25",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-25T12:03",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-25T15:05:54+00:00",
-    "instagram": "2026-12-25T15:06:29+00:00",
-    "facebook": "2026-12-25T15:06:35+00:00",
-    "stories": "2026-12-25T15:07:08+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/EjyGZlz8eT4",
-    "instagram": "https://www.instagram.com/reel/DhYD1S_h9U5/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1140314925706716",
-    "stories": "story 18026304725949805"
-   },
-   "title": "Com que animal o servo sofredor é comparado ao ser levado ao matadouro?"
-  },
-  {
-   "id": "2026-12-25-3-truefalse",
-   "date": "2026-12-25",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-25T10:09",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-25T13:10:52+00:00",
-    "instagram": null,
-    "facebook": "2026-12-25T13:10:55+00:00",
-    "stories": "2026-12-25T13:11:53+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/cErK_IEstss",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1196256392839146",
-    "stories": "story 18147158995620025"
-   },
-   "title": "Que nome Samuel deu à pedra que colocou entre Mispá e Sem?"
-  },
-  {
-   "id": "2026-12-25-2-quiz",
-   "date": "2026-12-25",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-25T08:09",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-25T11:10:50+00:00",
-    "stories": "2026-12-25T11:11:46+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1859302955302931",
-    "stories": "story 18200150413400342"
-   },
-   "title": "Quantos selados estavam com o Cordeiro em Sião?"
-  },
-  {
-   "id": "2026-12-25-1-verse",
-   "date": "2026-12-25",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-25T06:35",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-25T09:36:20+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18024655817739561"
-   },
-   "title": "Lucas 2:10"
-  }
- ],
+ "today_done": [],
  "specials": {
-  "2026-12-25": {
-   "key": "natal",
-   "name": "Natal",
-   "hook": "Feliz Natal! 🎄 Jesus é o motivo da festa."
-  },
   "2026-12-31": {
    "key": "anonovo",
    "name": "Ano Novo",
