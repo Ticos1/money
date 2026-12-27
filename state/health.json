@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T21:40:43+00:00",
+ "updated_at": "2026-12-27T23:06:01+00:00",
  "date": "2026-12-27",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 4,
+  "used": 5,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-27-9-quiz",
+   "date": "2026-12-27",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-27T19:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-27T23:00:52+00:00",
+    "instagram": "2026-12-27T23:01:28+00:00",
+    "facebook": null,
+    "stories": "2026-12-27T23:02:05+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/Ifep_rUuftU",
+    "instagram": "https://www.instagram.com/reel/DheDxrEPW6J/",
+    "stories": "story 18121421750031256"
+   },
+   "title": "Quantos outros foram crucificados junto com Jesus?"
+  },
   {
    "id": "2026-12-27-8-truefalse",
    "date": "2026-12-27",
