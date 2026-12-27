@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T11:01:21+00:00",
+ "updated_at": "2026-12-27T13:03:12+00:00",
  "date": "2026-12-27",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-27-3-truefalse",
+   "date": "2026-12-27",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-27T09:54",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-27T12:55:52+00:00",
+    "instagram": null,
+    "facebook": "2026-12-27T12:55:56+00:00",
+    "stories": "2026-12-27T12:56:38+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/6RPhiVzUdnA",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2753722911729248",
+    "stories": "story 18201650878361191"
+   },
+   "title": "As mulheres cantavam: “Saul matou os seus milhares, e Davi...”"
+  },
   {
    "id": "2026-12-27-2-quiz",
    "date": "2026-12-27",
