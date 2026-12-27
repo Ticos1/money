@@ -1,6 +1,103 @@
 {
  "posts": [
   {
+   "id": "2026-12-27-2-quiz",
+   "date": "2026-12-27",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-27T07:55",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-27T08:21:49+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Deuteronômio 16:13",
+    "ref_label": "Deuteronômio 16:13",
+    "question": "Qual festa de sete dias é celebrada após recolher os produtos da eira?",
+    "options": [
+     "Festa dos Tabernáculos",
+     "Festa das Colheitas",
+     "Festa das Luzes",
+     "Festa da Arca"
+    ],
+    "answer": 0,
+    "evidence": "Festa dos Tabernáculos",
+    "passage": "Você celebrará a Festa dos Tabernáculos durante sete dias, depois de ter recolhido os produtos da sua eira e do seu lagar.",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nQual festa de sete dias é celebrada após recolher os produtos da eira?\n\nA) Festa dos Tabernáculos\nB) Festa das Colheitas\nC) Festa das Luzes\nD) Festa da Arca\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #jesus #deus #conhecimentobiblico #gospel #teste #biblia #palavradedeus #evangelico #fe",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nQual festa de sete dias é celebrada após recolher os produtos da eira?\n\nA) Festa dos Tabernáculos\nB) Festa das Colheitas\nC) Festa das Luzes\nD) Festa da Arca\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #gospel",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #desafio #deus",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #evangelico #biblia #teste",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nQual festa de sete dias é celebrada após recolher os produtos da eira?\n\nA) Festa dos Tabernáculos\nB) Festa das Colheitas\nC) Festa das Luzes\nD) Festa da Arca\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual festa de sete dias é celebrada após recolher os produtos da eira? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nQual festa de sete dias é celebrada após recolher os produtos da eira?\n\nA) Festa dos Tabernáculos\nB) Festa das Colheitas\nC) Festa das Luzes\nD) Festa da Arca\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #biblia",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "deuteronômio"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "video_s": 9.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-27T10:55:52+00:00",
+    "stories": "2026-12-27T10:56:35+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: Groq tentativa 1 descartada: a pergunta depende do texto bíblico aberto",
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2239494239969914",
+    "stories": "story 18105816395396792"
+   }
+  },
+  {
    "id": "2026-12-27-1-verse",
    "date": "2026-12-27",
    "slot": 1,
