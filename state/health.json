@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-27T13:03:12+00:00",
+ "updated_at": "2026-12-27T15:04:31+00:00",
  "date": "2026-12-27",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-27-4-quiz",
+   "date": "2026-12-27",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-27T11:55",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-27T14:55:50+00:00",
+    "instagram": "2026-12-27T14:57:22+00:00",
+    "facebook": "2026-12-27T14:57:26+00:00",
+    "stories": "2026-12-27T14:57:58+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/9EgqD90rcmQ",
+    "instagram": "https://www.instagram.com/reel/DhdMYZehNNq/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1957937351855261",
+    "stories": "story 17996159127094117"
+   },
+   "title": "Em Cantares 2, o amado é como uma gazela ou como o quê?"
+  },
   {
    "id": "2026-12-27-3-truefalse",
    "date": "2026-12-27",
