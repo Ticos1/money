@@ -1,24 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-27T16:41:13+00:00",
+ "updated_at": "2026-12-27T18:02:30+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-27-5-quiz": {
-   "type": "quiz",
+  "2026-12-27-6-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-27",
-   "time": "13:30",
-   "title": "Quando as misericórdias do SENHOR se renovam?",
-   "hook": "Pergunta bíblica que poucos acertam",
-   "opening": "relogio",
-   "video_s": 8.6,
+   "time": "15:00",
+   "title": "'Morte, onde está o seu...?'",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1774614564232750"
+    "youtube": "https://youtube.com/shorts/mBed7mLA_NQ",
+    "instagram": "https://www.instagram.com/reel/Dhdg3haOCV3/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1539215455053943"
    },
-   "scheduled_at": "2026-12-27T16:33:00+00:00",
+   "scheduled_at": "2026-12-27T17:54:00+00:00",
    "published_at": {
-    "facebook": "2026-12-27T16:35:51+00:00"
+    "instagram": "2026-12-27T17:56:18+00:00",
+    "facebook": "2026-12-27T17:56:24+00:00",
+    "youtube": "2026-12-27T17:55:50+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +51,69 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-27-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-27",
+   "time": "13:30",
+   "title": "Quando as misericórdias do SENHOR se renovam?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "opening": "relogio",
+   "video_s": 8.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1774614564232750"
+   },
+   "scheduled_at": "2026-12-27T16:33:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-27T16:35:51+00:00"
+   },
+   "facebook": {
+    "likes": 3,
+    "comments": 0,
+    "views": 249,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 2.4,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 533.3,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 2370,
+     "post_video_view_time": 533298,
+     "blue_reels_play_count": 225,
+     "fb_reels_total_plays": 249,
+     "fb_reels_replay_count": 24,
      "post_video_followers": 0
     },
     "shares": null,
@@ -76,33 +153,33 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 32,
+    "reach": 67,
     "saved": 0,
     "shares": 0,
-    "views": 61,
+    "views": 94,
     "total_interactions": 0,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 162.6,
+    "avg_watch_s": 5.4,
+    "watch_time_s": 354.2,
     "views_definition": "ig_views",
-    "skip_rate": 42.6
+    "skip_rate": 58.9
    },
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 198,
+    "views": 256,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 4.0,
+    "avg_watch_s": 4.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 606.7,
+    "watch_time_s": 865.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3965,
-     "post_video_view_time": 606745,
-     "blue_reels_play_count": 169,
-     "fb_reels_total_plays": 198,
-     "fb_reels_replay_count": 29,
+     "post_video_avg_time_watched": 4080,
+     "post_video_view_time": 864971,
+     "blue_reels_play_count": 216,
+     "fb_reels_total_plays": 256,
+     "fb_reels_replay_count": 40,
      "post_video_followers": 0
     },
     "shares": null,
@@ -117,7 +194,7 @@
     }
    },
    "youtube": {
-    "views": 14,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -152,19 +229,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 274,
+    "views": 278,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.6,
+    "avg_watch_s": 3.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 783.4,
+    "watch_time_s": 824.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3593,
-     "post_video_view_time": 783425,
-     "blue_reels_play_count": 221,
-     "fb_reels_total_plays": 274,
+     "post_video_avg_time_watched": 3663,
+     "post_video_view_time": 824329,
+     "blue_reels_play_count": 225,
+     "fb_reels_total_plays": 278,
      "fb_reels_replay_count": 53,
      "post_video_followers": 0
     },
@@ -214,19 +291,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 238,
+    "views": 239,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.2,
+    "avg_watch_s": 3.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 607.2,
+    "watch_time_s": 609.4,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3162,
-     "post_video_view_time": 607162,
-     "blue_reels_play_count": 193,
-     "fb_reels_total_plays": 238,
+     "post_video_avg_time_watched": 3141,
+     "post_video_view_time": 609362,
+     "blue_reels_play_count": 194,
+     "fb_reels_total_plays": 239,
      "fb_reels_replay_count": 45,
      "post_video_followers": 0
     },
@@ -331,7 +408,7 @@
     "youtube": "2026-12-26T21:40:44+00:00"
    },
    "youtube": {
-    "views": 346,
+    "views": 350,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -427,20 +504,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 335,
+    "views": 338,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.5,
+    "avg_watch_s": 3.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 949.9,
+    "watch_time_s": 971.6,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3505,
-     "post_video_view_time": 949925,
-     "blue_reels_play_count": 271,
-     "fb_reels_total_plays": 335,
-     "fb_reels_replay_count": 64,
+     "post_video_avg_time_watched": 3571,
+     "post_video_view_time": 971570,
+     "blue_reels_play_count": 272,
+     "fb_reels_total_plays": 338,
+     "fb_reels_replay_count": 66,
      "post_video_followers": 0
     },
     "shares": null,
@@ -456,7 +533,7 @@
    },
    "youtube": {
     "views": 129,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
     "avg_watch_s": null,
@@ -619,19 +696,19 @@
    "facebook": {
     "likes": 3,
     "comments": 2,
-    "views": 336,
+    "views": 337,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1186.8,
+    "watch_time_s": 1189.7,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4599,
-     "post_video_view_time": 1186798,
-     "blue_reels_play_count": 258,
-     "fb_reels_total_plays": 336,
+     "post_video_avg_time_watched": 4593,
+     "post_video_view_time": 1189740,
+     "blue_reels_play_count": 259,
+     "fb_reels_total_plays": 337,
      "fb_reels_replay_count": 78,
      "post_video_followers": 0
     },
@@ -681,7 +758,7 @@
    "facebook": {
     "likes": 13,
     "comments": 2,
-    "views": 1461,
+    "views": 1462,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -692,8 +769,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 7948,
      "post_video_view_time": 7964497,
-     "blue_reels_play_count": 1002,
-     "fb_reels_total_plays": 1461,
+     "blue_reels_play_count": 1003,
+     "fb_reels_total_plays": 1462,
      "fb_reels_replay_count": 459,
      "post_video_followers": 2
     },
