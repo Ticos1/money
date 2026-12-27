@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-27T13:03:08+00:00",
+ "updated_at": "2026-12-27T13:09:18+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -23,7 +23,7 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 1,
+    "views": 4,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -34,8 +34,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 0,
      "post_video_view_time": 0,
-     "blue_reels_play_count": 1,
-     "fb_reels_total_plays": 1,
+     "blue_reels_play_count": 4,
+     "fb_reels_total_plays": 4,
      "fb_reels_replay_count": 0,
      "post_video_followers": 0
     },
@@ -202,7 +202,7 @@
     "youtube": "2026-12-26T21:40:44+00:00"
    },
    "youtube": {
-    "views": 347,
+    "views": 346,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -455,8 +455,8 @@
     }
    },
    "youtube": {
-    "views": 148,
-    "likes": 0,
+    "views": 149,
+    "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
     "avg_watch_s": null,
@@ -518,7 +518,7 @@
     }
    },
    "youtube": {
-    "views": 142,
+    "views": 141,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -625,7 +625,7 @@
     "skip_rate": 63.2
    },
    "youtube": {
-    "views": 220,
+    "views": 219,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -908,7 +908,7 @@
     }
    },
    "youtube": {
-    "views": 145,
+    "views": 144,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
