@@ -1,24 +1,24 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-27T11:01:18+00:00",
+ "updated_at": "2026-12-27T13:03:08+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-27-2-quiz": {
-   "type": "quiz",
+  "2026-12-27-3-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-27",
-   "time": "08:00",
-   "title": "Qual festa de sete dias é celebrada após recolher os produtos da eira?",
-   "hook": "Pergunta bíblica que poucos acertam",
-   "opening": "relogio",
-   "video_s": 9.6,
+   "time": "10:00",
+   "title": "As mulheres cantavam: “Saul matou os seus milhares, e Davi...”",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2239494239969914"
+    "youtube": "https://youtube.com/shorts/6RPhiVzUdnA",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2753722911729248"
    },
-   "scheduled_at": "2026-12-27T10:55:00+00:00",
+   "scheduled_at": "2026-12-27T12:54:00+00:00",
    "published_at": {
-    "facebook": "2026-12-27T10:55:52+00:00"
+    "facebook": "2026-12-27T12:55:56+00:00",
+    "youtube": "2026-12-27T12:55:52+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +37,68 @@
      "blue_reels_play_count": 1,
      "fb_reels_total_plays": 1,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-27-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-27",
+   "time": "08:00",
+   "title": "Qual festa de sete dias é celebrada após recolher os produtos da eira?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "opening": "relogio",
+   "video_s": 9.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2239494239969914"
+   },
+   "scheduled_at": "2026-12-27T10:55:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-27T10:55:52+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 0,
+    "views": 231,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 3.2,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 578.9,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 3180,
+     "post_video_view_time": 578873,
+     "blue_reels_play_count": 188,
+     "fb_reels_total_plays": 231,
+     "fb_reels_replay_count": 43,
      "post_video_followers": 0
     },
     "shares": null,
@@ -79,7 +141,7 @@
     "youtube": "2026-12-26T15:15:51+00:00"
    },
    "youtube": {
-    "views": 55,
+    "views": 56,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -140,7 +202,7 @@
     "youtube": "2026-12-26T21:40:44+00:00"
    },
    "youtube": {
-    "views": 346,
+    "views": 347,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -173,19 +235,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 278,
+    "views": 280,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 2.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 685.2,
+    "watch_time_s": 687.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 2867,
-     "post_video_view_time": 685234,
-     "blue_reels_play_count": 239,
-     "fb_reels_total_plays": 278,
+     "post_video_avg_time_watched": 2854,
+     "post_video_view_time": 687834,
+     "blue_reels_play_count": 241,
+     "fb_reels_total_plays": 280,
      "fb_reels_replay_count": 39,
      "post_video_followers": 0
     },
@@ -365,20 +427,20 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 261,
+    "views": 263,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 2.3,
+    "avg_watch_s": 2.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 549.7,
+    "watch_time_s": 559.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 2329,
-     "post_video_view_time": 549717,
-     "blue_reels_play_count": 236,
-     "fb_reels_total_plays": 261,
-     "fb_reels_replay_count": 25,
+     "post_video_avg_time_watched": 2362,
+     "post_video_view_time": 559844,
+     "blue_reels_play_count": 237,
+     "fb_reels_total_plays": 263,
+     "fb_reels_replay_count": 26,
      "post_video_followers": 0
     },
     "shares": null,
@@ -456,7 +518,7 @@
     }
    },
    "youtube": {
-    "views": 141,
+    "views": 142,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -490,20 +552,20 @@
    "facebook": {
     "likes": 13,
     "comments": 2,
-    "views": 1448,
+    "views": 1453,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 8.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 7940.5,
+    "watch_time_s": 7943.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 8004,
-     "post_video_view_time": 7940464,
-     "blue_reels_play_count": 992,
-     "fb_reels_total_plays": 1448,
-     "fb_reels_replay_count": 456,
+     "post_video_avg_time_watched": 7983,
+     "post_video_view_time": 7943140,
+     "blue_reels_play_count": 996,
+     "fb_reels_total_plays": 1453,
+     "fb_reels_replay_count": 457,
      "post_video_followers": 2
     },
     "shares": null,
@@ -563,7 +625,7 @@
     "skip_rate": 63.2
    },
    "youtube": {
-    "views": 219,
+    "views": 220,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -846,7 +908,7 @@
     }
    },
    "youtube": {
-    "views": 144,
+    "views": 145,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
