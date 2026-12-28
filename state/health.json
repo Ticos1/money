@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T11:16:48+00:00",
+ "updated_at": "2026-12-28T13:14:11+00:00",
  "date": "2026-12-28",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-28-3-truefalse",
+   "date": "2026-12-28",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-28T10:01",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-28T13:05:55+00:00",
+    "instagram": null,
+    "facebook": "2026-12-28T13:05:59+00:00",
+    "stories": "2026-12-28T13:06:33+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/Qi5XSv6XTx0",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1457288822870711",
+    "stories": "story 18106764605535347"
+   },
+   "title": "Complete: “Não por força, nem por poder, mas pelo meu ___”"
+  },
   {
    "id": "2026-12-28-2-quiz",
    "date": "2026-12-28",
