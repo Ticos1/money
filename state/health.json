@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T09:04:22+00:00",
+ "updated_at": "2026-12-28T09:49:01+00:00",
  "date": "2026-12-28",
  "paused": false,
  "problems": [],
@@ -49,7 +49,31 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-12-28-1-verse",
+   "date": "2026-12-28",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-28T06:38",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-28T09:41:26+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 18118628582223284"
+   },
+   "title": "Mateus 5:16"
+  }
+ ],
  "specials": {
   "2026-12-31": {
    "key": "anonovo",
