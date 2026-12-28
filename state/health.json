@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T13:14:11+00:00",
+ "updated_at": "2026-12-28T15:07:48+00:00",
  "date": "2026-12-28",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-28-4-quiz",
+   "date": "2026-12-28",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-28T11:58",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-28T15:00:55+00:00",
+    "instagram": "2026-12-28T15:01:31+00:00",
+    "facebook": "2026-12-28T15:01:35+00:00",
+    "stories": "2026-12-28T15:02:16+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/mCX2Fd-XUyM",
+    "instagram": "https://www.instagram.com/reel/DhfxpPJBJ8j/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1679445113660773",
+    "stories": "story 18196063618362630"
+   },
+   "title": "Em que lugar José finalmente encontrou seus irmãos?"
+  },
   {
    "id": "2026-12-28-3-truefalse",
    "date": "2026-12-28",
