@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T16:32:39+00:00",
+ "updated_at": "2026-12-28T18:08:16+00:00",
  "date": "2026-12-28",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-28-6-truefalse",
+   "date": "2026-12-28",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-28T14:57",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-28T18:00:59+00:00",
+    "instagram": "2026-12-28T18:01:26+00:00",
+    "facebook": "2026-12-28T18:01:30+00:00",
+    "stories": "2026-12-28T18:02:43+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/bS6j5TFoi28",
+    "instagram": "https://www.instagram.com/reel/DhgGQCxhpOj/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1676823690792297",
+    "stories": "story 17973384320984381"
+   },
+   "title": "O que aconteceu quando o anjo desceu do céu e rolou a pedra do túmulo?"
+  },
   {
    "id": "2026-12-28-5-quiz",
    "date": "2026-12-28",
