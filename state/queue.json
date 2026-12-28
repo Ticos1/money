@@ -1,3 +1,902 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-28-9-quiz",
+   "date": "2026-12-28",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2026-12-28T19:59",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-28T08:24:36+00:00",
+   "source": "bank",
+   "bank_id": "q108",
+   "model": null,
+   "content": {
+    "ref": "Gênesis 41:45",
+    "ref_label": "Gênesis 41:45",
+    "question": "Que nome egípcio o Faraó deu a José?",
+    "options": [
+     "Beltessazar",
+     "Zafenate-Paneia",
+     "Sesbazar",
+     "Ramessés"
+    ],
+    "answer": 1,
+    "evidence": "o nome de José de Zafenate-Paneia",
+    "passage": "O Faraó chamou o nome de José de Zafenate-Paneia. Ele lhe deu Asenate, filha de Potífera, sacerdote de Om, por esposa. José saiu por toda a terra do Egito.",
+    "difficulty": "dificil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQue nome egípcio o Faraó deu a José?\n\nA) Beltessazar\nB) Zafenate-Paneia\nC) Sesbazar\nD) Ramessés\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #conhecimentobiblico #biblia #jesus #palavradedeus #perguntasbiblicas #fe #desafio #gospel #deus",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQue nome egípcio o Faraó deu a José?\n\nA) Beltessazar\nB) Zafenate-Paneia\nC) Sesbazar\nD) Ramessés\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #cristao #biblia",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #gospel #fe",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #biblia #deus #perguntasbiblicas",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQue nome egípcio o Faraó deu a José?\n\nA) Beltessazar\nB) Zafenate-Paneia\nC) Sesbazar\nD) Ramessés\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Que nome egípcio o Faraó deu a José? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQue nome egípcio o Faraó deu a José?\n\nA) Beltessazar\nB) Zafenate-Paneia\nC) Sesbazar\nD) Ramessés\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "gênesis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.15,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-9-quiz/",
+    "version": 1
+   },
+   "video_s": 9.15,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-8-truefalse",
+   "date": "2026-12-28",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-28T18:25",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-28T08:24:17+00:00",
+   "source": "bank",
+   "bank_id": "q371",
+   "model": null,
+   "content": {
+    "ref": "Rute 1:20",
+    "ref_label": "Rute 1:20",
+    "question": "Que nome Noemi pediu para ser chamada, por causa da amargura?",
+    "shown": "Mara",
+    "is_true": true,
+    "correct": "Mara",
+    "evidence": "Chamem-me de Mara",
+    "passage": "Ela lhes respondeu: “Não me chamem de Noemi. Chamem-me de Mara, pois o Todo-Poderoso me tratou com muita amargura.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQue nome Noemi pediu para ser chamada, por causa da amargura?\nResposta: Mara\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #jesus #perguntasbiblicas #conhecimentobiblico #desafiobiblico #fe #palavradedeus #biblia #deus #evangelico #gospel",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQue nome Noemi pediu para ser chamada, por causa da amargura?\nResposta: Mara\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #conhecimentobiblico",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #perguntasbiblicas #fe",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #biblia #fe #gospel",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nQue nome Noemi pediu para ser chamada, por causa da amargura?\nResposta: Mara\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nQue nome Noemi pediu para ser chamada, por causa da amargura?\nResposta: Mara\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #biblia",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "rute"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.05,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-7-quiz",
+   "date": "2026-12-28",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-28T17:07",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-28T08:23:59+00:00",
+   "source": "bank",
+   "bank_id": "q1102",
+   "model": null,
+   "content": {
+    "ref": "Ezequiel 5:1",
+    "ref_label": "Ezequiel 5:1",
+    "question": "O que Ezequiel deveria usar como navalha de barbeiro?",
+    "options": [
+     "Uma espada afiada",
+     "Uma faca de pedra",
+     "Um caco de cerâmica",
+     "Uma foice"
+    ],
+    "answer": 0,
+    "evidence": "pegue uma espada afiada",
+    "passage": "“Você, filho do homem, pegue uma espada afiada. Você a usará como navalha de barbeiro e a fará passar sobre a sua cabeça e sobre a sua barba. Depois, pegue uma balança para pesar e dividir os cabelos.",
+    "difficulty": "medio",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Desafio bíblico do dia 🤔\n\nO que Ezequiel deveria usar como navalha de barbeiro?\n\nA) Uma espada afiada\nB) Uma faca de pedra\nC) Um caco de cerâmica\nD) Uma foice\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #desafio #fe #teste #cristao #conhecimentobiblico #evangelico #biblia #perguntasbiblicas #gospel",
+    "facebook": "Desafio bíblico do dia 🤔\n\nO que Ezequiel deveria usar como navalha de barbeiro?\n\nA) Uma espada afiada\nB) Uma faca de pedra\nC) Um caco de cerâmica\nD) Uma foice\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #conhecimentobiblico",
+    "tiktok": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #cristao #evangelico",
+    "kwai": "Desafio bíblico do dia 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #deus #conhecimentobiblico #fe",
+    "whatsapp": "*Desafio bíblico do dia* 🤔\n\nO que Ezequiel deveria usar como navalha de barbeiro?\n\nA) Uma espada afiada\nB) Uma faca de pedra\nC) Um caco de cerâmica\nD) Uma foice\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: O que Ezequiel deveria usar como navalha de barbeiro? #shorts",
+     "description": "Desafio bíblico do dia 🤔\n\nO que Ezequiel deveria usar como navalha de barbeiro?\n\nA) Uma espada afiada\nB) Uma faca de pedra\nC) Um caco de cerâmica\nD) Uma foice\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #gospel",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "ezequiel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Desafio bíblico do dia",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-7-quiz/",
+    "version": 1
+   },
+   "video_s": 9.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-6-truefalse",
+   "date": "2026-12-28",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-28T14:57",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-28T08:23:35+00:00",
+   "source": "bank",
+   "bank_id": "q203",
+   "model": null,
+   "content": {
+    "ref": "Mateus 28:2",
+    "ref_label": "Mateus 28:2",
+    "question": "O que aconteceu quando o anjo desceu do céu e rolou a pedra do túmulo?",
+    "shown": "Um grande terremoto",
+    "is_true": true,
+    "correct": "Um grande terremoto",
+    "evidence": "houve um grande terremoto",
+    "passage": "Eis que houve um grande terremoto, pois um anjo do Senhor desceu do céu, veio, rolou a pedra da entrada e sentou-se sobre ela.",
+    "difficulty": "medio"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que aconteceu quando o anjo desceu do céu e rolou a pedra do túmulo?\nResposta: Um grande terremoto\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #evangelico #fe #palavradedeus #desafiobiblico #conhecimentobiblico #gospel #cristao #perguntasbiblicas #deus",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que aconteceu quando o anjo desceu do céu e rolou a pedra do túmulo?\nResposta: Um grande terremoto\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #evangelico #cristao",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #cristao #perguntasbiblicas #evangelico",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #deus #perguntasbiblicas",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nO que aconteceu quando o anjo desceu do céu e rolou a pedra do túmulo?\nResposta: Um grande terremoto\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nO que aconteceu quando o anjo desceu do céu e rolou a pedra do túmulo?\nResposta: Um grande terremoto\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #fe",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "mateus"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    },
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.15,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-5-quiz",
+   "date": "2026-12-28",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2026-12-28T13:22",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-28T08:23:15+00:00",
+   "source": "bank",
+   "bank_id": "q887",
+   "model": null,
+   "content": {
+    "ref": "Atos 20:9",
+    "ref_label": "Atos 20:9",
+    "question": "Qual jovem caiu do terceiro andar enquanto Paulo pregava?",
+    "options": [
+     "Timóteo",
+     "Tíquico",
+     "Êutico",
+     "Trófimo"
+    ],
+    "answer": 2,
+    "evidence": "Um certo jovem chamado Êutico",
+    "passage": "Um certo jovem chamado Êutico estava sentado na janela, tomado de um sono profundo. Como Paulo falava por muito tempo, sendo vencido pelo sono, ele caiu do terceiro andar e foi recolhido morto.",
+    "difficulty": "medio",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nQual jovem caiu do terceiro andar enquanto Paulo pregava?\n\nA) Timóteo\nB) Tíquico\nC) Êutico\nD) Trófimo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #cristao #teste #fe #palavradedeus #biblia #deus #gospel #perguntasbiblicas #evangelico",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nQual jovem caiu do terceiro andar enquanto Paulo pregava?\n\nA) Timóteo\nB) Tíquico\nC) Êutico\nD) Trófimo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #jesus",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #biblia #evangelico #teste",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #evangelico #fe #desafio",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nQual jovem caiu do terceiro andar enquanto Paulo pregava?\n\nA) Timóteo\nB) Tíquico\nC) Êutico\nD) Trófimo\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual jovem caiu do terceiro andar enquanto Paulo pregava? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nQual jovem caiu do terceiro andar enquanto Paulo pregava?\n\nA) Timóteo\nB) Tíquico\nC) Êutico\nD) Trófimo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #palavradedeus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "atos"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Ele Continua Sendo Bom",
+     "artist": "Paulo César Baruk"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.42,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-5-quiz/",
+    "version": 1
+   },
+   "video_s": 9.42,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-4-quiz",
+   "date": "2026-12-28",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-28T11:58",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-28T08:22:55+00:00",
+   "source": "bank",
+   "bank_id": "q973",
+   "model": null,
+   "content": {
+    "ref": "Gênesis 37:17",
+    "ref_label": "Gênesis 37:17",
+    "question": "Em que lugar José finalmente encontrou seus irmãos?",
+    "options": [
+     "Siquém",
+     "Dotã",
+     "Hebrom",
+     "Betel"
+    ],
+    "answer": 1,
+    "evidence": "os encontrou em Dotã",
+    "passage": "O homem disse: “Eles partiram daqui, pois os ouvi dizer: 'Vamos para Dotã'.” José foi atrás de seus irmãos e os encontrou em Dotã.",
+    "difficulty": "medio",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nEm que lugar José finalmente encontrou seus irmãos?\n\nA) Siquém\nB) Dotã\nC) Hebrom\nD) Betel\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #cristao #desafio #gospel #jesus #evangelico #teste #perguntasbiblicas #palavradedeus #conhecimentobiblico",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nEm que lugar José finalmente encontrou seus irmãos?\n\nA) Siquém\nB) Dotã\nC) Hebrom\nD) Betel\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #jesus",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #deus #jesus #conhecimentobiblico",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #perguntasbiblicas #teste #evangelico",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nEm que lugar José finalmente encontrou seus irmãos?\n\nA) Siquém\nB) Dotã\nC) Hebrom\nD) Betel\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Em que lugar José finalmente encontrou seus irmãos? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nEm que lugar José finalmente encontrou seus irmãos?\n\nA) Siquém\nB) Dotã\nC) Hebrom\nD) Betel\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #perguntasbiblicas",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "gênesis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 7.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-4-quiz/",
+    "version": 1
+   },
+   "video_s": 7.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-3-truefalse",
+   "date": "2026-12-28",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2026-12-28T10:01",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2026-12-28T08:22:36+00:00",
+   "source": "bank",
+   "bank_id": "q842",
+   "model": null,
+   "content": {
+    "ref": "Zacarias 4:6",
+    "ref_label": "Zacarias 4:6",
+    "question": "Complete: “Não por força, nem por poder, mas pelo meu ___”",
+    "shown": "Espírito",
+    "is_true": true,
+    "correct": "Espírito",
+    "evidence": "mas pelo meu Espírito",
+    "passage": "Então ele me respondeu e falou, dizendo: “Esta é a palavra do SENHOR a Zorobabel, dizendo: ‘Não por força, nem por poder, mas pelo meu Espírito’, diz o SENHOR dos Exércitos.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nComplete: “Não por força, nem por poder, mas pelo meu ___”\nResposta: Espírito\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #desafiobiblico #jesus #palavradedeus #gospel #biblia #deus #perguntasbiblicas #evangelico #cristao #conhecimentobiblico",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nComplete: “Não por força, nem por poder, mas pelo meu ___”\nResposta: Espírito\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #desafiobiblico #jesus",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #gospel #jesus #cristao",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #fe #biblia",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nComplete: “Não por força, nem por poder, mas pelo meu ___”\nResposta: Espírito\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nComplete: “Não por força, nem por poder, mas pelo meu ___”\nResposta: Espírito\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #desafiobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "zacarias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.1,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-2-quiz",
+   "date": "2026-12-28",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2026-12-28T08:07",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-28T08:22:18+00:00",
+   "source": "bank",
+   "bank_id": "q404",
+   "model": null,
+   "content": {
+    "ref": "2 Reis 2:8",
+    "ref_label": "2 Reis 2:8",
+    "question": "O que Elias fez com o manto para dividir as águas do Jordão?",
+    "options": [
+     "Enrolou o manto e feriu as águas",
+     "Rasgou o manto ao meio",
+     "Estendeu o manto na margem",
+     "Queimou o manto no altar"
+    ],
+    "answer": 0,
+    "evidence": "pegou o seu manto, enrolou-o e feriu as águas",
+    "passage": "Elias pegou o seu manto, enrolou-o e feriu as águas; e elas se dividiram para um lado e para o outro, de modo que ambos atravessaram em terra seca.",
+    "difficulty": "medio",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Teste rápido: você acerta de primeira? 🤔\n\nO que Elias fez com o manto para dividir as águas do Jordão?\n\nA) Enrolou o manto e feriu as águas\nB) Rasgou o manto ao meio\nC) Estendeu o manto na margem\nD) Queimou o manto no altar\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #perguntasbiblicas #deus #gospel #biblia #desafio #palavradedeus #fe #teste #cristao",
+    "facebook": "Teste rápido: você acerta de primeira? 🤔\n\nO que Elias fez com o manto para dividir as águas do Jordão?\n\nA) Enrolou o manto e feriu as águas\nB) Rasgou o manto ao meio\nC) Estendeu o manto na margem\nD) Queimou o manto no altar\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #gospel",
+    "tiktok": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #jesus #deus #palavradedeus",
+    "kwai": "Teste rápido: você acerta de primeira? 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #biblia #cristao #fe",
+    "whatsapp": "*Teste rápido: você acerta de primeira?* 🤔\n\nO que Elias fez com o manto para dividir as águas do Jordão?\n\nA) Enrolou o manto e feriu as águas\nB) Rasgou o manto ao meio\nC) Estendeu o manto na margem\nD) Queimou o manto no altar\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "O que Elias fez com o manto para dividir as águas do Jordão? #shorts",
+     "description": "Teste rápido: você acerta de primeira? 🤔\n\nO que Elias fez com o manto para dividir as águas do Jordão?\n\nA) Enrolou o manto e feriu as águas\nB) Rasgou o manto ao meio\nC) Estendeu o manto na margem\nD) Queimou o manto no altar\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #perguntasbiblicas",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "2 reis"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-2-quiz/",
+    "version": 1
+   },
+   "video_s": 10.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2026-12-28-1-verse",
+   "date": "2026-12-28",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-28T06:38",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2026-12-28T08:21:56+00:00",
+   "source": "bank",
+   "bank_id": "v028",
+   "model": null,
+   "content": {
+    "ref": "Mateus 5:16",
+    "ref_label": "Mateus 5:16",
+    "verse_text": "Da mesma forma, deixem a luz de vocês brilhar diante dos homens, para que vejam as suas boas obras e glorifiquem o Pai de vocês, que está nos céus.",
+    "on_screen": "Que suas atitudes apontem para o Pai.",
+    "reflection": "Nossas boas obras não são para receber aplausos, mas para que as pessoas glorifiquem a Deus. Um gesto de bondade hoje pode ser um testemunho poderoso.",
+    "theme": "boas obras",
+    "mood": "alegria",
+    "tags": [
+     "luz",
+     "boasobras"
+    ]
+   },
+   "captions": {
+    "instagram": "“Da mesma forma, deixem a luz de vocês brilhar diante dos homens, para que vejam as suas boas obras e glorifiquem o Pai de vocês, que está nos céus.” (Mateus 5:16)\n\nHoje, ao praticar um simples ato de bondade, você tem a chance de apontar a luz de Deus para quem está ao seu redor. Não busque reconhecimento, mas permita que suas boas obras inspirem corações a glorificar o Pai celeste. Cada gesto sincero é um testemunho vivo do amor divino. Salve esta mensagem e compartilhe para que mais pessoas sejam tocadas pela graça! 🌟\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#luz #boasobras #versiculododia #versiculo #oracao #reflexao #palavradedeus #devocional #esperanca #evangelico #biblia #fe",
+    "facebook": "“Da mesma forma, deixem a luz de vocês brilhar diante dos homens, para que vejam as suas boas obras e glorifiquem o Pai de vocês, que está nos céus.” (Mateus 5:16)\n\nHoje, ao praticar um simples ato de bondade, você tem a chance de apontar a luz de Deus para quem está ao seu redor. Não busque reconhecimento, mas permita que suas boas obras inspirem corações a glorificar o Pai celeste. Cada gesto sincero é um testemunho vivo do amor divino. Salve esta mensagem e compartilhe para que mais pessoas sejam tocadas pela graça! 🌟\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#luz #boasobras #versiculododia #versiculo",
+    "tiktok": "Um ato de bondade pode ser o farol que aponta para Deus. Compartilhe!\n#luz #boasobras #versiculododia #versiculo #oracao",
+    "kwai": "Um ato de bondade pode ser o farol que aponta para Deus. Compartilhe!\n#luz #boasobras #versiculododia #versiculo #devocional",
+    "whatsapp": "“Da mesma forma, deixem a luz de vocês brilhar diante dos homens, para que vejam as suas boas obras e glorifiquem o Pai de vocês, que está nos céus.” (Mateus 5:16)\n\nHoje, ao praticar um simples ato de bondade, você tem a chance de apontar a luz de Deus para quem está ao seu redor. Não busque reconhecimento, mas permita que suas boas obras inspirem corações a glorificar o Pai celeste. Cada gesto sincero é um testemunho vivo do amor divino. Salve esta mensagem e compartilhe para que mais pessoas sejam tocadas pela graça! 🌟\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Que suas atitudes apontem para o Pai. | Mateus 5:16 #shorts",
+     "description": "“Da mesma forma, deixem a luz de vocês brilhar diante dos homens, para que vejam as suas boas obras e glorifiquem o Pai de vocês, que está nos céus.” (Mateus 5:16)\n\nHoje, ao praticar um simples ato de bondade, você tem a chance de apontar a luz de Deus para quem está ao seu redor. Não busque reconhecimento, mas permita que suas boas obras inspirem corações a glorificar o Pai celeste. Cada gesto sincero é um testemunho vivo do amor divino. Salve esta mensagem e compartilhe para que mais pessoas sejam tocadas pela graça! 🌟\n\nInscreva-se no canal e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #luz #boasobras #versiculododia",
+     "tags": [
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "luz",
+      "boasobras",
+      "mateus"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-alegria-1",
+    "title": "Manhã de Graça",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 21.75,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2026-12-28/2026-12-28-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  }
+ ]
 }
