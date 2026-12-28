@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-28T01:02:27+00:00",
- "date": "2026-12-27",
+ "updated_at": "2026-12-28T09:04:22+00:00",
+ "date": "2026-12-28",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 3,
+  "used": 1,
   "max": 20,
   "enabled": true
  },
@@ -16,262 +16,40 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 483,
-   "days_left": 483,
+   "fresh": 482,
+   "days_left": 482,
    "warn": false
   },
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 433,
+   "fresh": 434,
    "days_left": null,
    "warn": false
   },
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 570,
-   "days_left": 71,
+   "fresh": 562,
+   "days_left": 70,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 765,
+   "fresh": 762,
    "days_left": 95,
    "warn": false
   },
   {
    "kind": "curiosity",
    "per_day": 0,
-   "fresh": 200,
+   "fresh": 199,
    "days_left": null,
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-27-9-quiz",
-   "date": "2026-12-27",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-27T19:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-27T23:00:52+00:00",
-    "instagram": "2026-12-27T23:01:28+00:00",
-    "facebook": null,
-    "stories": "2026-12-27T23:02:05+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/Ifep_rUuftU",
-    "instagram": "https://www.instagram.com/reel/DheDxrEPW6J/",
-    "stories": "story 18121421750031256"
-   },
-   "title": "Quantos outros foram crucificados junto com Jesus?"
-  },
-  {
-   "id": "2026-12-27-8-truefalse",
-   "date": "2026-12-27",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-27T18:34",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-27T21:35:50+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-27T21:36:22+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/RVjSMWSPGyc",
-    "stories": "story 18134383660894107"
-   },
-   "title": "Qual era o nome da mãe de Salomão?"
-  },
-  {
-   "id": "2026-12-27-7-quiz",
-   "date": "2026-12-27",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-27T16:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-27T20:00:52+00:00",
-    "stories": "2026-12-27T20:01:26+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2044659872895949",
-    "stories": "story 18159143644534834"
-   },
-   "title": "Como ficou a mão de Moisés ao tirá-la de dentro do manto?"
-  },
-  {
-   "id": "2026-12-27-6-truefalse",
-   "date": "2026-12-27",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-27T14:54",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-27T17:55:50+00:00",
-    "instagram": "2026-12-27T17:56:18+00:00",
-    "facebook": "2026-12-27T17:56:24+00:00",
-    "stories": "2026-12-27T17:56:58+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/mBed7mLA_NQ",
-    "instagram": "https://www.instagram.com/reel/Dhdg3haOCV3/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1539215455053943",
-    "stories": "story 18136748209864708"
-   },
-   "title": "'Morte, onde está o seu...?'"
-  },
-  {
-   "id": "2026-12-27-5-quiz",
-   "date": "2026-12-27",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-27T13:33",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-27T16:35:51+00:00",
-    "stories": "2026-12-27T16:36:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1774614564232750",
-    "stories": "story 18021796112981440"
-   },
-   "title": "Quando as misericórdias do SENHOR se renovam?"
-  },
-  {
-   "id": "2026-12-27-4-quiz",
-   "date": "2026-12-27",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-27T11:55",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-27T14:55:50+00:00",
-    "instagram": "2026-12-27T14:57:22+00:00",
-    "facebook": "2026-12-27T14:57:26+00:00",
-    "stories": "2026-12-27T14:57:58+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/9EgqD90rcmQ",
-    "instagram": "https://www.instagram.com/reel/DhdMYZehNNq/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1957937351855261",
-    "stories": "story 17996159127094117"
-   },
-   "title": "Em Cantares 2, o amado é como uma gazela ou como o quê?"
-  },
-  {
-   "id": "2026-12-27-3-truefalse",
-   "date": "2026-12-27",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-27T09:54",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-27T12:55:52+00:00",
-    "instagram": null,
-    "facebook": "2026-12-27T12:55:56+00:00",
-    "stories": "2026-12-27T12:56:38+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/6RPhiVzUdnA",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2753722911729248",
-    "stories": "story 18201650878361191"
-   },
-   "title": "As mulheres cantavam: “Saul matou os seus milhares, e Davi...”"
-  },
-  {
-   "id": "2026-12-27-2-quiz",
-   "date": "2026-12-27",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-27T07:55",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-27T10:55:52+00:00",
-    "stories": "2026-12-27T10:56:35+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2239494239969914",
-    "stories": "story 18105816395396792"
-   },
-   "title": "Qual festa de sete dias é celebrada após recolher os produtos da eira?"
-  },
-  {
-   "id": "2026-12-27-1-verse",
-   "date": "2026-12-27",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-27T06:20",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-27T09:21:17+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18099403391692533"
-   },
-   "title": "Salmos 89:15"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-31": {
    "key": "anonovo",
