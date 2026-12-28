@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-28T11:16:41+00:00",
+ "updated_at": "2026-12-28T11:24:06+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
@@ -228,11 +228,11 @@
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 979.4,
+    "watch_time_s": 986.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4185,
-     "post_video_view_time": 979449,
+     "post_video_avg_time_watched": 4199,
+     "post_video_view_time": 986792,
      "blue_reels_play_count": 235,
      "fb_reels_total_plays": 301,
      "fb_reels_replay_count": 66,
