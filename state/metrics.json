@@ -1,24 +1,41 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-29T13:08:35+00:00",
+ "updated_at": "2026-12-29T15:12:28+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-29-3-truefalse": {
-   "type": "truefalse",
+  "2026-12-29-4-quiz": {
+   "type": "quiz",
    "date": "2026-12-29",
-   "time": "10:00",
-   "title": "Quem era o governador da Judeia quando João Batista começou a pregar?",
-   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "time": "12:00",
+   "title": "Quantos demônios haviam saído de Maria Madalena?",
+   "hook": "Teste rápido: você acerta de primeira?",
+   "opening": "classica",
+   "video_s": 8.6,
    "links": {
-    "youtube": "https://youtube.com/shorts/P0ZvAaeHBhw",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1880782696563892"
+    "youtube": "https://youtube.com/shorts/jsfQSQZ91wA",
+    "instagram": "https://www.instagram.com/reel/DhiXAMHPGpA/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1462376025630643"
    },
-   "scheduled_at": "2026-12-29T12:59:00+00:00",
+   "scheduled_at": "2026-12-29T15:05:00+00:00",
    "published_at": {
-    "facebook": "2026-12-29T13:00:56+00:00",
-    "youtube": "2026-12-29T13:00:50+00:00"
+    "instagram": "2026-12-29T15:06:16+00:00",
+    "facebook": "2026-12-29T15:06:20+00:00",
+    "youtube": "2026-12-29T15:05:50+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views",
+    "skip_rate": 0
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +54,69 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-29-3-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-29",
+   "time": "10:00",
+   "title": "Quem era o governador da Judeia quando João Batista começou a pregar?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "youtube": "https://youtube.com/shorts/P0ZvAaeHBhw",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1880782696563892"
+   },
+   "scheduled_at": "2026-12-29T12:59:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-29T13:00:56+00:00",
+    "youtube": "2026-12-29T13:00:50+00:00"
+   },
+   "facebook": {
+    "likes": 3,
+    "comments": 0,
+    "views": 275,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.3,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 922.7,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4251,
+     "post_video_view_time": 922659,
+     "blue_reels_play_count": 217,
+     "fb_reels_total_plays": 275,
+     "fb_reels_replay_count": 58,
      "post_video_followers": 0
     },
     "shares": null,
@@ -85,20 +165,20 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 295,
+    "views": 321,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.8,
+    "avg_watch_s": 3.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 863.9,
+    "watch_time_s": 943.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3756,
-     "post_video_view_time": 863929,
-     "blue_reels_play_count": 230,
-     "fb_reels_total_plays": 295,
-     "fb_reels_replay_count": 65,
+     "post_video_avg_time_watched": 3865,
+     "post_video_view_time": 943088,
+     "blue_reels_play_count": 246,
+     "fb_reels_total_plays": 321,
+     "fb_reels_replay_count": 75,
      "post_video_followers": 1
     },
     "shares": null,
@@ -158,7 +238,7 @@
     "skip_rate": 60.8
    },
    "youtube": {
-    "views": 80,
+    "views": 78,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -275,10 +355,10 @@
     "reach": 19,
     "saved": 0,
     "shares": 0,
-    "views": 21,
+    "views": 22,
     "total_interactions": 0,
-    "avg_watch_s": 2.4,
-    "watch_time_s": 44.8,
+    "avg_watch_s": 2.3,
+    "watch_time_s": 45.9,
     "views_definition": "ig_views"
    },
    "facebook": {
@@ -347,19 +427,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 359,
+    "views": 361,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1453.8,
+    "watch_time_s": 1459.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5549,
-     "post_video_view_time": 1453840,
-     "blue_reels_play_count": 263,
-     "fb_reels_total_plays": 359,
+     "post_video_avg_time_watched": 5505,
+     "post_video_view_time": 1458955,
+     "blue_reels_play_count": 265,
+     "fb_reels_total_plays": 361,
      "fb_reels_replay_count": 96,
      "post_video_followers": 0
     },
@@ -476,7 +556,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 344,
+    "views": 345,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -487,8 +567,8 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 4097,
      "post_video_view_time": 1102267,
-     "blue_reels_play_count": 269,
-     "fb_reels_total_plays": 344,
+     "blue_reels_play_count": 270,
+     "fb_reels_total_plays": 345,
      "fb_reels_replay_count": 75,
      "post_video_followers": 0
     },
@@ -504,7 +584,7 @@
     }
    },
    "youtube": {
-    "views": 119,
+    "views": 127,
     "likes": 3,
     "comments": 1,
     "views_definition": "yt_view_count",
@@ -538,20 +618,20 @@
    "facebook": {
     "likes": 2,
     "comments": 1,
-    "views": 250,
+    "views": 252,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 3.8,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 756.5,
+    "watch_time_s": 768.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3782,
-     "post_video_view_time": 756456,
-     "blue_reels_play_count": 200,
-     "fb_reels_total_plays": 250,
-     "fb_reels_replay_count": 50,
+     "post_video_avg_time_watched": 3824,
+     "post_video_view_time": 768759,
+     "blue_reels_play_count": 201,
+     "fb_reels_total_plays": 252,
+     "fb_reels_replay_count": 51,
      "post_video_followers": 0
     },
     "shares": null,
@@ -611,7 +691,7 @@
     "skip_rate": 60.2
    },
    "youtube": {
-    "views": 252,
+    "views": 255,
     "likes": 5,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -957,7 +1037,7 @@
     }
    },
    "youtube": {
-    "views": 210,
+    "views": 212,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -991,7 +1071,7 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 247,
+    "views": 248,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -1000,10 +1080,10 @@
     "watch_time_s": 653.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3282,
-     "post_video_view_time": 653152,
-     "blue_reels_play_count": 199,
-     "fb_reels_total_plays": 247,
+     "post_video_avg_time_watched": 3266,
+     "post_video_view_time": 653223,
+     "blue_reels_play_count": 200,
+     "fb_reels_total_plays": 248,
      "fb_reels_replay_count": 48,
      "post_video_followers": 0
     },
@@ -28020,13 +28100,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.0,
+    "avg_watch_s": 5.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 5826.0,
+    "watch_time_s": 5848.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5044,
-     "post_video_view_time": 5825979,
+     "post_video_avg_time_watched": 5059,
+     "post_video_view_time": 5848934,
      "blue_reels_play_count": 1156,
      "fb_reels_total_plays": 1444,
      "fb_reels_replay_count": 288,
