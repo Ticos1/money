@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T13:08:39+00:00",
+ "updated_at": "2026-12-29T15:12:32+00:00",
  "date": "2026-12-29",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-29-4-quiz",
+   "date": "2026-12-29",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-29T12:05",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-29T15:05:50+00:00",
+    "instagram": "2026-12-29T15:06:16+00:00",
+    "facebook": "2026-12-29T15:06:20+00:00",
+    "stories": "2026-12-29T15:06:51+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/jsfQSQZ91wA",
+    "instagram": "https://www.instagram.com/reel/DhiXAMHPGpA/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1462376025630643",
+    "stories": "story 18097312511224966"
+   },
+   "title": "Quantos demônios haviam saído de Maria Madalena?"
+  },
   {
    "id": "2026-12-29-3-truefalse",
    "date": "2026-12-29",
