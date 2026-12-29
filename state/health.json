@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T07:00:37+00:00",
+ "updated_at": "2026-12-29T09:31:42+00:00",
  "date": "2026-12-29",
  "paused": false,
  "problems": [],
@@ -8,7 +8,7 @@
   "max": 5
  },
  "groq": {
-  "used": 0,
+  "used": 2,
   "max": 20,
   "enabled": true
  },
@@ -16,8 +16,8 @@
   {
    "kind": "verse",
    "per_day": 1,
-   "fresh": 482,
-   "days_left": 482,
+   "fresh": 480,
+   "days_left": 480,
    "warn": false
   },
   {
@@ -30,15 +30,15 @@
   {
    "kind": "quiz",
    "per_day": 5,
-   "fresh": 562,
-   "days_left": 70,
+   "fresh": 555,
+   "days_left": 69,
    "warn": false
   },
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 764,
-   "days_left": 95,
+   "fresh": 757,
+   "days_left": 94,
    "warn": false
   },
   {
@@ -49,7 +49,31 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-12-29-1-verse",
+   "date": "2026-12-29",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-29T06:23",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-29T09:26:17+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 18350825068273100"
+   },
+   "title": "Jeremias 33:3"
+  }
+ ],
  "specials": {
   "2026-12-31": {
    "key": "anonovo",
