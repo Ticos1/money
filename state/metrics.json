@@ -1,10 +1,59 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-29T09:31:34+00:00",
+ "updated_at": "2026-12-29T11:10:10+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-29-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-29",
+   "time": "08:00",
+   "title": "Qual rei dos amorreus é mencionado neste capítulo?",
+   "hook": "Desafio bíblico do dia",
+   "opening": "relogio",
+   "video_s": 7.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1842834470283942"
+   },
+   "scheduled_at": "2026-12-29T10:58:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-29T11:01:05+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 0.0,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 0.0,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 0,
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available"
+   }
+  },
   "2026-12-29-1-verse": {
    "type": "verse",
    "date": "2026-12-29",
@@ -41,8 +90,8 @@
     "shares": 0,
     "views": 135,
     "total_interactions": 2,
-    "avg_watch_s": 5.1,
-    "watch_time_s": 514.3,
+    "avg_watch_s": 5.0,
+    "watch_time_s": 514.4,
     "views_definition": "ig_views",
     "skip_rate": 60.8
    },
@@ -173,19 +222,19 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 327,
+    "views": 328,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1216.7,
+    "watch_time_s": 1220.5,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4734,
-     "post_video_view_time": 1216692,
-     "blue_reels_play_count": 257,
-     "fb_reels_total_plays": 327,
+     "post_video_avg_time_watched": 4730,
+     "post_video_view_time": 1220486,
+     "blue_reels_play_count": 258,
+     "fb_reels_total_plays": 328,
      "fb_reels_replay_count": 70,
      "post_video_followers": 0
     },
@@ -201,7 +250,7 @@
     }
    },
    "youtube": {
-    "views": 172,
+    "views": 174,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -236,19 +285,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 357,
+    "views": 358,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.6,
+    "avg_watch_s": 5.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1453.1,
+    "watch_time_s": 1453.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5567,
-     "post_video_view_time": 1453107,
-     "blue_reels_play_count": 261,
-     "fb_reels_total_plays": 357,
+     "post_video_avg_time_watched": 5549,
+     "post_video_view_time": 1453840,
+     "blue_reels_play_count": 262,
+     "fb_reels_total_plays": 358,
      "fb_reels_replay_count": 96,
      "post_video_followers": 0
     },
@@ -330,7 +379,7 @@
     }
    },
    "youtube": {
-    "views": 268,
+    "views": 271,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -365,19 +414,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 340,
+    "views": 341,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1091.2,
+    "watch_time_s": 1091.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4102,
-     "post_video_view_time": 1091228,
-     "blue_reels_play_count": 266,
-     "fb_reels_total_plays": 340,
+     "post_video_avg_time_watched": 4089,
+     "post_video_view_time": 1091911,
+     "blue_reels_play_count": 267,
+     "fb_reels_total_plays": 341,
      "fb_reels_replay_count": 74,
      "post_video_followers": 0
     },
@@ -880,20 +929,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 244,
+    "views": 247,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.2,
+    "avg_watch_s": 3.3,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 636.3,
+    "watch_time_s": 653.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3213,
-     "post_video_view_time": 636279,
-     "blue_reels_play_count": 198,
-     "fb_reels_total_plays": 244,
-     "fb_reels_replay_count": 46,
+     "post_video_avg_time_watched": 3282,
+     "post_video_view_time": 653152,
+     "blue_reels_play_count": 199,
+     "fb_reels_total_plays": 247,
+     "fb_reels_replay_count": 48,
      "post_video_followers": 0
     },
     "shares": null,
@@ -936,8 +985,8 @@
     "youtube": "2026-12-26T15:15:51+00:00"
    },
    "youtube": {
-    "views": 163,
-    "likes": 1,
+    "views": 164,
+    "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
     "avg_watch_s": null,
