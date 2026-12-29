@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-29T16:36:24+00:00",
+ "updated_at": "2026-12-29T18:16:57+00:00",
  "date": "2026-12-29",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-29-6-truefalse",
+   "date": "2026-12-29",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-29T15:09",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-29T18:10:58+00:00",
+    "instagram": "2026-12-29T18:11:33+00:00",
+    "facebook": "2026-12-29T18:11:37+00:00",
+    "stories": "2026-12-29T18:12:09+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/eT2XR-Nup8c",
+    "instagram": "https://www.instagram.com/reel/DhisMDOODJb/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1158400983623753",
+    "stories": "story 18134830639921043"
+   },
+   "title": "Quantos provérbios Salomão falou?"
+  },
   {
    "id": "2026-12-29-5-quiz",
    "date": "2026-12-29",
