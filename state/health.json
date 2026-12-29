@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:16:57+00:00",
+ "updated_at": "2026-12-29T20:09:30+00:00",
  "date": "2026-12-29",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-29-7-quiz",
+   "date": "2026-12-29",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-29T16:57",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-29T20:00:56+00:00",
+    "stories": "2026-12-29T20:01:53+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1884944025866027",
+    "stories": "story 18114670994333422"
+   },
+   "title": "Em que cidade Sansão matou trinta homens para pagar a aposta do enigma?"
+  },
   {
    "id": "2026-12-29-6-truefalse",
    "date": "2026-12-29",
