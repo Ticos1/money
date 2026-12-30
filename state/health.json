@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-30T14:24:03+00:00",
+ "updated_at": "2026-12-30T15:03:29+00:00",
  "date": "2026-12-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-30-4-quiz",
+   "date": "2026-12-30",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-30T11:54",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-30T14:55:43+00:00",
+    "instagram": "2026-12-30T14:57:01+00:00",
+    "facebook": "2026-12-30T14:57:06+00:00",
+    "stories": "2026-12-30T14:58:01+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/-Mwv9oTjo7o",
+    "instagram": "https://www.instagram.com/reel/Dhk6t7HhSNx/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2110775149595164",
+    "stories": "story 18112400231568979"
+   },
+   "title": "Segundo palavras de Jesus lembradas por Paulo, o que é mais bem-aventurado?"
+  },
   {
    "id": "2026-12-30-3-truefalse",
    "date": "2026-12-30",
