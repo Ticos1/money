@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-30T21:25:47+00:00",
+ "updated_at": "2026-12-30T21:45:52+00:00",
  "date": "2026-12-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 3,
+  "used": 4,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-30-8-truefalse",
+   "date": "2026-12-30",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2026-12-30T18:37",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-30T21:40:51+00:00",
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-30T21:41:22+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/L47QQXHkrU8",
+    "stories": "story 18138514774754753"
+   },
+   "title": "Na visão de Apocalipse 1, a voz do filho do homem era como a voz de quê?"
+  },
   {
    "id": "2026-12-30-7-quiz",
    "date": "2026-12-30",
