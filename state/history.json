@@ -1,6 +1,102 @@
 {
  "posts": [
   {
+   "id": "2026-12-30-7-quiz",
+   "date": "2026-12-30",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-30T16:55",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2026-12-30T08:24:31+00:00",
+   "source": "groq",
+   "bank_id": null,
+   "model": "openai/gpt-oss-120b",
+   "content": {
+    "ref": "Jeremias 42:1",
+    "ref_label": "Jeremias 42:1",
+    "question": "Qual é o nome do filho de Careá que liderou o povo perante Jeremias?",
+    "options": [
+     "Joanã",
+     "Ezequias",
+     "Babel",
+     "Sete"
+    ],
+    "answer": 0,
+    "evidence": "Joanã",
+    "passage": "Então todos os capitães das forças, e Joanã, filho de Careá, e Jezanias, filho de Osaías, e todo o povo, desde o menor até o maior, se aproximaram,",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual é o nome do filho de Careá que liderou o povo perante Jeremias?\n\nA) Joanã\nB) Ezequias\nC) Babel\nD) Sete\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #perguntasbiblicas #palavradedeus #deus #conhecimentobiblico #fe #biblia #desafio #evangelico #cristao #jesus",
+    "facebook": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual é o nome do filho de Careá que liderou o povo perante Jeremias?\n\nA) Joanã\nB) Ezequias\nC) Babel\nD) Sete\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #fe",
+    "tiktok": "Você conhece mesmo a Bíblia? Prove! 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #jesus #gospel #fe",
+    "kwai": "Você conhece mesmo a Bíblia? Prove! 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #teste #desafio",
+    "whatsapp": "*Você conhece mesmo a Bíblia? Prove!* 🤔\n\nQual é o nome do filho de Careá que liderou o povo perante Jeremias?\n\nA) Joanã\nB) Ezequias\nC) Babel\nD) Sete\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual é o nome do filho de Careá que liderou o povo perante Jeremias? #shorts",
+     "description": "Você conhece mesmo a Bíblia? Prove! 🤔\n\nQual é o nome do filho de Careá que liderou o povo perante Jeremias?\n\nA) Joanã\nB) Ezequias\nC) Babel\nD) Sete\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #palavradedeus",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jeremias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    }
+   ],
+   "video_s": 8.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-30T19:55:48+00:00",
+    "stories": "2026-12-30T19:56:24+00:00",
+    "whatsapp": null
+   },
+   "log": [
+    "quiz: conteúdo novo da Groq (openai/gpt-oss-120b) aceito"
+   ],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2399901254178141",
+    "stories": "story 17917805208592847"
+   }
+  },
+  {
    "id": "2026-12-30-6-truefalse",
    "date": "2026-12-30",
    "slot": 6,
