@@ -1,24 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-30T16:32:33+00:00",
+ "updated_at": "2026-12-30T17:59:41+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-30-5-quiz": {
-   "type": "quiz",
+  "2026-12-30-6-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-30",
-   "time": "13:30",
-   "title": "Para onde Paulo partiu depois de sua conversão, antes de voltar a Damasco?",
-   "hook": "Você conhece mesmo a Bíblia? Prove!",
-   "opening": "classica",
-   "video_s": 9.92,
+   "time": "15:00",
+   "title": "Qual filha Calebe prometeu a quem tomasse Quiriate-Sefer?",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1530469445708222"
+    "youtube": "https://youtube.com/shorts/WGjvonI64ZA",
+    "instagram": "https://www.instagram.com/reel/DhlOyR0vWwn/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2228471561879921"
    },
-   "scheduled_at": "2026-12-30T16:25:00+00:00",
+   "scheduled_at": "2026-12-30T17:50:00+00:00",
    "published_at": {
-    "facebook": "2026-12-30T16:25:56+00:00"
+    "instagram": "2026-12-30T17:52:21+00:00",
+    "facebook": "2026-12-30T17:52:25+00:00",
+    "youtube": "2026-12-30T17:50:55+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +51,69 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-30-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-30",
+   "time": "13:30",
+   "title": "Para onde Paulo partiu depois de sua conversão, antes de voltar a Damasco?",
+   "hook": "Você conhece mesmo a Bíblia? Prove!",
+   "opening": "classica",
+   "video_s": 9.92,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1530469445708222"
+   },
+   "scheduled_at": "2026-12-30T16:25:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-30T16:25:56+00:00"
+   },
+   "facebook": {
+    "likes": 1,
+    "comments": 0,
+    "views": 195,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.3,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 581.5,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4339,
+     "post_video_view_time": 581549,
+     "blue_reels_play_count": 162,
+     "fb_reels_total_plays": 195,
+     "fb_reels_replay_count": 33,
      "post_video_followers": 0
     },
     "shares": null,
@@ -89,20 +166,20 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 143,
+    "views": 167,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.3,
+    "avg_watch_s": 4.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 359.6,
+    "watch_time_s": 540.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3299,
-     "post_video_view_time": 359596,
-     "blue_reels_play_count": 119,
-     "fb_reels_total_plays": 143,
-     "fb_reels_replay_count": 24,
+     "post_video_avg_time_watched": 4031,
+     "post_video_view_time": 540272,
+     "blue_reels_play_count": 136,
+     "fb_reels_total_plays": 167,
+     "fb_reels_replay_count": 31,
      "post_video_followers": 0
     },
     "shares": null,
@@ -117,7 +194,7 @@
     }
    },
    "youtube": {
-    "views": 5,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -152,20 +229,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 286,
+    "views": 292,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.6,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1018.1,
+    "watch_time_s": 1033.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4648,
-     "post_video_view_time": 1018130,
-     "blue_reels_play_count": 219,
-     "fb_reels_total_plays": 286,
-     "fb_reels_replay_count": 67,
+     "post_video_avg_time_watched": 4633,
+     "post_video_view_time": 1033239,
+     "blue_reels_play_count": 223,
+     "fb_reels_total_plays": 292,
+     "fb_reels_replay_count": 69,
      "post_video_followers": 0
     },
     "shares": null,
@@ -180,8 +257,8 @@
     }
    },
    "youtube": {
-    "views": 5,
-    "likes": 0,
+    "views": 28,
+    "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
     "avg_watch_s": null,
@@ -214,20 +291,20 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 243,
+    "views": 248,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 911.4,
+    "watch_time_s": 925.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4673,
-     "post_video_view_time": 911388,
-     "blue_reels_play_count": 195,
-     "fb_reels_total_plays": 243,
-     "fb_reels_replay_count": 48,
+     "post_video_avg_time_watched": 4675,
+     "post_video_view_time": 925757,
+     "blue_reels_play_count": 198,
+     "fb_reels_total_plays": 248,
+     "fb_reels_replay_count": 50,
      "post_video_followers": 0
     },
     "shares": null,
@@ -276,7 +353,7 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 116,
+    "reach": 117,
     "saved": 0,
     "shares": 0,
     "views": 172,
@@ -542,19 +619,19 @@
    "facebook": {
     "likes": 4,
     "comments": 0,
-    "views": 855,
+    "views": 858,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 5.1,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 3277.3,
+    "watch_time_s": 3285.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5057,
-     "post_video_view_time": 3277277,
-     "blue_reels_play_count": 648,
-     "fb_reels_total_plays": 855,
+     "post_video_avg_time_watched": 5055,
+     "post_video_view_time": 3285872,
+     "blue_reels_play_count": 651,
+     "fb_reels_total_plays": 858,
      "fb_reels_replay_count": 207,
      "post_video_followers": 1
     },
