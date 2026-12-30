@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T09:19:04+00:00",
+ "updated_at": "2026-12-30T09:48:38+00:00",
  "date": "2026-12-30",
  "paused": false,
  "problems": [],
@@ -49,7 +49,31 @@
    "warn": false
   }
  ],
- "today_done": [],
+ "today_done": [
+  {
+   "id": "2026-12-30-1-verse",
+   "date": "2026-12-30",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2026-12-30T06:36",
+   "type": "verse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": "2026-12-30T09:41:14+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "stories": "story 18493439521114529"
+   },
+   "title": "Salmos 16:7"
+  }
+ ],
  "specials": {
   "2026-12-31": {
    "key": "anonovo",
