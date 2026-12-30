@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-30T02:41:48+00:00",
- "date": "2026-12-29",
+ "updated_at": "2026-12-30T06:11:12+00:00",
+ "date": "2026-12-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 435,
+   "fresh": 436,
    "days_left": null,
    "warn": false
   },
@@ -37,7 +37,7 @@
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 757,
+   "fresh": 759,
    "days_left": 94,
    "warn": false
   },
@@ -49,229 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-29-9-quiz",
-   "date": "2026-12-29",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-29T19:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-29T23:00:53+00:00",
-    "instagram": "2026-12-29T23:01:27+00:00",
-    "facebook": null,
-    "stories": "2026-12-29T23:01:59+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/g5H4_zheciw",
-    "instagram": "https://www.instagram.com/reel/DhjNXo3sJEC/",
-    "stories": "story 18083322593447625"
-   },
-   "title": "José disse aos irmãos: 'vocês planejaram o mal, mas Deus o planejou para...'"
-  },
-  {
-   "id": "2026-12-29-8-truefalse",
-   "date": "2026-12-29",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-29T18:31",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-29T21:35:53+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-29T21:36:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/v8J451p-nAE",
-    "stories": "story 18142260499641415"
-   },
-   "title": "Quantos homens o rei mandou Ebede-Meleque levar para tirar Jeremias da cisterna?"
-  },
-  {
-   "id": "2026-12-29-7-quiz",
-   "date": "2026-12-29",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-29T16:57",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-29T20:00:56+00:00",
-    "stories": "2026-12-29T20:01:53+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1884944025866027",
-    "stories": "story 18114670994333422"
-   },
-   "title": "Em que cidade Sansão matou trinta homens para pagar a aposta do enigma?"
-  },
-  {
-   "id": "2026-12-29-6-truefalse",
-   "date": "2026-12-29",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-29T15:09",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-29T18:10:58+00:00",
-    "instagram": "2026-12-29T18:11:33+00:00",
-    "facebook": "2026-12-29T18:11:37+00:00",
-    "stories": "2026-12-29T18:12:09+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/eT2XR-Nup8c",
-    "instagram": "https://www.instagram.com/reel/DhisMDOODJb/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1158400983623753",
-    "stories": "story 18134830639921043"
-   },
-   "title": "Quantos provérbios Salomão falou?"
-  },
-  {
-   "id": "2026-12-29-5-quiz",
-   "date": "2026-12-29",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-29T13:25",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-29T16:25:46+00:00",
-    "stories": "2026-12-29T16:26:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1743299764113043",
-    "stories": "story 18066159359801124"
-   },
-   "title": "Por quantas peças de prata José foi vendido pelos irmãos?"
-  },
-  {
-   "id": "2026-12-29-4-quiz",
-   "date": "2026-12-29",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-29T12:05",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-29T15:05:50+00:00",
-    "instagram": "2026-12-29T15:06:16+00:00",
-    "facebook": "2026-12-29T15:06:20+00:00",
-    "stories": "2026-12-29T15:06:51+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/jsfQSQZ91wA",
-    "instagram": "https://www.instagram.com/reel/DhiXAMHPGpA/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1462376025630643",
-    "stories": "story 18097312511224966"
-   },
-   "title": "Quantos demônios haviam saído de Maria Madalena?"
-  },
-  {
-   "id": "2026-12-29-3-truefalse",
-   "date": "2026-12-29",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-29T09:59",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-29T13:00:50+00:00",
-    "instagram": null,
-    "facebook": "2026-12-29T13:00:56+00:00",
-    "stories": "2026-12-29T13:01:53+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/P0ZvAaeHBhw",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1880782696563892",
-    "stories": "story 17881303254638190"
-   },
-   "title": "Quem era o governador da Judeia quando João Batista começou a pregar?"
-  },
-  {
-   "id": "2026-12-29-2-quiz",
-   "date": "2026-12-29",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-29T07:58",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-29T11:01:05+00:00",
-    "stories": "2026-12-29T11:02:21+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1842834470283942",
-    "stories": "story 18110595920641012"
-   },
-   "title": "Qual rei dos amorreus é mencionado neste capítulo?"
-  },
-  {
-   "id": "2026-12-29-1-verse",
-   "date": "2026-12-29",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-29T06:23",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-29T09:26:17+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18350825068273100"
-   },
-   "title": "Jeremias 33:3"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-31": {
    "key": "anonovo",
