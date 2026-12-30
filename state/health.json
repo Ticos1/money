@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-30T16:32:38+00:00",
+ "updated_at": "2026-12-30T17:59:44+00:00",
  "date": "2026-12-30",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-30-6-truefalse",
+   "date": "2026-12-30",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2026-12-30T14:50",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-30T17:50:55+00:00",
+    "instagram": "2026-12-30T17:52:21+00:00",
+    "facebook": "2026-12-30T17:52:25+00:00",
+    "stories": "2026-12-30T17:53:30+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/WGjvonI64ZA",
+    "instagram": "https://www.instagram.com/reel/DhlOyR0vWwn/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2228471561879921",
+    "stories": "story 18103720667694522"
+   },
+   "title": "Qual filha Calebe prometeu a quem tomasse Quiriate-Sefer?"
+  },
   {
    "id": "2026-12-30-5-quiz",
    "date": "2026-12-30",
