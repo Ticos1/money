@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T09:19:02+00:00",
- "observations": 84,
+ "updated_at": "2026-12-31T09:21:48+00:00",
+ "observations": 88,
  "platforms": {
   "facebook": {
    "metric": "followers_count",
@@ -10,14 +10,14 @@
    "endpoint": "GET /{page-id}?fields=followers_count",
    "account_id": "1405324152662027",
    "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "value": 135,
     "precision": "exact",
-    "collected_at": "2026-12-30T09:19:01+00:00"
+    "collected_at": "2026-12-31T09:21:46+00:00"
    },
    "last_attempt": {
-    "observation_date": "2026-12-30",
-    "collected_at": "2026-12-30T09:19:01+00:00",
+    "observation_date": "2026-12-31",
+    "collected_at": "2026-12-31T09:21:46+00:00",
     "status": "available",
     "status_detail": null
    },
@@ -25,16 +25,16 @@
    "change_7d": {
     "status": "available",
     "window_days": 7,
-    "from_date": "2026-12-23",
-    "to_date": "2026-12-30",
+    "from_date": "2026-12-24",
+    "to_date": "2026-12-31",
     "days": 7,
-    "hours": 168.2,
-    "from_value": 130,
+    "hours": 168.3,
+    "from_value": 131,
     "to_value": 135,
-    "delta": 5,
+    "delta": 4,
     "exact": true,
-    "delta_min": 5,
-    "delta_max": 5,
+    "delta_min": 4,
+    "delta_max": 4,
     "conclusive": true,
     "daily": false,
     "interval_exceeds_window": false
@@ -42,12 +42,12 @@
    "change_30d": {
     "status": "insufficient_history",
     "window_days": 30,
-    "history_days": 20,
+    "history_days": 21,
     "partial": {
      "from_date": "2026-12-10",
-     "to_date": "2026-12-30",
-     "days": 20,
-     "hours": 480.2,
+     "to_date": "2026-12-31",
+     "days": 21,
+     "hours": 504.3,
      "from_value": 121,
      "to_value": 135,
      "delta": 14,
@@ -184,6 +184,12 @@
      "value": 135,
      "precision": "exact",
      "collected_at": "2026-12-30T09:19:01+00:00"
+    },
+    {
+     "date": "2026-12-31",
+     "value": 135,
+     "precision": "exact",
+     "collected_at": "2026-12-31T09:21:46+00:00"
     }
    ],
    "deltas": [
@@ -466,6 +472,20 @@
      "delta_max": 2,
      "conclusive": true,
      "daily": true
+    },
+    {
+     "from_date": "2026-12-30",
+     "to_date": "2026-12-31",
+     "days": 1,
+     "hours": 24.0,
+     "from_value": 135,
+     "to_value": 135,
+     "delta": 0,
+     "exact": true,
+     "delta_min": 0,
+     "delta_max": 0,
+     "conclusive": true,
+     "daily": true
     }
    ]
   },
@@ -476,14 +496,14 @@
    "endpoint": "GET /{ig-user-id}?fields=followers_count",
    "account_id": "17841421840349028",
    "latest": {
-    "date": "2026-12-30",
-    "value": 6,
+    "date": "2026-12-31",
+    "value": 7,
     "precision": "exact",
-    "collected_at": "2026-12-30T09:19:01+00:00"
+    "collected_at": "2026-12-31T09:21:46+00:00"
    },
    "last_attempt": {
-    "observation_date": "2026-12-30",
-    "collected_at": "2026-12-30T09:19:01+00:00",
+    "observation_date": "2026-12-31",
+    "collected_at": "2026-12-31T09:21:46+00:00",
     "status": "available",
     "status_detail": null
    },
@@ -491,16 +511,16 @@
    "change_7d": {
     "status": "available",
     "window_days": 7,
-    "from_date": "2026-12-23",
-    "to_date": "2026-12-30",
+    "from_date": "2026-12-24",
+    "to_date": "2026-12-31",
     "days": 7,
-    "hours": 168.2,
+    "hours": 168.3,
     "from_value": 5,
-    "to_value": 6,
-    "delta": 1,
+    "to_value": 7,
+    "delta": 2,
     "exact": true,
-    "delta_min": 1,
-    "delta_max": 1,
+    "delta_min": 2,
+    "delta_max": 2,
     "conclusive": true,
     "daily": false,
     "interval_exceeds_window": false
@@ -508,18 +528,18 @@
    "change_30d": {
     "status": "insufficient_history",
     "window_days": 30,
-    "history_days": 20,
+    "history_days": 21,
     "partial": {
      "from_date": "2026-12-10",
-     "to_date": "2026-12-30",
-     "days": 20,
-     "hours": 480.2,
+     "to_date": "2026-12-31",
+     "days": 21,
+     "hours": 504.3,
      "from_value": 5,
-     "to_value": 6,
-     "delta": 1,
+     "to_value": 7,
+     "delta": 2,
      "exact": true,
-     "delta_min": 1,
-     "delta_max": 1,
+     "delta_min": 2,
+     "delta_max": 2,
      "conclusive": true,
      "daily": false
     }
@@ -650,6 +670,12 @@
      "value": 6,
      "precision": "exact",
      "collected_at": "2026-12-30T09:19:01+00:00"
+    },
+    {
+     "date": "2026-12-31",
+     "value": 7,
+     "precision": "exact",
+     "collected_at": "2026-12-31T09:21:46+00:00"
     }
    ],
    "deltas": [
@@ -932,6 +958,20 @@
      "delta_max": 0,
      "conclusive": true,
      "daily": true
+    },
+    {
+     "from_date": "2026-12-30",
+     "to_date": "2026-12-31",
+     "days": 1,
+     "hours": 24.0,
+     "from_value": 6,
+     "to_value": 7,
+     "delta": 1,
+     "exact": true,
+     "delta_min": 1,
+     "delta_max": 1,
+     "conclusive": true,
+     "daily": true
     }
    ]
   },
@@ -942,14 +982,14 @@
    "endpoint": "GET /youtube/v3/channels?part=statistics&mine=true",
    "account_id": "UCbYVzqJiNEzcLSFxa4a47iQ",
    "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "value": 22,
     "precision": "exact",
-    "collected_at": "2026-12-30T09:19:01+00:00"
+    "collected_at": "2026-12-31T09:21:46+00:00"
    },
    "last_attempt": {
-    "observation_date": "2026-12-30",
-    "collected_at": "2026-12-30T09:19:01+00:00",
+    "observation_date": "2026-12-31",
+    "collected_at": "2026-12-31T09:21:46+00:00",
     "status": "available",
     "status_detail": null
    },
@@ -957,10 +997,10 @@
    "change_7d": {
     "status": "available",
     "window_days": 7,
-    "from_date": "2026-12-23",
-    "to_date": "2026-12-30",
+    "from_date": "2026-12-24",
+    "to_date": "2026-12-31",
     "days": 7,
-    "hours": 168.2,
+    "hours": 168.3,
     "from_value": 21,
     "to_value": 22,
     "delta": 1,
@@ -974,12 +1014,12 @@
    "change_30d": {
     "status": "insufficient_history",
     "window_days": 30,
-    "history_days": 20,
+    "history_days": 21,
     "partial": {
      "from_date": "2026-12-10",
-     "to_date": "2026-12-30",
-     "days": 20,
-     "hours": 480.2,
+     "to_date": "2026-12-31",
+     "days": 21,
+     "hours": 504.3,
      "from_value": 18,
      "to_value": 22,
      "delta": 4,
@@ -1116,6 +1156,12 @@
      "value": 22,
      "precision": "exact",
      "collected_at": "2026-12-30T09:19:01+00:00"
+    },
+    {
+     "date": "2026-12-31",
+     "value": 22,
+     "precision": "exact",
+     "collected_at": "2026-12-31T09:21:46+00:00"
     }
    ],
    "deltas": [
@@ -1396,6 +1442,20 @@
      "exact": true,
      "delta_min": 1,
      "delta_max": 1,
+     "conclusive": true,
+     "daily": true
+    },
+    {
+     "from_date": "2026-12-30",
+     "to_date": "2026-12-31",
+     "days": 1,
+     "hours": 24.0,
+     "from_value": 22,
+     "to_value": 22,
+     "delta": 0,
+     "exact": true,
+     "delta_min": 0,
+     "delta_max": 0,
      "conclusive": true,
      "daily": true
     }
