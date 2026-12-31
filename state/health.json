@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-31T02:15:14+00:00",
- "date": "2026-12-30",
+ "updated_at": "2026-12-31T06:12:09+00:00",
+ "date": "2026-12-31",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 4,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 435,
+   "fresh": 436,
    "days_left": null,
    "warn": false
   },
@@ -37,8 +37,8 @@
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 753,
-   "days_left": 94,
+   "fresh": 767,
+   "days_left": 95,
    "warn": false
   },
   {
@@ -49,229 +49,7 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-30-9-quiz",
-   "date": "2026-12-30",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-30T19:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-30T23:00:54+00:00",
-    "instagram": "2026-12-30T23:02:18+00:00",
-    "facebook": null,
-    "stories": "2026-12-30T23:02:50+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/HcRVtRexMZM",
-    "instagram": "https://www.instagram.com/reel/DhlyQXphCjc/",
-    "stories": "story 17891512317626802"
-   },
-   "title": "No Salmo 23, o que consola o salmista no vale da sombra da morte?"
-  },
-  {
-   "id": "2026-12-30-8-truefalse",
-   "date": "2026-12-30",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-30T18:37",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-30T21:40:51+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-30T21:41:22+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/L47QQXHkrU8",
-    "stories": "story 18138514774754753"
-   },
-   "title": "Na visão de Apocalipse 1, a voz do filho do homem era como a voz de quê?"
-  },
-  {
-   "id": "2026-12-30-7-quiz",
-   "date": "2026-12-30",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-30T16:55",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-30T19:55:48+00:00",
-    "stories": "2026-12-30T19:56:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2399901254178141",
-    "stories": "story 17917805208592847"
-   },
-   "title": "Qual é o nome do filho de Careá que liderou o povo perante Jeremias?"
-  },
-  {
-   "id": "2026-12-30-6-truefalse",
-   "date": "2026-12-30",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-30T14:50",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-30T17:50:55+00:00",
-    "instagram": "2026-12-30T17:52:21+00:00",
-    "facebook": "2026-12-30T17:52:25+00:00",
-    "stories": "2026-12-30T17:53:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/WGjvonI64ZA",
-    "instagram": "https://www.instagram.com/reel/DhlOyR0vWwn/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2228471561879921",
-    "stories": "story 18103720667694522"
-   },
-   "title": "Qual filha Calebe prometeu a quem tomasse Quiriate-Sefer?"
-  },
-  {
-   "id": "2026-12-30-5-quiz",
-   "date": "2026-12-30",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-30T13:25",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-30T16:25:56+00:00",
-    "stories": "2026-12-30T16:26:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1530469445708222",
-    "stories": "story 18098530229696550"
-   },
-   "title": "Para onde Paulo partiu depois de sua conversão, antes de voltar a Damasco?"
-  },
-  {
-   "id": "2026-12-30-4-quiz",
-   "date": "2026-12-30",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-30T11:54",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-30T14:55:43+00:00",
-    "instagram": "2026-12-30T14:57:01+00:00",
-    "facebook": "2026-12-30T14:57:06+00:00",
-    "stories": "2026-12-30T14:58:01+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/-Mwv9oTjo7o",
-    "instagram": "https://www.instagram.com/reel/Dhk6t7HhSNx/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2110775149595164",
-    "stories": "story 18112400231568979"
-   },
-   "title": "Segundo palavras de Jesus lembradas por Paulo, o que é mais bem-aventurado?"
-  },
-  {
-   "id": "2026-12-30-3-truefalse",
-   "date": "2026-12-30",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-30T10:09",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-30T13:10:54+00:00",
-    "instagram": null,
-    "facebook": "2026-12-30T13:11:00+00:00",
-    "stories": "2026-12-30T13:11:34+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/uI8FXftWX5s",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1758749812515031",
-    "stories": "story 18662019859037216"
-   },
-   "title": "Quantos peixes Jesus dividiu entre todos na multiplicação dos pães?"
-  },
-  {
-   "id": "2026-12-30-2-quiz",
-   "date": "2026-12-30",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-30T07:59",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-30T11:00:46+00:00",
-    "stories": "2026-12-30T11:01:27+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1198598832628280",
-    "stories": "story 18093101153296725"
-   },
-   "title": "Qual rei da Babilônia é mencionado como instrumento da ira de Deus contra o Egito?"
-  },
-  {
-   "id": "2026-12-30-1-verse",
-   "date": "2026-12-30",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-30T06:36",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-30T09:41:14+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18493439521114529"
-   },
-   "title": "Salmos 16:7"
-  }
- ],
+ "today_done": [],
  "specials": {
   "2026-12-31": {
    "key": "anonovo",
