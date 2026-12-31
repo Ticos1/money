@@ -1,24 +1,24 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-31T11:11:02+00:00",
+ "updated_at": "2026-12-31T13:03:21+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-31-2-quiz": {
-   "type": "quiz",
+  "2026-12-31-3-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-31",
-   "time": "08:00",
-   "title": "Segundo Isaías 43:19, Deus fará um caminho onde?",
-   "hook": "Pergunta bíblica que poucos acertam",
-   "opening": "relogio",
-   "video_s": 8.6,
+   "time": "10:00",
+   "title": "Quais eram os três amigos que vieram consolar Jó?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/4765511813694858"
+    "youtube": "https://youtube.com/shorts/71BB4cZEilI",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1089048400888028"
    },
-   "scheduled_at": "2026-12-31T11:05:00+00:00",
+   "scheduled_at": "2026-12-31T12:53:00+00:00",
    "published_at": {
-    "facebook": "2026-12-31T11:05:52+00:00"
+    "facebook": "2026-12-31T12:55:59+00:00",
+    "youtube": "2026-12-31T12:55:55+00:00"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +37,68 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-31-2-quiz": {
+   "type": "quiz",
+   "date": "2026-12-31",
+   "time": "08:00",
+   "title": "Segundo Isaías 43:19, Deus fará um caminho onde?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "opening": "relogio",
+   "video_s": 8.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/4765511813694858"
+   },
+   "scheduled_at": "2026-12-31T11:05:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-31T11:05:52+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 37,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 4.7,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 108.4,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 4712,
+     "post_video_view_time": 108388,
+     "blue_reels_play_count": 28,
+     "fb_reels_total_plays": 37,
+     "fb_reels_replay_count": 9,
      "post_video_followers": 0
     },
     "shares": null,
@@ -159,20 +221,20 @@
    "facebook": {
     "likes": 4,
     "comments": 0,
-    "views": 279,
+    "views": 291,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 6.0,
+    "avg_watch_s": 6.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1187.7,
+    "watch_time_s": 1277.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 6028,
-     "post_video_view_time": 1187658,
-     "blue_reels_play_count": 197,
-     "fb_reels_total_plays": 279,
-     "fb_reels_replay_count": 82,
+     "post_video_avg_time_watched": 6357,
+     "post_video_view_time": 1277757,
+     "blue_reels_play_count": 201,
+     "fb_reels_total_plays": 291,
+     "fb_reels_replay_count": 90,
      "post_video_followers": 0
     },
     "shares": null,
@@ -250,7 +312,7 @@
     }
    },
    "youtube": {
-    "views": 231,
+    "views": 232,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -379,7 +441,7 @@
     }
    },
    "youtube": {
-    "views": 78,
+    "views": 79,
     "likes": 1,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -442,7 +504,7 @@
     }
    },
    "youtube": {
-    "views": 65,
+    "views": 68,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -550,7 +612,7 @@
    },
    "youtube": {
     "views": 112,
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
     "avg_watch_s": null,
@@ -674,21 +736,21 @@
    },
    "facebook": {
     "likes": 1,
-    "comments": 0,
-    "views": 297,
+    "comments": 2,
+    "views": 302,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.4,
+    "avg_watch_s": 3.5,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 843.8,
+    "watch_time_s": 884.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3375,
-     "post_video_view_time": 843779,
-     "blue_reels_play_count": 250,
-     "fb_reels_total_plays": 297,
-     "fb_reels_replay_count": 47,
+     "post_video_avg_time_watched": 3508,
+     "post_video_view_time": 884265,
+     "blue_reels_play_count": 252,
+     "fb_reels_total_plays": 302,
+     "fb_reels_replay_count": 50,
      "post_video_followers": 0
     },
     "shares": null,
@@ -804,19 +866,19 @@
    "facebook": {
     "likes": 4,
     "comments": 0,
-    "views": 861,
+    "views": 862,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.1,
+    "avg_watch_s": 5.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 3299.6,
+    "watch_time_s": 3300.3,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5053,
-     "post_video_view_time": 3299618,
-     "blue_reels_play_count": 653,
-     "fb_reels_total_plays": 861,
+     "post_video_avg_time_watched": 5046,
+     "post_video_view_time": 3300278,
+     "blue_reels_play_count": 654,
+     "fb_reels_total_plays": 862,
      "fb_reels_replay_count": 208,
      "post_video_followers": 1
     },
