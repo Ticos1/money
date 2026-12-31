@@ -1,10 +1,39 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-31T21:27:25+00:00",
+ "updated_at": "2026-12-31T21:36:24+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
+  "2026-12-31-8-truefalse": {
+   "type": "truefalse",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "title": "Com o que Sangar feriu seiscentos filisteus?",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "links": {
+    "youtube": "https://youtube.com/shorts/wN_c_bpSLqc"
+   },
+   "scheduled_at": "2026-12-31T21:23:00+00:00",
+   "published_at": {
+    "youtube": "2026-12-31T21:30:39+00:00"
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "youtube": "available"
+   }
+  },
   "2026-12-31-7-quiz": {
    "type": "quiz",
    "date": "2026-12-31",
@@ -23,19 +52,19 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 241,
+    "views": 246,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 5.3,
+    "avg_watch_s": 5.7,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 626.7,
+    "watch_time_s": 977.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 5311,
-     "post_video_view_time": 626739,
-     "blue_reels_play_count": 182,
-     "fb_reels_total_plays": 241,
+     "post_video_avg_time_watched": 5713,
+     "post_video_view_time": 977045,
+     "blue_reels_play_count": 187,
+     "fb_reels_total_plays": 246,
      "fb_reels_replay_count": 59,
      "post_video_followers": 0
     },
@@ -86,7 +115,7 @@
    "facebook": {
     "likes": 0,
     "comments": 0,
-    "views": 190,
+    "views": 200,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
@@ -97,9 +126,9 @@
     "raw_video_insights": {
      "post_video_avg_time_watched": 4146,
      "post_video_view_time": 605364,
-     "blue_reels_play_count": 150,
-     "fb_reels_total_plays": 190,
-     "fb_reels_replay_count": 40,
+     "blue_reels_play_count": 155,
+     "fb_reels_total_plays": 200,
+     "fb_reels_replay_count": 45,
      "post_video_followers": 0
     },
     "shares": null,
@@ -114,7 +143,7 @@
     }
    },
    "youtube": {
-    "views": 79,
+    "views": 80,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -243,7 +272,7 @@
     }
    },
    "youtube": {
-    "views": 21,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -22152,7 +22181,7 @@
     }
    },
    "youtube": {
-    "views": 133,
+    "views": 134,
     "likes": 5,
     "comments": 0,
     "views_definition": "yt_view_count",
