@@ -1,24 +1,38 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-31T16:48:55+00:00",
+ "updated_at": "2026-12-31T18:12:16+00:00",
  "notes": [
   "YouTube: para ver o tempo assistido, gere o refresh token também com o escopo yt-analytics.readonly (veja docs/PUBLICACAO.md)"
  ],
  "posts": {
-  "2026-12-31-5-quiz": {
-   "type": "quiz",
+  "2026-12-31-6-truefalse": {
+   "type": "truefalse",
    "date": "2026-12-31",
-   "time": "13:30",
-   "title": "Segundo o quinto mandamento, quem devemos honrar?",
-   "hook": "Pergunta bíblica que poucos acertam",
-   "opening": "relogio",
-   "video_s": 8.6,
+   "time": "15:00",
+   "title": "Segundo Efésios 2:8, somos salvos pela graça, por meio de quê?",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
    "links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1202070732575831"
+    "youtube": "https://youtube.com/shorts/Ll7pHMsfjIU",
+    "instagram": "https://www.instagram.com/reel/Dhn1LSdxa51/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2272927993641318"
    },
-   "scheduled_at": "2026-12-31T16:37:00+00:00",
+   "scheduled_at": "2026-12-31T18:01:00+00:00",
    "published_at": {
-    "facebook": "2026-12-31T16:41:02+00:00"
+    "instagram": "2026-12-31T18:06:15+00:00",
+    "facebook": "2026-12-31T18:06:19+00:00",
+    "youtube": "2026-12-31T18:05:42+00:00"
+   },
+   "instagram": {
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "watch_time_s": 0.0,
+    "views_definition": "ig_views"
    },
    "facebook": {
     "likes": 0,
@@ -37,6 +51,69 @@
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
      "fb_reels_replay_count": 0,
+     "post_video_followers": 0
+    },
+    "shares": null,
+    "views_3s": null,
+    "viewers": null,
+    "complete_views": null,
+    "field_status": {
+     "shares": "not_collected",
+     "views_3s": "missing",
+     "viewers": "missing",
+     "complete_views": "missing"
+    }
+   },
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "views_definition": "yt_view_count",
+    "avg_watch_s": null,
+    "watch_time_s": null,
+    "field_status": {
+     "avg_watch_s": "permission_denied",
+     "watch_time_s": "permission_denied"
+    }
+   },
+   "metrics_status": {
+    "instagram": "available",
+    "facebook": "available",
+    "youtube": "available"
+   }
+  },
+  "2026-12-31-5-quiz": {
+   "type": "quiz",
+   "date": "2026-12-31",
+   "time": "13:30",
+   "title": "Segundo o quinto mandamento, quem devemos honrar?",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "opening": "relogio",
+   "video_s": 8.6,
+   "links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1202070732575831"
+   },
+   "scheduled_at": "2026-12-31T16:37:00+00:00",
+   "published_at": {
+    "facebook": "2026-12-31T16:41:02+00:00"
+   },
+   "facebook": {
+    "likes": 0,
+    "comments": 0,
+    "views": 131,
+    "views_source": "fb_reels_total_plays",
+    "views_definition": "fb_reels_total_plays",
+    "views_endpoint": "GET /{video-id}/video_insights",
+    "avg_watch_s": 3.7,
+    "avg_watch_s_source": "post_video_avg_time_watched",
+    "watch_time_s": 238.2,
+    "watch_time_s_source": "post_video_view_time",
+    "raw_video_insights": {
+     "post_video_avg_time_watched": 3721,
+     "post_video_view_time": 238173,
+     "blue_reels_play_count": 110,
+     "fb_reels_total_plays": 131,
+     "fb_reels_replay_count": 21,
      "post_video_followers": 0
     },
     "shares": null,
@@ -76,33 +153,33 @@
    "instagram": {
     "likes": 0,
     "comments": 0,
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 1,
+    "views": 2,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "watch_time_s": 0.0,
+    "avg_watch_s": 0.6,
+    "watch_time_s": 1.3,
     "views_definition": "ig_views",
-    "skip_rate": 0
+    "skip_rate": 100
    },
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 75,
+    "views": 250,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 7.1,
+    "avg_watch_s": 5.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 338.6,
+    "watch_time_s": 940.0,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 7055,
-     "post_video_view_time": 338642,
-     "blue_reels_play_count": 50,
-     "fb_reels_total_plays": 75,
-     "fb_reels_replay_count": 25,
+     "post_video_avg_time_watched": 5193,
+     "post_video_view_time": 940025,
+     "blue_reels_play_count": 192,
+     "fb_reels_total_plays": 250,
+     "fb_reels_replay_count": 58,
      "post_video_followers": 0
     },
     "shares": null,
@@ -117,7 +194,7 @@
     }
    },
    "youtube": {
-    "views": 0,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -152,20 +229,20 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 262,
+    "views": 272,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 3.8,
+    "avg_watch_s": 3.9,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 823.9,
+    "watch_time_s": 874.1,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 3779,
-     "post_video_view_time": 823890,
-     "blue_reels_play_count": 220,
-     "fb_reels_total_plays": 262,
-     "fb_reels_replay_count": 42,
+     "post_video_avg_time_watched": 3850,
+     "post_video_view_time": 874065,
+     "blue_reels_play_count": 228,
+     "fb_reels_total_plays": 272,
+     "fb_reels_replay_count": 44,
      "post_video_followers": 0
     },
     "shares": null,
@@ -180,7 +257,7 @@
     }
    },
    "youtube": {
-    "views": 9,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -317,7 +394,7 @@
     "youtube": "2026-12-30T21:40:51+00:00"
    },
    "youtube": {
-    "views": 86,
+    "views": 90,
     "likes": 3,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -413,19 +490,19 @@
    "facebook": {
     "likes": 1,
     "comments": 0,
-    "views": 301,
+    "views": 302,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.4,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1070.9,
+    "watch_time_s": 1072.2,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4425,
-     "post_video_view_time": 1070919,
-     "blue_reels_play_count": 242,
-     "fb_reels_total_plays": 301,
+     "post_video_avg_time_watched": 4412,
+     "post_video_view_time": 1072179,
+     "blue_reels_play_count": 243,
+     "fb_reels_total_plays": 302,
      "fb_reels_replay_count": 59,
      "post_video_followers": 0
     },
@@ -441,7 +518,7 @@
     }
    },
    "youtube": {
-    "views": 232,
+    "views": 233,
     "likes": 0,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -476,19 +553,19 @@
    "facebook": {
     "likes": 2,
     "comments": 0,
-    "views": 292,
+    "views": 293,
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
     "avg_watch_s": 4.2,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 1028.2,
+    "watch_time_s": 1029.8,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 4196,
-     "post_video_view_time": 1028205,
-     "blue_reels_play_count": 246,
-     "fb_reels_total_plays": 292,
+     "post_video_avg_time_watched": 4186,
+     "post_video_view_time": 1029807,
+     "blue_reels_play_count": 247,
+     "fb_reels_total_plays": 293,
      "fb_reels_replay_count": 46,
      "post_video_followers": 0
     },
@@ -633,7 +710,7 @@
     }
    },
    "youtube": {
-    "views": 68,
+    "views": 73,
     "likes": 2,
     "comments": 0,
     "views_definition": "yt_view_count",
@@ -17493,13 +17570,13 @@
     "views_source": "fb_reels_total_plays",
     "views_definition": "fb_reels_total_plays",
     "views_endpoint": "GET /{video-id}/video_insights",
-    "avg_watch_s": 9.6,
+    "avg_watch_s": 6.0,
     "avg_watch_s_source": "post_video_avg_time_watched",
-    "watch_time_s": 9.6,
+    "watch_time_s": 11.9,
     "watch_time_s_source": "post_video_view_time",
     "raw_video_insights": {
-     "post_video_avg_time_watched": 9563,
-     "post_video_view_time": 9563,
+     "post_video_avg_time_watched": 5965,
+     "post_video_view_time": 11931,
      "blue_reels_play_count": 2,
      "fb_reels_total_plays": 2,
      "fb_reels_replay_count": 0,
