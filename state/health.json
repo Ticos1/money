@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:12:19+00:00",
+ "updated_at": "2026-12-31T20:16:22+00:00",
  "date": "2026-12-31",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-31-7-quiz",
+   "date": "2026-12-31",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2026-12-31T17:07",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2026-12-31T20:10:40+00:00",
+    "stories": "2026-12-31T20:11:14+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1739384420875033",
+    "stories": "story 18038580074945943"
+   },
+   "title": "Com que ave Deus é comparado, que carrega os filhotes sobre as penas?"
+  },
   {
    "id": "2026-12-31-6-truefalse",
    "date": "2026-12-31",
