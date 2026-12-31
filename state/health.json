@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-31T14:36:30+00:00",
+ "updated_at": "2026-12-31T15:00:21+00:00",
  "date": "2026-12-31",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2026-12-31-4-quiz",
+   "date": "2026-12-31",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2026-12-31T11:50",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2026-12-31T14:50:49+00:00",
+    "instagram": "2026-12-31T14:52:14+00:00",
+    "facebook": "2026-12-31T14:52:18+00:00",
+    "stories": "2026-12-31T14:52:51+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/rHgRiPX_pGg",
+    "instagram": "https://www.instagram.com/reel/Dhne-RNxlDE/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/29573154889032089",
+    "stories": "story 18150187174519306"
+   },
+   "title": "Depois de capturado, para onde os filisteus levaram Sansão?"
+  },
   {
    "id": "2026-12-31-3-truefalse",
    "date": "2026-12-31",
