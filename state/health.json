@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-01T16:46:50+00:00",
+ "updated_at": "2027-01-01T18:16:48+00:00",
  "date": "2027-01-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 2,
+  "used": 3,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2027-01-01-6-truefalse",
+   "date": "2027-01-01",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2027-01-01T15:05",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2027-01-01T18:05:43+00:00",
+    "instagram": "2027-01-01T18:06:44+00:00",
+    "facebook": "2027-01-01T18:06:49+00:00",
+    "stories": "2027-01-01T18:09:57+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/EhE1GRyjb14",
+    "instagram": "https://www.instagram.com/reel/DhqaBaLKZCP/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1920513282636822",
+    "stories": "story 18384522151214111"
+   },
+   "title": "Segundo Isaías, ainda que os pecados sejam como a escarlata, ficarão brancos como o quê?"
+  },
   {
    "id": "2027-01-01-5-quiz",
    "date": "2027-01-01",
