@@ -1,14 +1,14 @@
 {
- "updated_at": "2027-01-01T02:20:11+00:00",
- "date": "2026-12-31",
+ "updated_at": "2027-01-01T06:47:13+00:00",
+ "date": "2027-01-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 2,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -23,7 +23,7 @@
   {
    "kind": "fill",
    "per_day": 0,
-   "fresh": 435,
+   "fresh": 436,
    "days_left": null,
    "warn": false
   },
@@ -37,8 +37,8 @@
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 759,
-   "days_left": 94,
+   "fresh": 761,
+   "days_left": 95,
    "warn": false
   },
   {
@@ -49,235 +49,8 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2026-12-31-9-quiz",
-   "date": "2026-12-31",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2026-12-31T20:00",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-31T23:00:53+00:00",
-    "instagram": "2026-12-31T23:02:26+00:00",
-    "facebook": null,
-    "stories": "2026-12-31T23:03:07+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/lFFKaJa6_sk",
-    "instagram": "https://www.instagram.com/reel/DhoXET2MehQ/",
-    "stories": "story 18122957638840026"
-   },
-   "title": "Qual lugar é citado como onde o SENHOR concede bênção?"
-  },
-  {
-   "id": "2026-12-31-8-truefalse",
-   "date": "2026-12-31",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2026-12-31T18:23",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-31T21:30:39+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-31T21:31:12+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/wN_c_bpSLqc",
-    "stories": "story 18158342221556294"
-   },
-   "title": "Com o que Sangar feriu seiscentos filisteus?"
-  },
-  {
-   "id": "2026-12-31-7-quiz",
-   "date": "2026-12-31",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2026-12-31T17:07",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-31T20:10:40+00:00",
-    "stories": "2026-12-31T20:11:14+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1739384420875033",
-    "stories": "story 18038580074945943"
-   },
-   "title": "Com que ave Deus é comparado, que carrega os filhotes sobre as penas?"
-  },
-  {
-   "id": "2026-12-31-6-truefalse",
-   "date": "2026-12-31",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2026-12-31T15:01",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-31T18:05:42+00:00",
-    "instagram": "2026-12-31T18:06:15+00:00",
-    "facebook": "2026-12-31T18:06:19+00:00",
-    "stories": "2026-12-31T18:06:50+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/Ll7pHMsfjIU",
-    "instagram": "https://www.instagram.com/reel/Dhn1LSdxa51/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2272927993641318",
-    "stories": "story 18109032605548587"
-   },
-   "title": "Segundo Efésios 2:8, somos salvos pela graça, por meio de quê?"
-  },
-  {
-   "id": "2026-12-31-5-quiz",
-   "date": "2026-12-31",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2026-12-31T13:37",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-31T16:41:02+00:00",
-    "stories": "2026-12-31T16:42:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1202070732575831",
-    "stories": "story 18120543455074886"
-   },
-   "title": "Segundo o quinto mandamento, quem devemos honrar?"
-  },
-  {
-   "id": "2026-12-31-4-quiz",
-   "date": "2026-12-31",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2026-12-31T11:50",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-31T14:50:49+00:00",
-    "instagram": "2026-12-31T14:52:14+00:00",
-    "facebook": "2026-12-31T14:52:18+00:00",
-    "stories": "2026-12-31T14:52:51+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/rHgRiPX_pGg",
-    "instagram": "https://www.instagram.com/reel/Dhne-RNxlDE/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/29573154889032089",
-    "stories": "story 18150187174519306"
-   },
-   "title": "Depois de capturado, para onde os filisteus levaram Sansão?"
-  },
-  {
-   "id": "2026-12-31-3-truefalse",
-   "date": "2026-12-31",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2026-12-31T09:53",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2026-12-31T12:55:55+00:00",
-    "instagram": null,
-    "facebook": "2026-12-31T12:55:59+00:00",
-    "stories": "2026-12-31T12:56:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/71BB4cZEilI",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1089048400888028",
-    "stories": "story 17871901863677722"
-   },
-   "title": "Quais eram os três amigos que vieram consolar Jó?"
-  },
-  {
-   "id": "2026-12-31-2-quiz",
-   "date": "2026-12-31",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2026-12-31T08:05",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2026-12-31T11:05:52+00:00",
-    "stories": "2026-12-31T11:06:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/4765511813694858",
-    "stories": "story 18000179238081575"
-   },
-   "title": "Segundo Isaías 43:19, Deus fará um caminho onde?"
-  },
-  {
-   "id": "2026-12-31-1-verse",
-   "date": "2026-12-31",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2026-12-31T06:26",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2026-12-31T09:31:30+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18105789839541216"
-   },
-   "title": "2 Coríntios 4:16"
-  }
- ],
+ "today_done": [],
  "specials": {
-  "2026-12-31": {
-   "key": "anonovo",
-   "name": "Ano Novo",
-   "hook": "Feliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus."
-  },
   "2027-01-01": {
    "key": "anonovo",
    "name": "Ano Novo",
