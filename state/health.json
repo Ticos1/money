@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-01T13:03:06+00:00",
+ "updated_at": "2027-01-01T15:02:35+00:00",
  "date": "2027-01-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 1,
+  "used": 2,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,32 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2027-01-01-4-quiz",
+   "date": "2027-01-01",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2027-01-01T11:54",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2027-01-01T14:55:38+00:00",
+    "instagram": "2027-01-01T14:56:13+00:00",
+    "facebook": "2027-01-01T14:56:17+00:00",
+    "stories": "2027-01-01T14:56:49+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/JoICDs1019s",
+    "instagram": "https://www.instagram.com/reel/DhqEOHhB_kW/",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2474455269755686",
+    "stories": "story 18031142678948071"
+   },
+   "title": "Que instrumento Davi tocava para aliviar o rei Saul?"
+  },
   {
    "id": "2027-01-01-3-truefalse",
    "date": "2027-01-01",
