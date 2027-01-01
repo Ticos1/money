@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-01T11:17:53+00:00",
+ "updated_at": "2027-01-01T13:03:06+00:00",
  "date": "2027-01-01",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2027-01-01-3-truefalse",
+   "date": "2027-01-01",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2027-01-01T09:54",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2027-01-01T12:55:38+00:00",
+    "instagram": null,
+    "facebook": "2027-01-01T12:55:43+00:00",
+    "stories": "2027-01-01T12:56:24+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/cxTjWUjR80M",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/2105022850157312",
+    "stories": "story 18119290454349778"
+   },
+   "title": "O que Jonas fez para si ao sair e sentar-se no lado leste da cidade?"
+  },
   {
    "id": "2027-01-01-2-quiz",
    "date": "2027-01-01",
