@@ -1,6 +1,101 @@
 {
  "posts": [
   {
+   "id": "2027-01-01-9-quiz",
+   "date": "2027-01-01",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2027-01-01T20:00",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2027-01-01T08:24:23+00:00",
+   "source": "bank",
+   "bank_id": "q432",
+   "model": null,
+   "content": {
+    "ref": "Jó 1:21",
+    "ref_label": "Jó 1:21",
+    "question": "Jó disse: 'O SENHOR deu, e o SENHOR...'",
+    "options": [
+     "Guardou",
+     "Tomou",
+     "Trouxe",
+     "Esqueceu"
+    ],
+    "answer": 1,
+    "evidence": "O SENHOR deu, e o SENHOR tomou",
+    "passage": "Ele disse: “Nu saí do ventre de minha mãe, e nu retornarei para lá. O SENHOR deu, e o SENHOR tomou. Bendito seja o nome do SENHOR.”",
+    "difficulty": "facil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #evangelico #teste #perguntasbiblicas #cristao #deus #biblia #jesus #gospel #palavradedeus",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #gospel",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #cristao #deus",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #evangelico #deus #teste",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Jó disse: 'O SENHOR deu, e o SENHOR...' #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jó"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    }
+   ],
+   "video_s": 8.55,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2027-01-01T23:00:41+00:00",
+    "instagram": "2027-01-01T23:01:16+00:00",
+    "facebook": null,
+    "stories": "2027-01-01T23:01:48+00:00",
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null,
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/hqb8cH2Z_II",
+    "instagram": "https://www.instagram.com/reel/Dhq7uq-htMr/",
+    "stories": "story 17927759412532013"
+   }
+  },
+  {
    "id": "2027-01-01-8-truefalse",
    "date": "2027-01-01",
    "slot": 8,
