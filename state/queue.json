@@ -1,3 +1,906 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "2027-01-01-9-quiz",
+   "date": "2027-01-01",
+   "slot": 9,
+   "time": "20:00",
+   "publish_at": "2027-01-01T20:00",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2027-01-01T08:24:23+00:00",
+   "source": "bank",
+   "bank_id": "q432",
+   "model": null,
+   "content": {
+    "ref": "Jó 1:21",
+    "ref_label": "Jó 1:21",
+    "question": "Jó disse: 'O SENHOR deu, e o SENHOR...'",
+    "options": [
+     "Guardou",
+     "Tomou",
+     "Trouxe",
+     "Esqueceu"
+    ],
+    "answer": 1,
+    "evidence": "O SENHOR deu, e o SENHOR tomou",
+    "passage": "Ele disse: “Nu saí do ventre de minha mãe, e nu retornarei para lá. O SENHOR deu, e o SENHOR tomou. Bendito seja o nome do SENHOR.”",
+    "difficulty": "facil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #evangelico #teste #perguntasbiblicas #cristao #deus #biblia #jesus #gospel #palavradedeus",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #jesus #gospel",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #conhecimentobiblico #cristao #deus",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #evangelico #deus #teste",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Jó disse: 'O SENHOR deu, e o SENHOR...' #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nJó disse: 'O SENHOR deu, e o SENHOR...'\n\nA) Guardou\nB) Tomou\nC) Trouxe\nD) Esqueceu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #desafio",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jó"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.55,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-9-quiz/",
+    "version": 1
+   },
+   "video_s": 8.55,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-8-truefalse",
+   "date": "2027-01-01",
+   "slot": 8,
+   "time": "18:30",
+   "publish_at": "2027-01-01T18:39",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2027-01-01T08:24:05+00:00",
+   "source": "bank",
+   "bank_id": "q285",
+   "model": null,
+   "content": {
+    "ref": "Mateus 22:21",
+    "ref_label": "Mateus 22:21",
+    "question": "Completando a frase de Jesus: 'Deem a César o que é de César, e a...'",
+    "shown": "Pobre o que é do pobre",
+    "is_true": false,
+    "correct": "Deus o que é de Deus",
+    "evidence": "e a Deus o que é de Deus",
+    "passage": "Eles lhe responderam: “De César.” Então ele lhes disse: “Deem, portanto, a César o que é de César, e a Deus o que é de Deus.”",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nCompletando a frase de Jesus: 'Deem a César o que é de César, e a...'\nResposta: Pobre o que é do pobre\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #biblia #desafiobiblico #perguntasbiblicas #cristao #jesus #deus #gospel #palavradedeus #fe #evangelico",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nCompletando a frase de Jesus: 'Deem a César o que é de César, e a...'\nResposta: Pobre o que é do pobre\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #deus #gospel",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #palavradedeus #conhecimentobiblico #cristao",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #deus #jesus",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nCompletando a frase de Jesus: 'Deem a César o que é de César, e a...'\nResposta: Pobre o que é do pobre\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nCompletando a frase de Jesus: 'Deem a César o que é de César, e a...'\nResposta: Pobre o que é do pobre\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #conhecimentobiblico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "mateus"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Deus de Promessas",
+     "artist": "Davi Sacer"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.24,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-8-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-7-quiz",
+   "date": "2027-01-01",
+   "slot": 7,
+   "time": "17:00",
+   "publish_at": "2027-01-01T16:52",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2027-01-01T08:23:46+00:00",
+   "source": "bank",
+   "bank_id": "q517",
+   "model": null,
+   "content": {
+    "ref": "Lucas 10:33",
+    "ref_label": "Lucas 10:33",
+    "question": "Qual viajante se moveu de compaixão ao ver o homem ferido?",
+    "options": [
+     "Um sacerdote",
+     "Um samaritano",
+     "Um levita",
+     "Um fariseu"
+    ],
+    "answer": 1,
+    "evidence": "um certo samaritano",
+    "passage": "Mas um certo samaritano, estando de viagem, chegou onde ele estava. Quando o viu, moveu-se de compaixão,",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nQual viajante se moveu de compaixão ao ver o homem ferido?\n\nA) Um sacerdote\nB) Um samaritano\nC) Um levita\nD) Um fariseu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #desafio #cristao #deus #conhecimentobiblico #biblia #evangelico #teste #jesus #perguntasbiblicas #gospel",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nQual viajante se moveu de compaixão ao ver o homem ferido?\n\nA) Um sacerdote\nB) Um samaritano\nC) Um levita\nD) Um fariseu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #fe #conhecimentobiblico",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #cristao #teste #palavradedeus",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #fe #cristao #biblia",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nQual viajante se moveu de compaixão ao ver o homem ferido?\n\nA) Um sacerdote\nB) Um samaritano\nC) Um levita\nD) Um fariseu\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Qual viajante se moveu de compaixão ao ver o homem ferido? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nQual viajante se moveu de compaixão ao ver o homem ferido?\n\nA) Um sacerdote\nB) Um samaritano\nC) Um levita\nD) Um fariseu\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #fe",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "lucas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Uma Nova História",
+     "artist": "Fernandinho"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-7-quiz/",
+    "version": 1
+   },
+   "video_s": 9.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-6-truefalse",
+   "date": "2027-01-01",
+   "slot": 6,
+   "time": "15:00",
+   "publish_at": "2027-01-01T15:05",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2027-01-01T08:23:22+00:00",
+   "source": "bank",
+   "bank_id": "q643",
+   "model": null,
+   "content": {
+    "ref": "Isaías 1:18",
+    "ref_label": "Isaías 1:18",
+    "question": "Segundo Isaías, ainda que os pecados sejam como a escarlata, ficarão brancos como o quê?",
+    "shown": "A neve",
+    "is_true": true,
+    "correct": "A neve",
+    "evidence": "eles se tornarão brancos como a neve",
+    "passage": "“Venham agora, e vamos argumentar juntos”, diz o SENHOR: “Ainda que os seus pecados sejam como a escarlata, eles se tornarão brancos como a neve. Ainda que sejam vermelhos como o carmesim, eles se tornarão como a lã.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo Isaías, ainda que os pecados sejam como a escarlata, ficarão brancos como o quê?\nResposta: A neve\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #perguntasbiblicas #desafiobiblico #evangelico #jesus #cristao #conhecimentobiblico #fe #deus #palavradedeus #gospel",
+    "facebook": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo Isaías, ainda que os pecados sejam como a escarlata, ficarão brancos como o quê?\nResposta: A neve\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #deus",
+    "tiktok": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #conhecimentobiblico #perguntasbiblicas #desafiobiblico",
+    "kwai": "Verdadeiro ou falso: você acerta essa? 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #deus #gospel #fe",
+    "whatsapp": "*Verdadeiro ou falso: você acerta essa?* 🤔\n\nSegundo Isaías, ainda que os pecados sejam como a escarlata, ficarão brancos como o quê?\nResposta: A neve\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdadeiro ou falso: você acerta essa? 🤔\n\nSegundo Isaías, ainda que os pecados sejam como a escarlata, ficarão brancos como o quê?\nResposta: A neve\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #perguntasbiblicas",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "isaías"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdadeiro ou falso: você acerta essa?",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Ninguém Explica Deus",
+     "artist": "Preto no Branco"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 10.37,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-6-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-5-quiz",
+   "date": "2027-01-01",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2027-01-01T13:40",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2027-01-01T08:23:02+00:00",
+   "source": "bank",
+   "bank_id": "q1032",
+   "model": null,
+   "content": {
+    "ref": "Neemias 8:6",
+    "ref_label": "Neemias 8:6",
+    "question": "O que o povo respondeu, levantando as mãos, quando Esdras bendisse ao Senhor?",
+    "options": [
+     "Aleluia",
+     "Hosana",
+     "Amém, Amém",
+     "Maranata"
+    ],
+    "answer": 2,
+    "evidence": "“Amém, Amém”",
+    "passage": "Então Esdras bendisse ao SENHOR, o grande Deus. Todo o povo respondeu: “Amém, Amém”, levantando as mãos. Eles inclinaram suas cabeças e adoraram ao SENHOR com o rosto em terra.",
+    "difficulty": "facil",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nO que o povo respondeu, levantando as mãos, quando Esdras bendisse ao Senhor?\n\nA) Aleluia\nB) Hosana\nC) Amém, Amém\nD) Maranata\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #conhecimentobiblico #cristao #desafio #deus #jesus #perguntasbiblicas #gospel #biblia #fe #teste",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nO que o povo respondeu, levantando as mãos, quando Esdras bendisse ao Senhor?\n\nA) Aleluia\nB) Hosana\nC) Amém, Amém\nD) Maranata\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #desafio",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #desafio #gospel #conhecimentobiblico",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #evangelico #conhecimentobiblico #deus",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nO que o povo respondeu, levantando as mãos, quando Esdras bendisse ao Senhor?\n\nA) Aleluia\nB) Hosana\nC) Amém, Amém\nD) Maranata\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: só 1% acerta essa pergunta 🤔 #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nO que o povo respondeu, levantando as mãos, quando Esdras bendisse ao Senhor?\n\nA) Aleluia\nB) Hosana\nC) Amém, Amém\nD) Maranata\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #perguntasbiblicas",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "neemias"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 10.51,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-5-quiz/",
+    "version": 1
+   },
+   "video_s": 10.51,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-4-quiz",
+   "date": "2027-01-01",
+   "slot": 4,
+   "time": "12:00",
+   "publish_at": "2027-01-01T11:54",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2027-01-01T08:22:40+00:00",
+   "source": "bank",
+   "bank_id": "q137",
+   "model": null,
+   "content": {
+    "ref": "1 Samuel 16:23",
+    "ref_label": "1 Samuel 16:23",
+    "question": "Que instrumento Davi tocava para aliviar o rei Saul?",
+    "options": [
+     "Harpa",
+     "Trombeta",
+     "Tamborim",
+     "Flauta"
+    ],
+    "answer": 0,
+    "evidence": "Davi pegava a harpa e tocava",
+    "passage": "Sempre que o espírito da parte de Deus vinha sobre Saul, Davi pegava a harpa e tocava. Saul sentia alívio e melhorava, e o espírito maligno o deixava.",
+    "difficulty": "facil",
+    "opening": "relogio"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nQue instrumento Davi tocava para aliviar o rei Saul?\n\nA) Harpa\nB) Trombeta\nC) Tamborim\nD) Flauta\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #evangelico #gospel #perguntasbiblicas #deus #biblia #fe #jesus #conhecimentobiblico #teste #cristao",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nQue instrumento Davi tocava para aliviar o rei Saul?\n\nA) Harpa\nB) Trombeta\nC) Tamborim\nD) Flauta\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #biblia #cristao",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #deus #perguntasbiblicas #gospel",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #palavradedeus #desafio #jesus",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nQue instrumento Davi tocava para aliviar o rei Saul?\n\nA) Harpa\nB) Trombeta\nC) Tamborim\nD) Flauta\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: Que instrumento Davi tocava para aliviar o rei Saul? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nQue instrumento Davi tocava para aliviar o rei Saul?\n\nA) Harpa\nB) Trombeta\nC) Tamborim\nD) Flauta\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #conhecimentobiblico",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "1 samuel"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Bondade de Deus",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Quão Grande És Tu (hino)",
+     "artist": "Cantor Cristão / vários intérpretes"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 8.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-4-quiz/",
+    "version": 1
+   },
+   "video_s": 8.6,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-3-truefalse",
+   "date": "2027-01-01",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2027-01-01T09:54",
+   "type": "truefalse",
+   "status": "approved",
+   "created_at": "2027-01-01T08:22:19+00:00",
+   "source": "bank",
+   "bank_id": "q1145",
+   "model": null,
+   "content": {
+    "ref": "Jonas 4:5",
+    "ref_label": "Jonas 4:5",
+    "question": "O que Jonas fez para si ao sair e sentar-se no lado leste da cidade?",
+    "shown": "Uma tenda",
+    "is_true": true,
+    "correct": "Uma tenda",
+    "evidence": "ele fez para si uma tenda",
+    "passage": "Então Jonas saiu da cidade e sentou-se no lado leste da cidade. Ali ele fez para si uma tenda e sentou-se debaixo dela, à sombra, até ver o que aconteceria com a cidade.",
+    "difficulty": "facil"
+   },
+   "captions": {
+    "instagram": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nO que Jonas fez para si ao sair e sentar-se no lado leste da cidade?\nResposta: Uma tenda\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #gospel #evangelico #deus #cristao #desafiobiblico #perguntasbiblicas #fe #biblia #jesus #conhecimentobiblico",
+    "facebook": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nO que Jonas fez para si ao sair e sentar-se no lado leste da cidade?\nResposta: Uma tenda\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#verdadeirooufalso #quizbiblico #fe #gospel",
+    "tiktok": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #cristao #deus #fe",
+    "kwai": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\nQual é a sua resposta? 👇\n#verdadeirooufalso #quizbiblico #fe #perguntasbiblicas #evangelico",
+    "whatsapp": "*Verdade ou mentira? Teste o seu conhecimento bíblico* 🤔\n\nO que Jonas fez para si ao sair e sentar-se no lado leste da cidade?\nResposta: Uma tenda\n\nVerdadeiro ou falso?\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Verdadeiro ou falso? Só 1% acerta essa da Bíblia #shorts",
+     "description": "Verdade ou mentira? Teste o seu conhecimento bíblico 🤔\n\nO que Jonas fez para si ao sair e sentar-se no lado leste da cidade?\nResposta: Uma tenda\n\nVerdadeiro ou falso? Qual é a sua resposta? 👇\nA resposta está no final do vídeo.\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #verdadeirooufalso #quizbiblico #evangelico",
+     "tags": [
+      "verdadeiro ou falso",
+      "verdadeiro ou falso bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "jonas"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Verdade ou mentira? Teste o seu conhecimento bíblico",
+   "music": {
+    "id": "gen-desafio-2",
+    "title": "Será Que Você Sabe?",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ousado Amor",
+     "artist": "Isaías Saad"
+    },
+    {
+     "title": "Galileu",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [],
+    "duration": 9.6,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-3-truefalse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-2-quiz",
+   "date": "2027-01-01",
+   "slot": 2,
+   "time": "08:00",
+   "publish_at": "2027-01-01T08:06",
+   "type": "quiz",
+   "status": "approved",
+   "created_at": "2027-01-01T08:22:00+00:00",
+   "source": "bank",
+   "bank_id": "q684",
+   "model": null,
+   "content": {
+    "ref": "Levítico 10:2",
+    "ref_label": "Levítico 10:2",
+    "question": "O que saiu de diante do SENHOR e consumiu Nadabe e Abiú?",
+    "options": [
+     "Uma nuvem",
+     "Água",
+     "Um vento forte",
+     "Fogo"
+    ],
+    "answer": 3,
+    "evidence": "saiu fogo de diante do SENHOR e os consumiu",
+    "passage": "Então saiu fogo de diante do SENHOR e os consumiu, e eles morreram perante o SENHOR.",
+    "difficulty": "medio",
+    "opening": "classica"
+   },
+   "captions": {
+    "instagram": "Pergunta bíblica que poucos acertam 🤔\n\nO que saiu de diante do SENHOR e consumiu Nadabe e Abiú?\n\nA) Uma nuvem\nB) Água\nC) Um vento forte\nD) Fogo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #teste #perguntasbiblicas #deus #cristao #evangelico #conhecimentobiblico #desafio #jesus #biblia #fe",
+    "facebook": "Pergunta bíblica que poucos acertam 🤔\n\nO que saiu de diante do SENHOR e consumiu Nadabe e Abiú?\n\nA) Uma nuvem\nB) Água\nC) Um vento forte\nD) Fogo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nSiga @versoerocha e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#quizbiblico #desafiobiblico #deus #biblia",
+    "tiktok": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #fe #teste #gospel",
+    "kwai": "Pergunta bíblica que poucos acertam 🤔\nQual é a sua resposta: A, B, C ou D? 👇\n#quizbiblico #desafiobiblico #fe #jesus #gospel",
+    "whatsapp": "*Pergunta bíblica que poucos acertam* 🤔\n\nO que saiu de diante do SENHOR e consumiu Nadabe e Abiú?\n\nA) Uma nuvem\nB) Água\nC) Um vento forte\nD) Fogo\n\nA resposta está no final do vídeo.\n\nReaja com ✅ se você acertou e encaminhe para desafiar alguém!\n\n🎯 Quiz de hoje com placar: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Quiz Bíblico: O que saiu de diante do SENHOR e consumiu Nadabe e Abiú? #shorts",
+     "description": "Pergunta bíblica que poucos acertam 🤔\n\nO que saiu de diante do SENHOR e consumiu Nadabe e Abiú?\n\nA) Uma nuvem\nB) Água\nC) Um vento forte\nD) Fogo\n\nQual é a sua resposta: A, B, C ou D? 👇\nA resposta está no final do vídeo (ou arraste para o lado no carrossel).\n\nInscreva-se no canal e encare um desafio bíblico novo todo dia 🔥\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #quizbiblico #desafiobiblico #perguntasbiblicas",
+     "tags": [
+      "quiz da bíblia",
+      "perguntas e respostas bíblicas",
+      "teste seu conhecimento bíblico",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "levítico"
+     ]
+    }
+   },
+   "caption_source": "template",
+   "hook": "Pergunta bíblica que poucos acertam",
+   "music": {
+    "id": "gen-desafio-1",
+    "title": "Contagem",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "A Casa É Sua",
+     "artist": "Casa Worship"
+    },
+    {
+     "title": "Atos 2",
+     "artist": "Gabriela Rocha"
+    },
+    {
+     "title": "Casa do Pai",
+     "artist": "Aline Barros"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "pergunta_quadrada.jpg",
+     "pergunta_vertical.jpg",
+     "resposta_quadrada.jpg",
+     "resposta_vertical.jpg"
+    ],
+    "duration": 9.55,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-2-quiz/",
+    "version": 1
+   },
+   "video_s": 9.55,
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [],
+   "error": null
+  },
+  {
+   "id": "2027-01-01-1-verse",
+   "date": "2027-01-01",
+   "slot": 1,
+   "time": "06:30",
+   "publish_at": "2027-01-01T06:25",
+   "type": "verse",
+   "status": "approved",
+   "created_at": "2027-01-01T08:21:40+00:00",
+   "source": "bank",
+   "bank_id": "v333",
+   "model": null,
+   "content": {
+    "ref": "Salmos 51:12",
+    "ref_label": "Salmos 51:12",
+    "verse_text": "Restitui-me a alegria da tua salvação. Sustenta-me com um espírito voluntário.",
+    "on_screen": "Devolve-me a alegria da tua salvação.",
+    "reflection": "Davi escreveu isso depois de falhar feio. Ele não pediu só perdão, mas a alegria de volta. Deus restaura não apenas o que quebramos, mas também a alegria que perdemos.",
+    "theme": "renovo",
+    "mood": "reflexao",
+    "tags": [
+     "renovo",
+     "alegria"
+    ]
+   },
+   "captions": {
+    "instagram": "Versículo de recomeço: Salmos 51:12\nFeliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus.\n\n“Restitui-me a alegria da tua salvação. Sustenta-me com um espírito voluntário.” (Salmos 51:12)\n\nDepois de cair, Davi pediu a Deus não só perdão, mas a restauração da sua alegria. Assim como ele, podemos clamar por um coração renovado e um espírito disposto a seguir o Senhor. Que Ele devolva a felicidade que nasce da graça e nos sustente nos dias difíceis. Salve este lembrete e compartilhe com quem precisa de esperança. 🙏✨\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculoderecomeco #renovo #alegria #versiculododia #versiculo #palavradedeus #biblia #fe #evangelico #reflexao #gospel #devocional",
+    "facebook": "Versículo de recomeço: Salmos 51:12\nFeliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus.\n\n“Restitui-me a alegria da tua salvação. Sustenta-me com um espírito voluntário.” (Salmos 51:12)\n\nDepois de cair, Davi pediu a Deus não só perdão, mas a restauração da sua alegria. Assim como ele, podemos clamar por um coração renovado e um espírito disposto a seguir o Senhor. Que Ele devolva a felicidade que nasce da graça e nos sustente nos dias difíceis. Salve este lembrete e compartilhe com quem precisa de esperança. 🙏✨\n\nSiga @versoerocha e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#versiculoderecomeco #renovo #alegria #versiculododia",
+    "tiktok": "Versículo de recomeço\nFeliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus.\nClame por alegria restaurada e um espírito disposto. Compartilhe! 🙏\n#versiculoderecomeco #renovo #alegria #versiculododia #versiculo",
+    "kwai": "Versículo de recomeço\nFeliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus.\nClame por alegria restaurada e um espírito disposto. Compartilhe! 🙏\n#versiculoderecomeco #renovo #alegria #versiculododia #versiculo",
+    "whatsapp": "Feliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus.\n\n“Restitui-me a alegria da tua salvação. Sustenta-me com um espírito voluntário.” (Salmos 51:12)\n\nDepois de cair, Davi pediu a Deus não só perdão, mas a restauração da sua alegria. Assim como ele, podemos clamar por um coração renovado e um espírito disposto a seguir o Senhor. Que Ele devolva a felicidade que nasce da graça e nos sustente nos dias difíceis. Salve este lembrete e compartilhe com quem precisa de esperança. 🙏✨\n\nReaja com 🙏 se você recebe essa palavra e encaminhe para quem precisa ler isso hoje.\n\n📖 Versículo e quiz de hoje: https://palavra-diaria.pages.dev/hoje/\n\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).",
+    "youtube": {
+     "title": "Versículo de recomeço: Salmos 51:12 🙏 #shorts",
+     "description": "Versículo de recomeço: Salmos 51:12\nFeliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus.\n\n“Restitui-me a alegria da tua salvação. Sustenta-me com um espírito voluntário.” (Salmos 51:12)\n\nDepois de cair, Davi pediu a Deus não só perdão, mas a restauração da sua alegria. Assim como ele, podemos clamar por um coração renovado e um espírito disposto a seguir o Senhor. Que Ele devolva a felicidade que nasce da graça e nos sustente nos dias difíceis. Salve este lembrete e compartilhe com quem precisa de esperança. 🙏✨\n\nInscreva-se no canal e receba um versículo todo dia 🙏\nTexto bíblico: Bíblia Portuguesa Mundial (domínio público).\n\n#shorts #versiculoderecomeco #renovo #alegria",
+     "tags": [
+      "versículo de recomeço",
+      "versículos de recomeço",
+      "renovo",
+      "versículo do dia",
+      "palavra do dia",
+      "mensagem de fé",
+      "devocional",
+      "quiz bíblico",
+      "perguntas bíblicas",
+      "bíblia",
+      "desafio bíblico",
+      "evangélico",
+      "gospel",
+      "jesus",
+      "palavra de deus",
+      "alegria",
+      "salmos"
+     ]
+    }
+   },
+   "caption_source": "groq",
+   "hook": "Legenda da IA",
+   "music": {
+    "id": "gen-reflexao-2",
+    "title": "Lugar de Descanso",
+    "source": "Composição original gerada por scripts/make_music.py",
+    "license": "Própria (domínio público / CC0)",
+    "url": ""
+   },
+   "gospel_suggestions": [
+    {
+     "title": "Ressuscita-me",
+     "artist": "Aline Barros"
+    },
+    {
+     "title": "Faz Chover",
+     "artist": "Fernandinho"
+    },
+    {
+     "title": "Todavia Me Alegrarei",
+     "artist": "Samuel Messias"
+    }
+   ],
+   "media": {
+    "video_music": "video_com_musica.mp4",
+    "video_silent": "video_sem_musica.mp4",
+    "poster": "capa.jpg",
+    "images": [
+     "imagem_story.jpg",
+     "imagem_vertical.jpg",
+     "imagem_quadrada.jpg"
+    ],
+    "duration": 16.82,
+    "thumbnail": "capa_youtube.jpg",
+    "base": "media/2027-01-01/2027-01-01-1-verse/",
+    "version": 1
+   },
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": null,
+    "stories": null,
+    "whatsapp": null
+   },
+   "log": [
+    "verse: data especial (Ano Novo), conteúdo temático"
+   ],
+   "error": null
+  }
+ ]
 }
