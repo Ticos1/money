@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:02:35+00:00",
+ "updated_at": "2027-01-01T16:46:50+00:00",
  "date": "2027-01-01",
  "paused": false,
  "problems": [],
@@ -50,6 +50,30 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2027-01-01-5-quiz",
+   "date": "2027-01-01",
+   "slot": 5,
+   "time": "13:30",
+   "publish_at": "2027-01-01T13:40",
+   "type": "quiz",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": null,
+    "instagram": null,
+    "facebook": "2027-01-01T16:40:45+00:00",
+    "stories": "2027-01-01T16:41:33+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1171514552527795",
+    "stories": "story 17985604749155928"
+   },
+   "title": "O que o povo respondeu, levantando as mãos, quando Esdras bendisse ao Senhor?"
+  },
   {
    "id": "2027-01-01-4-quiz",
    "date": "2027-01-01",
