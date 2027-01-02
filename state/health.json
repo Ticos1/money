@@ -1,14 +1,14 @@
 {
- "updated_at": "2027-01-02T02:48:09+00:00",
- "date": "2027-01-01",
+ "updated_at": "2027-01-02T06:02:51+00:00",
+ "date": "2027-01-02",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 5,
+  "used": 0,
   "max": 5
  },
  "groq": {
-  "used": 1,
+  "used": 0,
   "max": 20,
   "enabled": true
  },
@@ -37,7 +37,7 @@
   {
    "kind": "truefalse",
    "per_day": 3,
-   "fresh": 753,
+   "fresh": 756,
    "days_left": 94,
    "warn": false
   },
@@ -49,234 +49,6 @@
    "warn": false
   }
  ],
- "today_done": [
-  {
-   "id": "2027-01-01-9-quiz",
-   "date": "2027-01-01",
-   "slot": 9,
-   "time": "20:00",
-   "publish_at": "2027-01-01T20:00",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2027-01-01T23:00:41+00:00",
-    "instagram": "2027-01-01T23:01:16+00:00",
-    "facebook": null,
-    "stories": "2027-01-01T23:01:48+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/hqb8cH2Z_II",
-    "instagram": "https://www.instagram.com/reel/Dhq7uq-htMr/",
-    "stories": "story 17927759412532013"
-   },
-   "title": "Jó disse: 'O SENHOR deu, e o SENHOR...'"
-  },
-  {
-   "id": "2027-01-01-8-truefalse",
-   "date": "2027-01-01",
-   "slot": 8,
-   "time": "18:30",
-   "publish_at": "2027-01-01T18:39",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2027-01-01T21:40:50+00:00",
-    "instagram": null,
-    "facebook": null,
-    "stories": "2027-01-01T21:41:23+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/SBy42e5IbdA",
-    "stories": "story 18128772632052602"
-   },
-   "title": "Completando a frase de Jesus: 'Deem a César o que é de César, e a...'"
-  },
-  {
-   "id": "2027-01-01-7-quiz",
-   "date": "2027-01-01",
-   "slot": 7,
-   "time": "17:00",
-   "publish_at": "2027-01-01T16:52",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2027-01-01T19:55:42+00:00",
-    "stories": "2027-01-01T19:56:15+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1242552494765576",
-    "stories": "story 18664201168030350"
-   },
-   "title": "Qual viajante se moveu de compaixão ao ver o homem ferido?"
-  },
-  {
-   "id": "2027-01-01-6-truefalse",
-   "date": "2027-01-01",
-   "slot": 6,
-   "time": "15:00",
-   "publish_at": "2027-01-01T15:05",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2027-01-01T18:05:43+00:00",
-    "instagram": "2027-01-01T18:06:44+00:00",
-    "facebook": "2027-01-01T18:06:49+00:00",
-    "stories": "2027-01-01T18:09:57+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/EhE1GRyjb14",
-    "instagram": "https://www.instagram.com/reel/DhqaBaLKZCP/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1920513282636822",
-    "stories": "story 18384522151214111"
-   },
-   "title": "Segundo Isaías, ainda que os pecados sejam como a escarlata, ficarão brancos como o quê?"
-  },
-  {
-   "id": "2027-01-01-5-quiz",
-   "date": "2027-01-01",
-   "slot": 5,
-   "time": "13:30",
-   "publish_at": "2027-01-01T13:40",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2027-01-01T16:40:45+00:00",
-    "stories": "2027-01-01T16:41:33+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/1171514552527795",
-    "stories": "story 17985604749155928"
-   },
-   "title": "O que o povo respondeu, levantando as mãos, quando Esdras bendisse ao Senhor?"
-  },
-  {
-   "id": "2027-01-01-4-quiz",
-   "date": "2027-01-01",
-   "slot": 4,
-   "time": "12:00",
-   "publish_at": "2027-01-01T11:54",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2027-01-01T14:55:38+00:00",
-    "instagram": "2027-01-01T14:56:13+00:00",
-    "facebook": "2027-01-01T14:56:17+00:00",
-    "stories": "2027-01-01T14:56:49+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/JoICDs1019s",
-    "instagram": "https://www.instagram.com/reel/DhqEOHhB_kW/",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2474455269755686",
-    "stories": "story 18031142678948071"
-   },
-   "title": "Que instrumento Davi tocava para aliviar o rei Saul?"
-  },
-  {
-   "id": "2027-01-01-3-truefalse",
-   "date": "2027-01-01",
-   "slot": 3,
-   "time": "10:00",
-   "publish_at": "2027-01-01T09:54",
-   "type": "truefalse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": "2027-01-01T12:55:38+00:00",
-    "instagram": null,
-    "facebook": "2027-01-01T12:55:43+00:00",
-    "stories": "2027-01-01T12:56:24+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "youtube": "https://youtube.com/shorts/cxTjWUjR80M",
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2105022850157312",
-    "stories": "story 18119290454349778"
-   },
-   "title": "O que Jonas fez para si ao sair e sentar-se no lado leste da cidade?"
-  },
-  {
-   "id": "2027-01-01-2-quiz",
-   "date": "2027-01-01",
-   "slot": 2,
-   "time": "08:00",
-   "publish_at": "2027-01-01T08:06",
-   "type": "quiz",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": "2027-01-01T11:10:41+00:00",
-    "stories": "2027-01-01T11:12:12+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "facebook": "https://www.facebook.com/1405324152662027/videos/2283550032247030",
-    "stories": "story 18122687807187645"
-   },
-   "title": "O que saiu de diante do SENHOR e consumiu Nadabe e Abiú?"
-  },
-  {
-   "id": "2027-01-01-1-verse",
-   "date": "2027-01-01",
-   "slot": 1,
-   "time": "06:30",
-   "publish_at": "2027-01-01T06:25",
-   "type": "verse",
-   "status": "approved",
-   "published": {
-    "tiktok": null,
-    "kwai": null,
-    "youtube": null,
-    "instagram": null,
-    "facebook": null,
-    "stories": "2027-01-01T09:26:05+00:00",
-    "whatsapp": null
-   },
-   "publish_errors": {},
-   "publish_links": {
-    "stories": "story 18007914681051342"
-   },
-   "title": "Salmos 51:12"
-  }
- ],
- "specials": {
-  "2027-01-01": {
-   "key": "anonovo",
-   "name": "Ano Novo",
-   "hook": "Feliz Ano Novo! 🎆 Que seja um ano de recomeço com Deus."
-  }
- }
+ "today_done": [],
+ "specials": {}
 }
