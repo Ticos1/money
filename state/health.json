@@ -1,10 +1,10 @@
 {
- "updated_at": "2027-01-02T11:13:53+00:00",
+ "updated_at": "2027-01-02T13:19:25+00:00",
  "date": "2027-01-02",
  "paused": false,
  "problems": [],
  "youtube": {
-  "used": 0,
+  "used": 1,
   "max": 5
  },
  "groq": {
@@ -50,6 +50,31 @@
   }
  ],
  "today_done": [
+  {
+   "id": "2027-01-02-3-truefalse",
+   "date": "2027-01-02",
+   "slot": 3,
+   "time": "10:00",
+   "publish_at": "2027-01-02T10:10",
+   "type": "truefalse",
+   "status": "approved",
+   "published": {
+    "tiktok": null,
+    "kwai": null,
+    "youtube": "2027-01-02T13:10:55+00:00",
+    "instagram": null,
+    "facebook": "2027-01-02T13:11:00+00:00",
+    "stories": "2027-01-02T13:11:34+00:00",
+    "whatsapp": null
+   },
+   "publish_errors": {},
+   "publish_links": {
+    "youtube": "https://youtube.com/shorts/aHoa1lbkhKI",
+    "facebook": "https://www.facebook.com/1405324152662027/videos/1475502418079800",
+    "stories": "story 18061688708587869"
+   },
+   "title": "Por que outro nome Jerusalém era chamada quando Davi a conquistou?"
+  },
   {
    "id": "2027-01-02-2-quiz",
    "date": "2027-01-02",
